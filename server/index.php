@@ -12,8 +12,8 @@ if ($request == '') {
     $request = '/';
 }
 
-$routSegments = explode('/' ,trim($request , '/'));// car / create / 1 
-$request = $routSegments[0] ?? '';// get first segment e.g car
+$routSegments = explode('/' ,trim($request , '/'));
+$request = $routSegments[0] ?? '';// get first segment 
 $reqMethod = $routSegments[1] ?? '';// what method to call 
 $params = array_slice($routSegments,2);// rout parameters in an array
 

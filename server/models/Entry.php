@@ -7,14 +7,14 @@ class Entry extends Model {
     private int $id;
     private int $userId;
     private string $rawText;
-    private array $jsonResponse;
+    private int $entryDetailsId;
     private DateTime $entryDate;
 
     public function __construct(array $data) {
         $this->id = $data["id"] ?? null;
         $this->userId = $data["userId"] ?? null;
         $this->rawText = $data["rawText"] ?? "";
-        $this->jsonResponse = isset($data["jsonResponse"]) ? json_decode($data["jsonResponse"], true) : [];
+        $this->entryDetailsId = $data["entryDetailsId"] ?? null;
         $this->entryDate = isset($data["entryDate"]) ? new DateTime($data["entryDate"]) : new DateTime();
     }
 
@@ -31,8 +31,8 @@ class Entry extends Model {
         return $this->rawText;
     }
 
-    public function getJsonResponse(): array {
-        return $this->jsonResponse;
+    public function getentryDetailsId(){
+        return $this->entryDetailsId;
     }
 
     public function getEntryDate(): DateTime {
@@ -52,8 +52,8 @@ class Entry extends Model {
         $this->rawText = $rawText;
     }
 
-    public function setJsonResponse(array $jsonResponse): void {
-        $this->jsonResponse = $jsonResponse;
+    public function setEntryDetailsId(int $entryDetailsId): void {
+        $this->entryDetailsId = $entryDetailsId;
     }
 
     public function setEntryDate(DateTime $entryDate): void {
@@ -65,8 +65,10 @@ class Entry extends Model {
             "id" => $this->id,
             "userId" => $this->userId,
             "rawText" => $this->rawText,
-            "jsonResponse" => json_encode($this->jsonResponse),
+            "entryDetailsId" => $this->entryDetailsId,
             "entryDate" => $this->entryDate->format('Y-m-d'),
         ];
     }
+
+    
 }

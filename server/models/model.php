@@ -40,13 +40,27 @@ abstract class Model{
         $types = "";
         $values = [];
         foreach($data as $value){
-            if(is_int($value)){
+            // handle nullabels
+            if (is_null($value)) {
+                $types .= "s"; // treat as string for bind_param
+                $values[] = null;
+                continue;
+            }
+            // handle json
+            if (is_array($value)) {
+                $types .= "s";
+                $values[] = json_encode($value);
+                continue;
+            }
+
+            if (is_int($value)) {
                 $types .= "i";
-            }elseif (is_double($value) || is_float($value)){
-            $types .= "d";
-            }else{
+            } elseif (is_float($value) || is_double($value)) {
+                $types .= "d";
+            } else {
                 $types .= "s";
             }
+
             $values[] = $value;
         }
 

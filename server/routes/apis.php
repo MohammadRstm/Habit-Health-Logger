@@ -2,11 +2,10 @@
 
 $apis = [
     "entry" => ["controller" => "entryController" , "reqMethod" =>[
-        "creat" => "registerEntry"
+        "create" => "registerEntry"
     ]],
     "" => [],
 ];
 
 
 
-?>

@@ -11,8 +11,8 @@ class Entry extends Model {
     private DateTime $entryDate;
 
     public function __construct(array $data) {
-        $this->id = $data["id"] ?? 0;
-        $this->userId = $data["userId"] ?? 0;
+        $this->id = $data["id"] ?? null;
+        $this->userId = $data["userId"] ?? null;
         $this->rawText = $data["rawText"] ?? "";
         $this->jsonResponse = isset($data["jsonResponse"]) ? json_decode($data["jsonResponse"], true) : [];
         $this->entryDate = isset($data["entryDate"]) ? new DateTime($data["entryDate"]) : new DateTime();

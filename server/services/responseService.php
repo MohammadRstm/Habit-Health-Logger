@@ -30,11 +30,11 @@ class ResponseService{
 
         return ["data" => $parsedPayload];
     }
-    public static function errorResponse($code = 500 , $payload = ["message" => "Server error"]){
-        return static::prepareResponse($code , $payload, "error");
+    public static function errorResponse($payload = ["message" => "Server error"], $code = 500){
+        return json_encode(static::prepareResponse($code , $payload, "error"));
     }
-    public static function okResponse($code = 200 , $payload = ["message" => "Operation successful"]){
-        return static::prepareResponse($code , $payload, "success");
+    public static function okResponse($payload = ["message" => "Operation successful"] ,$code = 200){
+        return json_encode(static::prepareResponse($code , $payload, "success"));
     }
 }
 

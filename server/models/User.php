@@ -12,6 +12,8 @@ class User extends Model {
     private string $email;
     private string $password;
 
+    protected static string $table = "users";
+
     public function __construct(array $data) {
         $this->id = $data["id"] ?? 0;
         $this->firstName = $data["firstName"] ?? "";

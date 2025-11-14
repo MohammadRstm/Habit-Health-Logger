@@ -29,17 +29,17 @@ abstract class Model{
         return $cars;
     }
 
-    public static function create(mysqli $connection , $carData){
+    public static function create(mysqli $connection , $data){
 
         // figure out columns & placeholders 
-        $columns = array_keys($carData);
+        $columns = array_keys($data);
         $placeHolders = implode(',' , array_fill(0 , count($columns) , '?'));
         $columnList = implode(',', $columns);
 
         // figure out column types
         $types = "";
         $values = [];
-        foreach($carData as $value){
+        foreach($data as $value){
             if(is_int($value)){
                 $types .= "i";
             }elseif (is_double($value) || is_float($value)){

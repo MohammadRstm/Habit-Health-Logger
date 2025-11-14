@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . "/../config.php";
 require_once __DIR__. "/../logs/logMessage.php";
+require_once __DIR__. "/responseService.php";
 
 function requestOpenAi($instruction){// call the openAI
     // generate request
@@ -36,6 +37,7 @@ function requestOpenAi($instruction){// call the openAI
     if(!$res){
         $error = curl_error($ch);
         logMessage("CURL ERROR: $error");
+        return ["error" => $error];
     }
     curl_close($ch);
     if($res){
@@ -43,7 +45,7 @@ function requestOpenAi($instruction){// call the openAI
         return $res;
     } 
     else{
-        return json_encode(["error" => "HTTP ERROR" . $error]);
+        return ["error" => "HTTP ERROR"];
     } 
 }
 

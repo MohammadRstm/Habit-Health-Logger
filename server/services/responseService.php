@@ -25,10 +25,10 @@ class ResponseService{
         }
 
         if($status === "error"){
-            return ["error" => $parsedPayload];
+            return ["error" => $payload];
         }
 
-        return ["data" => $parsedPayload];
+        return ["data" => $payload];
     }
     public static function errorResponse($payload = ["error" => "Server error"], $code = 500){
         return json_encode(static::prepareResponse($code , $payload, "error"));

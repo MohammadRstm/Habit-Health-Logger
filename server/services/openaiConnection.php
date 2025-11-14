@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . "/../config.php";
-
+require_once __DIR__. "/../logs/logMessage.php";
 
 function requestOpenAi($instruction){// call the openAI
     // generate request
@@ -13,21 +13,21 @@ function requestOpenAi($instruction){// call the openAI
                     "content" => $instruction
                 )
                 ),
-                "temperature" => 0.3,// controls the model's randomness , since we are using it for code review we want it to be deterministic so set to 0.3, the .3 is to make it think of cleaner code suggestions(a bit creative)
-                "max_tokens" => MAX_Tokens,// number of tokens openai is allowed to use
-                "frequency_penalty" => 0.3,// this discourages the ai from repeating words, we don't need to worry about it here though 0.3 should suffice
-                "presence_penalty" => 0// this option allows openai to talk about new things, opening it for novelty. I don't want it to be a philosopher so 0 is perfect here 
-            ),JSON_UNESCAPED_UNICODE// optional(makes it so json encode accepts emojis and symbols) though we don't need it, I'm scared to touch this code
+                "temperature" => 0.3,
+                "max_tokens" => MAX_Tokens,
+                "frequency_penalty" => 0.3,
+                "presence_penalty" => 0 
+            ),JSON_UNESCAPED_UNICODE
         );
 
-    $authorization = "Authorization: Bearer " . OPEN_AI_KEY;
+    $authorization = "Authorization: Bearer " . OPENAI_API_KEY;
     $ch = curl_init();
     curl_setopt($ch , CURLOPT_URL , "https://api.openai.com/v1/chat/completions");
-    curl_setopt($ch,CURLOPT_POST , true);// can be removed since we are setting POSTFIELDS which emplies POST method usage
+    curl_setopt($ch,CURLOPT_POST , true);
     curl_setopt($ch,CURLOPT_POSTFIELDS,$req);
-    curl_setopt($ch,CURLOPT_SSL_VERIFYHOST , 2);// optional , used for security (verifying my SSL) but we don't need it since we are not deploying (2 means strict check)
-    curl_setopt($ch,CURLOPT_SSL_VERIFYPEER , 1);// optional , same idea (verifying the SSL certificate)
-    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);// makes curl return res. as a string instead of printing it directly
+    curl_setopt($ch,CURLOPT_SSL_VERIFYHOST , 2);
+    curl_setopt($ch,CURLOPT_SSL_VERIFYPEER , 1);
+    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
     curl_setopt($ch , CURLOPT_HTTPHEADER , [
         'Content-Type: application/json',
         $authorization

@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . "/routes/apis.php";
+require_once __DIR__ . "/services/responseService.php";
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
 $request = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
@@ -26,10 +27,10 @@ if(!empty($request) && !empty($reqMethod)){
         if(method_exists($controller_name , $method)){
             $controller_name::$method(...$params);
         }else{
-            echo ResponseService::response(500, "Error: Method {$method} not found in {$controller_name}");
+            echo ResponseService::errorResponse( ["message" => "Error: Method {$method} not found in {$controller_name}"]);
         }
     }else{
-        echo ResponseService::response(404, "Route Not Found");
+        echo ResponseService::errorResponse(["message" => "Route Not Found"], 404 );
     }
 }
 ?>

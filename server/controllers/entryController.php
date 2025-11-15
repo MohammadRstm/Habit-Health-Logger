@@ -2,14 +2,13 @@
 require_once __DIR__ ."/../services/entryServices.php";
 require_once __DIR__ ."/../services/responseService.php";
 class EntryController{
-    public static function registerEntry(){
+    public static function registerEntry($userId){
         $data = json_decode(file_get_contents("php://input") , true);
         if(!$data){
-            if(isset($data["freeText"]) && isset($data["userInfo"])){
+            if(isset($data["freeText"]) && $userId){
                 $freeTextEntry = trim($data["freeText"]);
-                $userInfo = $data["userInfo"];
                 try{
-                    $entryResponse = EntryServices::registerEntry($userInfo , $freeTextEntry);
+                    $entryResponse = EntryServices::registerEntry($userId , $freeTextEntry);
                     echo ResponseService::okResponse( $entryResponse);
                 }catch(Exception $ex){
                     echo ResponseService::errorResponse(["message" => "Failed to register entry" . $ex->getMessage()]);

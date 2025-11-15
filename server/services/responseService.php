@@ -30,7 +30,7 @@ class ResponseService{
 
         return ["data" => $payload];
     }
-    public static function errorResponse($payload = ["error" => "Server error"], $code = 500){
+    public static function errorResponse($payload = ["message" => "Server error"], $code = 500){
         return json_encode(static::prepareResponse($code , $payload, "error"));
     }
     public static function okResponse($payload = ["message" => "Operation successful"] ,$code = 200){

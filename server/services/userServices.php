@@ -14,14 +14,14 @@ class UserServices{
         $password = $loginInfo["password"];
 
         // check if user exists
-        $user = User::find($conn , $email);
+        $user = User::findByEmail($conn , $email);
         if(!$user)
             throw new Exception("User not found");
         
         // check password
         $foundUser = $user->toArray();
-        $hashedPassword = $loginInfo["password"];
-        if($hashedPassword !== $foundUser["password"]){
+        $hashedPassword = hash("sha256" , $password);
+        if($hashedPassword === $foundUser["password"]){
             return $foundUser;
         }else{
             throw new Exception("Wrong credentials");
@@ -33,13 +33,17 @@ class UserServices{
 
         $firstName = trim($signupInfo["firstName"]);
         $lastName = trim($signupInfo["lastName"]);
-        $email = $signupInfo["email"];
+        $email = trim($signupInfo["email"]);
         $password = $signupInfo["password"];
         $birthDate = $signupInfo["birthDate"];
 
         // name check
         if(empty($firstName) || empty($lastName)){
             throw new Exception("First name & last name can't be empty");
+        }
+
+        if(empty($email)){
+            throw new Exception("Email can't be empty");
         }
 
         // check if email already used
@@ -49,15 +53,31 @@ class UserServices{
         }
 
         // hash password
-        $hasedPassword = hashPassword($password);
+        $hashedPassword = hash("sha256" , $password);
 
         // check date of birth
-        if($birthDate > new DataTime(2025)){// akid 8alat bas in theory 
-            throw new Exception("You are not born yet");// front end should prevent this
+       try{
+            $birthDateObj = new DateTime($birthDate);
+        }catch(Exception $e){
+            throw new Exception("Invalid birth date format");
         }
 
+        $now = new DateTime();
+
+        if ($birthDateObj > $now) {
+            throw new Exception("You are not born yet");
+        }
+
+        $newUserData = [
+            "password" => $hashedPassword,
+            "email" => $email,
+            "firstName" => $firstName,
+            "lastName" => $lastName,
+            "birthDate" => $birthDate
+        ];
+
         // register user
-        $newUser = new User($signupInfo);
+        $newUser = new User($newUserData);
         $inserted_id = $newUser->save($conn);
         return $inserted_id;
     }

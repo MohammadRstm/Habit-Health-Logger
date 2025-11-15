@@ -68,11 +68,12 @@ class Entry extends Model {
         // get last Monday - can be the same as today if today is monday - fine
         $lastMonday = date('Y-m-d', strtotime('monday this week')); 
 
-        $sql = "SELECT * 
-                FROM users u , entreis e , entry_details ed
-                WHERE u.id = ? and e.entry_date between ? and ?
-                and u.id = e.user_id
-                and ed.id = e.entry_detials_id
+        $sql = "SELECT *
+                FROM users u
+                JOIN entries e ON u.id = e.user_id
+                JOIN entry_details ed ON ed.id = e.entry_details_id
+                WHERE u.id = ?
+                AND e.entry_date BETWEEN ? AND ?
                 ";
         $query = $connection->prepare($sql);
         $query->bind_param("iss" , $userId , $lastMonday , $today);
@@ -82,11 +83,11 @@ class Entry extends Model {
 
         $currentWeekLogs = [];
         while($row = $result->fetch_assoc()){
-            $currentWeekLogs = $row;
+            $currentWeekLogs[] = $row;
         }
 
         if(empty($currentWeekLogs)){
-            return null;
+            return [];
         }else{
             return $currentWeekLogs;
         }

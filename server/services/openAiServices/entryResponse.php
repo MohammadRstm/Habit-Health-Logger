@@ -112,40 +112,88 @@ function getEntryResposne($freeTextEntry , $retry = 0){
 
 // get immediate feedback
 
-function validateImmediateResponse($response){
+function validateImmediateResponse($response) {
     $decodedContent = validateResponseStructure($response);
-    if($decodedContent == null) return null;
-
-    if(!isset($decodedContent["feedBack"]) || !isset($decodedContent["rate"])){
-        logMessage("INVALID CONTENT | MISSING REQUIRED FEILDS : ". print_r($decodedContent));
+    if ($decodedContent === null) {
+        logMessage("INVALID CONTENT | RESPONSE NOT VALID JSON");
         return null;
     }
-    if(!is_string($decodedContent["feedBack"]) || !is_numeric($decodedContent["rate"])){
-        logMessage("INVALID CONTENT | INCORRECT DATA TYPES : ". print_r($decodedContent));
+
+    $requiredKeys = ["feedBack", "rate"];
+
+    // check if fields exist
+    foreach ($requiredKeys as $key) {
+        if (!array_key_exists($key, $decodedContent)) {
+            logMessage("INVALID CONTENT | MISSING REQUIRED FIELD: $key | DATA: " . print_r($decodedContent, true));
+            return null;
+        }
+    }
+
+    // reject extra fields
+    if (count($decodedContent) !== count($requiredKeys)) {
+        logMessage("INVALID CONTENT | EXTRA FIELDS DETECTED | DATA: " . print_r($decodedContent, true));
+        return null;
+    }
+
+    // type checks
+    if (!is_string($decodedContent["feedBack"])) {
+        logMessage("INVALID CONTENT | 'feedBack' MUST BE STRING | DATA: " . print_r($decodedContent, true));
+        return null;
+    }
+
+    if (trim($decodedContent["feedBack"]) === "") {
+        logMessage("INVALID CONTENT | 'feedBack' CANNOT BE EMPTY");
+        return null;
+    }
+
+    if (!is_numeric($decodedContent["rate"])) {
+        logMessage("INVALID CONTENT | 'rate' MUST BE NUMERIC | DATA: " . print_r($decodedContent, true));
+        return null;
+    }
+
+    // check rate range constraint (0–10)
+    $rate = floatval($decodedContent["rate"]);
+    if ($rate < 0 || $rate > 10) {
+        logMessage("INVALID CONTENT | 'rate' OUT OF RANGE (0-10). GIVEN: $rate");
         return null;
     }
 
     return $decodedContent;
-
 }
 
-function getImmdediateFeedback($freeTextEntry , $retry = 0){
+
+function getImmediateFeedback($freeTextEntry , $retry = 0){
     $instruction =<<<EOD
-    You are a strict health reviewer.I'm going to give you a text, you have to read it carefully and give me a feedback in the form of the following JSON schema.
-    Your feedback must be based on the health metrics the user provided, give your opinion on what the user can improve advising them for better health.
-    Also give your rating, if you think the user that sent the text is doing good give them a high rating and vice versa (Must be out of 10)
-    Text:
-    $freeTextEntry
-    JSON Shcema
+    You are a STRICT and RULE-BOUND health reviewer. 
+    You MUST analyze the user's text and return feedback ONLY in the EXACT JSON schema below.
+
+    ABSOLUTE REQUIREMENTS (BREAKING ANY OF THESE = INVALID OUTPUT):
+    - OUTPUT **ONLY** VALID JSON.
+    - NO text before or after the JSON.
+    - NO explanations, NO reasoning, NO markdown, NO commentary.
+    - USE THE EXACT PROPERTY NAMES. Do NOT rename or reorder them.
+    - JSON must be plain object with EXACT fields.
+
+    -------------------------------------
+    USER TEXT:
+    "$freeTextEntry"
+    -------------------------------------
+
+    JSON SCHEMA (STRICT):
     {
-        "feedBack" : string,
-        "rate" : number
+        "feedBack": string,   // Professional health advice based ONLY on the user's text
+        "rate": number        // A score from 0-10 based on how healthy the described habits are
     }
-    Rules :
-    - Don't give anything other than the required json schema (no explanation or extra formatting)
-    - You must return the exact json schema
-    - Give a proffessional feedback as if you are a doctor and the user is the patient
-    - You can search the web for things you are not sure about to give accurate rating and feedback
+
+    VERY STRICT RULES:
+    - "feedBack" MUST be a professional, medical-style summary based ONLY on the health habits mentioned.
+    - "rate" MUST be a number from 0 to 10 (integers OR decimals allowed).
+    - If user habits seem healthy → give higher ratings. Poor habits → lower ratings.
+    - DO NOT invent health data. ONLY use what is present in the text.
+    - DO NOT include emojis, markdown, disclaimers, or conversational text.
+    - ONLY return the raw JSON object. NOTHING else.
+
+    Return ONLY the JSON object. No additional characters.
     EOD;
 
     $response = requestOpenAi($instruction);
@@ -154,9 +202,10 @@ function getImmdediateFeedback($freeTextEntry , $retry = 0){
         return $decodedContent;
     }else{
         if($retry < 4){
-            return getImmdediateFeedback($freeTextEntry , $retry + 1);
+            return getImmediateFeedback($freeTextEntry , $retry + 1);
         }else{
             return null;
         }
     }
 }
+

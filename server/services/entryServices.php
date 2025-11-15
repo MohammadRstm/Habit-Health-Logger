@@ -12,7 +12,12 @@ class EntryServices{
         $entryResponse = getEntryResposne($freeTextEntry);// from openAi services
         if($entryResponse !== null){
             // insert entry details record
+
+            $entryResponse["food_items"] = json_encode($entryResponse["food_items"]);
+            $entryResponse["custom_habits"] = json_encode($entryResponse["custom_habits"]);
+
             $inserted_entry_details_id = EntryDetails::create($conn , $entryResponse);
+            if(!$inserted_entry_details_id) throw new Exception("Failed to insert entry details record");
             // isnert entery record 
             $newEntry = [
                 "user_id" => $userInfo["id"],
@@ -21,8 +26,9 @@ class EntryServices{
                 "entryDate"=>(new DateTime())->format('Y-m-d')
             ];
             $inserted_entry_id = Entry::create($conn , $newEntry);
+            if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");
             // get immediate response to show for user
-            $immediateResponse = getImmdediateFeedback($freeTextEntry);
+            $immediateResponse = getImmediateFeedback($freeTextEntry);
             if($immediateResponse == null) throw new Exception("Failed to get immediate feed back");
             return [
                 "insertedEntryDetailsId" => $inserted_entry_details_id,
@@ -30,7 +36,7 @@ class EntryServices{
                 "immediateFeedBack" => $immediateResponse
             ];
         }else{
-            return null;
+            throw new Exception("Failed to get Ai's review");
         }
     }
 
@@ -42,8 +48,7 @@ class EntryServices{
         if(!$user) throw new Exception("User doesn't exist");
 
         // get all user logs from the current day till last monday (current week logs)
-        $curretnWeekLogs = Entry::getCurrentWeekLogs($conn , $userId);
-        if(!$curretnWeekLogs) throw new Exception("Failed to get current week logs");
+        $curretnWeekLogs = Entry::getWeeklyLogs($conn , $userId);
 
         // pass logs to ai for a summary
         $weeklySummary = getWeeklySummary($curretnWeekLogs);// from open ai services

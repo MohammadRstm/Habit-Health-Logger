@@ -10,80 +10,142 @@ function validateWeeklySummary($response){
     if(!$decodedContent) return null;
 
     $schema = [
-        "sleep_duration_minutes" => "number",
+        "overallSummary" => "string",
 
-        "exercise_duration_minutes" => "number",
-        "exercise_type" => "string",
-        "steps" => "number",
+        "sleep_duration_minutes" => ["number", "null"],
+        "exercise_duration_minutes" => ["number", "null"],
+        "exercise_types" => "string",
+        "steps" => ["number", "null"],
 
-        "meals_count" => "number",
-        "water_ml" => "number",
-        "estimated_calories" => "number",
+        "meals_count" => ["number", "null"],
+        "water_ml" => ["number", "null"],
+        "estimated_calories" => ["number", "null"],
 
-        "coffee_count" => "number",
-        "energy_drinks_count" => "number",
-        "caffeine_mg_estimate" => "number",
+        "coffee_count" => ["number", "null"],
+        "energy_drinks_count" => ["number", "null"],
+        "caffeine_mg_estimate" => ["number", "null"],
 
-        "mood" => "string",
-        "stress_level" => "number",
-        "notes" => "string",
+        "mood" => ["string", "null"],
+        "stress_level" => ["number", "null"],
 
-        "screen_time_minutes" => "number",
-        "study_minutes" => "number",
-        "work_minutes" => "number",
+        "screen_time_minutes" => ["number", "null"],
+        "study_minutes" => ["number", "null"],
+        "work_minutes" => ["number", "null"],
         "custom_habits" => "array",
 
-        "alcohol_ml" => "number",
-        "cigarettes_count" => "number"
+        "alcohol_ml" => ["number", "null"],
+        "cigarettes_count" => ["number", "null"]
     ];
 
-    $valid = validateEntryResponse($schema , $decodedContent);
-    if(!$valid) return null;
+    $responseKeys = array_keys($decodedContent);
+    $expectedKeys = array_keys($schema);
+    // check for fields missmatch
+    if($responseKeys !== $expectedKeys){
+        logMessage("INVALID WEEKLY SUMMARY | MISMATCHED KEYS: " . print_r($decodedContent, true));
+        return null;
+    }
 
-    logMessage("VALID WEEKLY RESPONSE |". print_r($decodedContent , true));
+    // validate each field
+    foreach($schema as $field => $expectedType){
+        $value = $decodedContent[$field];
+
+        if(is_array($expectedType)){
+            // null allowed? -> some fields can't be null
+            if($value === null && in_array("null", $expectedType))
+                continue;
+
+            if(in_array("number", $expectedType) && !is_numeric($value)){
+                logMessage("INVALID TYPE FOR $field | EXPECTED number OR null");
+                return null;
+            }
+
+            if(in_array("string", $expectedType) && !is_string($value)){
+                logMessage("INVALID TYPE FOR $field | EXPECTED string OR null");
+                return null;
+            }
+
+        } elseif($expectedType === "string"){
+            if(!is_string($value)){
+                logMessage("INVALID TYPE FOR $field | EXPECTED string");
+                return null;
+            }
+
+        } elseif($expectedType === "number"){
+            if(!is_numeric($value)){
+                logMessage("INVALID TYPE FOR $field | EXPECTED number");
+                return null;
+            }
+
+        }elseif($expectedType === "array"){
+            if(!is_array($value)){
+                logMessage("INVALID TYPE FOR $field | EXPECTED array");
+                return null;
+            }
+
+            // Must be array of strings
+            foreach($value as $item){
+                if(!is_string($item)){
+                    logMessage("INVALID custom_habits ELEMENT | MUST BE STRING");
+                    return null;
+                }
+            }
+        }
+    }
+
+    logMessage("VALID WEEKLY RESPONSE |". print_r($decodedContent, true));
     return $decodedContent;
 }
 
+
 function getWeeklySummary($currentWeekLogs , $retry = 0){
-    $formatedCurrentWeekLogs = print_r($currentWeekLogs , true);
+    $formatedCurrentWeekLogs = json_encode($currentWeekLogs);
+    if(!$formatedCurrentWeekLogs) throw new Exception("Current week logs can't be encoded into JSON");
     $instruction =<<<EOD
-    I will give you user logs of his health logger. Go through the logs, scan the data and come up with a proffessional health based summary(overall summary).
-    You have to provide the following json schema.
-    Week logs :
+    You are a strict medical-grade health evaluator.
+
+    I will provide you with a JSON array called "Week logs", which contains 7 days or less of the user's health-tracking data. Your task is to analyze all entries and generate a clean JSON OBJECT following the *exact schema provided*. You must compute averages, totals, most frequent values, and interpret the data to give a professional health summary.
+
+    Week logs:
     $formatedCurrentWeekLogs
-    Json Schema:
+
+    Your response MUST strictly follow the EXACT JSON schema below:
+
     {
-        "overallSummary" : "your professional feedback based on health requirements : string",
-        "sleep_duration_minutes": null or number (avg),
+        "overallSummary": string,
 
-        "exercise_duration_minutes": null or number  (avg),
-        "exercise_types": null or list of strings [],
-        "steps": null or number (total number),
+        "sleep_duration_minutes": number or null,
+        "exercise_duration_minutes": number or null,
+        "exercise_types": string,
+        "steps": number or null,
 
-        "meals_count": null or number (total number),
-        "water_ml": null or number (avg),
-        "estimated_calories": null or number (avg),
+        "meals_count": number or null,
+        "water_ml": number or null,
+        "estimated_calories": number or null,
 
-        "coffee_count": null or number (total number),
-        "energy_drinks_count": null or number (total number),
-        "caffeine_mg_estimate": null or number (avg),
+        "coffee_count": number or null,
+        "energy_drinks_count": number or null,
+        "caffeine_mg_estimate": number or null,
 
-        "mood": null or string (overall mood),
-        "stress_level": null or number (avg),
+        "mood": string or null,
+        "stress_level": number or null,
 
-        "screen_time_minutes": null or number (total number),
-        "study_minutes": null or number (total number),
-        "work_minutes": null or number (total number),
-        "custom_habits": array of strings [],
+        "screen_time_minutes": number or null,
+        "study_minutes": number or null,
+        "work_minutes": number or null,
+        "custom_habits": array,
 
-        "alcohol_ml": null or number (avg),
-        "cigarettes_count": null or number (total number)
+        "alcohol_ml": number or null,
+        "cigarettes_count": number or null
     }
 
-    Rules:
-    - You must return the exact json schema , no additions or deletions
-    - You must only return the json schema, no extra text/explanation/formatting
-    - Metrics that are found in the logs and not found in the json schema that I provided must be ignored
+    STRICT RULES YOU MUST FOLLOW:
+    - **Return ONLY the JSON object**. No explanations, no prefix text, no suffix text.
+    - **Use the exact field names**. Do NOT add or remove fields.
+    - **The structure must match EXACTLY** (ordering is optional, but names & types are mandatory).
+    - **All numeric fields must be numbers only (no strings)**.
+    - **If the logs do not contain a metric, return null for that field.**
+    - **Ignore any metrics in the logs that are not part of the schema.**
+    - **overallSummary must be a professional medical-grade evaluation and must not mention AI or logs processing.**
     EOD;
 
     $resposne = requestOpenAi($instruction);
@@ -94,7 +156,7 @@ function getWeeklySummary($currentWeekLogs , $retry = 0){
         if($retry < 4){
             return getWeeklySummary($currentWeekLogs , $retry + 1);
         }else{
-            return null;
+            throw new Exception("Failed to get AI summary for weekly logs");
         }
     }
 }

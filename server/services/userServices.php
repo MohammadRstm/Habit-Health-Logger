@@ -82,4 +82,31 @@ class UserServices{
         return $inserted_id;
     }
 
+    public static function getLogs($userId){
+        global $conn;
+        // check if user exists
+        $user = User::findById($conn, $userId);
+        if(!$user) throw new Exception("User not found");
+
+        $logs = Entry::findAllByUserId($conn , $userId);
+        if(!$logs || count($logs) == 0){
+            throw new Exception("No records found for this user");
+        }
+        return $logs;
+    }
+
+    public static function deleteLog($logId){
+        global $conn;
+
+        $is_deleted = Entry::delete($conn , $logId);
+        if(!$is_deleted) throw new Exception("failed to delete log");
+    }
+
+    public static function editLog($logId , $editData){
+        global $conn;
+
+        $is_edited = Entry::update($conn , $editData , $logId);
+        if(!$is_edited) throw new Exception("failed to edit log");
+    }
+
 }

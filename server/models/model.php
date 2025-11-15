@@ -4,7 +4,7 @@ abstract class Model{
     protected static string $table;
     protected static string $primary_key = "id";
 
-    public static function find(mysqli $connection, int $id){
+    public static function findById(mysqli $connection, int $id){
         $sql = sprintf("SELECT * from %s WHERE %s = ?",
                        static::$table,
                        static::$primary_key);
@@ -29,24 +29,38 @@ abstract class Model{
         return $cars;
     }
 
-    public static function create(mysqli $connection , $carData){
+    public static function create(mysqli $connection , $data){
 
         // figure out columns & placeholders 
-        $columns = array_keys($carData);
+        $columns = array_keys($data);
         $placeHolders = implode(',' , array_fill(0 , count($columns) , '?'));
         $columnList = implode(',', $columns);
 
         // figure out column types
         $types = "";
         $values = [];
-        foreach($carData as $value){
-            if(is_int($value)){
+        foreach($data as $value){
+            // handle nullabels
+            if (is_null($value)) {
+                $types .= "s"; // treat as string for bind_param
+                $values[] = null;
+                continue;
+            }
+            // handle json
+            if (is_array($value)) {
+                $types .= "s";
+                $values[] = json_encode($value);
+                continue;
+            }
+
+            if (is_int($value)) {
                 $types .= "i";
-            }elseif (is_double($value) || is_float($value)){
-            $types .= "d";
-            }else{
+            } elseif (is_float($value) || is_double($value)) {
+                $types .= "d";
+            } else {
                 $types .= "s";
             }
+
             $values[] = $value;
         }
 

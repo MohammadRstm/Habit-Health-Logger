@@ -2,16 +2,20 @@
 require_once __DIR__ . "/routes/apis.php";
 require_once __DIR__ . "/services/responseService.php";
 
-// create user login / signup -- done 
-// create weekly & monthly ai summiries
-// create nutirtion coach
+// create user login / signup -- done -- not debugged
+// users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged
+// create weekly & monthly ai summiries 
+// create nutirtion coach 
 
 // ai should return a review to the user's text judging him/her
-// should should have the ability to review previous entries and edit/delete it
-//
+// users should have the ability to review previous entries and edit/delete it
+// users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us
+// habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them
+// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well
 
 // admin pannel integration 
-
+// admins manage other users , users manage thier habits & own profiles
+// admins can deactivate/activate user accounts or delete their data all together
 
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');

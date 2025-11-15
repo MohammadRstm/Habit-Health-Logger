@@ -2,7 +2,7 @@
 require_once __DIR__ ."/openaiConnection.php";
 require_once __DIR__ ."/../../logs/logMessage.php";
 
-function validEntryResponse($response){
+function validateResponseStructure($response){
     $responseData = json_decode($response, true);
     if (!$responseData || !isset($responseData["choices"][0]["message"]["content"])) {
         logMessage("INVALID API RESPONSE FORMAT | $response");
@@ -17,7 +17,12 @@ function validEntryResponse($response){
         logMessage("AI RESPONSE IS NOT VALID JSON | $content");
         return null;
     }
+    return $decodedContent;
+}
 
+function validEntryResponse($response){
+    $decodedContent = validateResponseStructure($response);
+    if($decodedContent == null) return null;
     $schema = [
         "sleep_duration_minutes" => "number",
 
@@ -113,7 +118,7 @@ function getEntryResposne($freeTextEntry , $retry = 0){
     "meals_count": null or number,
     "water_ml": null or number,
     "estimated_calories": null or number,
-    "food_items": null or array of strings [],
+    "food_items": array of strings [],
 
     "coffee_count": null or number,
     "energy_drinks_count": null or number,
@@ -126,7 +131,7 @@ function getEntryResposne($freeTextEntry , $retry = 0){
     "screen_time_minutes": null or number,
     "study_minutes": null or number,
     "work_minutes": null or number,
-    "custom_habits": null or array of strings [],
+    "custom_habits": array of strings [],
 
     "alcohol_ml": null or number,
     "cigarettes_count": null or number
@@ -155,4 +160,56 @@ function getEntryResposne($freeTextEntry , $retry = 0){
             return null;
         }
     }  
+}
+
+
+// get immediate feedback
+
+function validateImmediateResponse($response){
+    $decodedContent = validateResponseStructure($response);
+    if($decodedContent == null) return null;
+
+    if(!isset($decodedContent["feedBack"]) || !isset($decodedContent["rate"])){
+        logMessage("INVALID CONTENT | MISSING REQUIRED FEILDS : ". print_r($decodedContent));
+        return null;
+    }
+    if(!is_string($decodedContent["feedBack"]) || !is_numeric($decodedContent["rate"])){
+        logMessage("INVALID CONTENT | INCORRECT DATA TYPES : ". print_r($decodedContent));
+        return null;
+    }
+    
+    return $decodedContent;
+
+}
+
+function getImmdediateFeedback($freeTextEntry , $retry = 0){
+    $instruction =<<<EOD
+    You are a strict health reviewer.I'm going to give you a text, you have to read it carefully and give me a feedback in the form of the following JSON schema.
+    Your feedback must be based on the health metrics the user provided, give your opinion on what the user can improve advising them for better health.
+    Also give your rating, if you think the user that sent the text is doing good give them a high rating and vice versa (Must be out of 10)
+    Text:
+    $freeTextEntry
+    JSON Shcema
+    {
+        "feedBack" : string,
+        "rate" : number
+    }
+    Rules :
+    - Don't give anything other than the required json schema (no explanation or extra formatting)
+    - You must return the exact json schema
+    - Give a proffessional feedback as if you are a doctor and the user is the patient
+    - You can search the web for things you are not sure about to give accurate rating and feedback
+    EOD;
+
+    $response = requestOpenAi($instruction);
+    $decodedContent = validateImmediateResponse($response);
+    if($decodedContent !== null){
+        return $decodedContent;
+    }else{
+        if($retry < 4){
+            return getImmdediateFeedback($freeTextEntry , $retry + 1);
+        }else{
+            return null;
+        }
+    }
 }

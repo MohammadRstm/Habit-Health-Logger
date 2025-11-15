@@ -7,7 +7,9 @@ $apis = [
     ]],
     "user" => [ "controller" => "userController" , "reqMethod" => [
         "register" => "registerUser",
-        "login" => "login"
+        "login" => "login",
+        "editLog" => "editLog",
+        "deleteLog" => "deleteLog"
     ]],
 ];
 

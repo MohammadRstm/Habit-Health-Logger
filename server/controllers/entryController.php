@@ -9,9 +9,9 @@ class EntryController{
                 $freeTextEntry = trim($data["freeText"]);
                 $userInfo = $data["userInfo"];
 
-                $inserted_ids = EntryServices::registerEntry($userInfo , $freeTextEntry);
-                if($inserted_ids !== null){
-                    echo ResponseService::okResponse(["message" => $inserted_ids]);
+                $entryResponse = EntryServices::registerEntry($userInfo , $freeTextEntry);
+                if($entryResponse !== null){
+                    echo ResponseService::okResponse(["message" => $entryResponse]);
                 }else{
                     echo ResponseService::errorResponse(["error" => "Failed to register entry"]);
                 }
@@ -22,5 +22,7 @@ class EntryController{
             echo ResponseService::errorResponse(["error" => "Data has not been provided"]);
         }
     }
+
+
 
 }

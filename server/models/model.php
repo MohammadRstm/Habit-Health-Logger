@@ -4,7 +4,7 @@ abstract class Model{
     protected static string $table;
     protected static string $primary_key = "id";
 
-    public static function find(mysqli $connection, int $id){
+    public static function findById(mysqli $connection, int $id){
         $sql = sprintf("SELECT * from %s WHERE %s = ?",
                        static::$table,
                        static::$primary_key);

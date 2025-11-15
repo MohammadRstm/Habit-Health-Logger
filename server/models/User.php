@@ -18,7 +18,7 @@ class User extends Model {
         $this->id = $data["id"] ?? 0;
         $this->firstName = $data["firstName"] ?? "";
         $this->lastName = $data["lastName"] ?? "";
-        $this->role_id = $data["role_id"] ?? 0;
+        $this->role_id = $data["role_id"] ?? "user";
         $this->birthDate = $data["birthDate"] ?? new DateTime();
         $this->email = $data["email"] ?? "";
         $this->password = $data["password"] ?? "";
@@ -81,6 +81,22 @@ class User extends Model {
     public function setPassword(string $password): void {
         $this->password = $password;
     }
+
+
+    public static function findByEmail($connection , $email){
+        $sql = "SELECT * FROM users WHERE email = ?";
+        $query = $connection->prepare($sql);
+        $query->bind_param("s" , $email);
+
+        $result = $query->get_result();
+        if($result->num_rows === 1){
+            return $result->fetch_assoc();
+        }else{
+            return null;// not found or multiple records of same email (should be impossible)
+        }
+    }
+
+
 
     public function toArray(): array {
         return [

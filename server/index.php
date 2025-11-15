@@ -2,9 +2,11 @@
 require_once __DIR__ . "/routes/apis.php";
 require_once __DIR__ . "/services/responseService.php";
 
+// code's state = ["bugs" => 90%];
+
 // create user login / signup -- done -- not debugged
 // users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged
-// create weekly & monthly ai summiries 
+// create weekly & monthly ai summeries 
 // create nutirtion coach 
 
 // ai should return a review to the user's text judging him/her

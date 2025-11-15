@@ -1,24 +1,8 @@
 <?php
 require_once __DIR__ ."/openaiConnection.php";
 require_once __DIR__ ."/../../logs/logMessage.php";
-
-function validateResponseStructure($response){
-    $responseData = json_decode($response, true);
-    if (!$responseData || !isset($responseData["choices"][0]["message"]["content"])) {
-        logMessage("INVALID API RESPONSE FORMAT | $response");
-        return null;
-    }
-
-    $content = trim($responseData["choices"][0]["message"]["content"]);
-    logMessage("RAW CONTENT | $content");
-
-    $decodedContent = json_decode($content, true);
-    if (!is_array($decodedContent)) {
-        logMessage("AI RESPONSE IS NOT VALID JSON | $content");
-        return null;
-    }
-    return $decodedContent;
-}
+require_once __DIR__ ."/../../utils/validateResponseStructure.php";
+require_once __DIR__ ."/../../utils/validateEntryResponse.php";
 
 function validEntryResponse($response){
     $decodedContent = validateResponseStructure($response);
@@ -52,45 +36,8 @@ function validEntryResponse($response){
         "cigarettes_count" => "number"
     ];
 
-    // check if key fields exist
-    foreach ($schema as $key => $expectedType) {
-        if (!array_key_exists($key, $decodedContent)) {
-            logMessage("MISSING KEY IN AI RESPONSE: $key");
-            return null;
-        }
-    }
-
-    // check type validity
-    foreach ($schema as $key => $expectedType) {
-        $val = $decodedContent[$key];
-
-        if ($val === null) {
-            continue; // null is allowed for all
-        }
-
-        switch ($expectedType) {
-            case "number":
-                if (!is_numeric($val)) {
-                    logMessage("INVALID TYPE FOR '$key'. Expected number or null. Got: " . gettype($val));
-                    return null;
-                }
-                break;
-
-            case "string":
-                if (!is_string($val)) {
-                    logMessage("INVALID TYPE FOR '$key'. Expected string or null. Got: " . gettype($val));
-                    return null;
-                }
-                break;
-
-            case "array":
-                if (!is_array($val)) {
-                    logMessage("INVALID TYPE FOR '$key'. Expected array or null. Got: " . gettype($val));
-                    return null;
-                }
-                break;
-        }
-    }
+    $valid = validateEntryResponse($schema , $decodedContent);
+    if(!$valid) return null;
 
     // passed all validations
     logMessage("VALID ENTRY RESPONSE | " . print_r($decodedContent, true));
@@ -177,7 +124,7 @@ function validateImmediateResponse($response){
         logMessage("INVALID CONTENT | INCORRECT DATA TYPES : ". print_r($decodedContent));
         return null;
     }
-    
+
     return $decodedContent;
 
 }

@@ -60,6 +60,20 @@ class Entry extends Model {
         $this->entryDate = $entryDate;
     }
 
+    public static function findAllByUserId($connection , $userId){
+        $sql = "SELECT * FROM entries WHERE user_id = ?";
+        $query = $connection->prepare($sql);
+        $query->bind_param("i" , $userId);
+
+        $query->execute();
+        $results = $query->get_result();
+        $logs = [];
+        while($row = $results->fetch_assoc()){
+            $logs[] = $row;
+        }
+        return $logs;
+    }
+
     public static function getWeeklyLogs(mysqli $connection , $userId){
         // gets all records
         // we need to get all records between today & last monday

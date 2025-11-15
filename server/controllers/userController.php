@@ -2,7 +2,11 @@
 require_once __DIR__ ."/../services/openAiServices/entryResponse.php";
 require_once __DIR__ ."/../services/userServices.php";
 require_once __DIR__ ."/../services/responseService.php";
-function login(){
+
+class UserController{
+
+
+public static function login(){
     $data = json_decode(file_get_contents("php://input") , true);
     if(isset($data)){
         if(isset($data["loginInfo"])){
@@ -25,7 +29,7 @@ function login(){
     }
 }
 
-function registerUser(){
+public static function registerUser(){
     $data = json_decode(file_get_contents("php://input") , true);
     if(isset($data)){
         if(!$data["signupInfo"]){
@@ -49,4 +53,50 @@ function registerUser(){
     }else{
         echo ResponseService::errorResponse(["message" => "No data was provided"]);
     }
+}
+
+public static function getLogs($userId){
+    if(!$userId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
+        return;
+    }
+    try{
+        $logs = UserServices::getLogs($userId);
+        echo ResponseService::okResponse($logs);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" =>"Server error ". $ex->getMessage()]);
+    }
+}
+
+public static function deleteLog($logId){
+    if(!$logId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : log id not provided"]);
+        return;
+    }
+    try{
+        UserServices::deleteLog($logId);
+        echo ResponseService::okResponse(["message" => "Log deleted successfuly"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message"=>"Server error ". $ex->getMessage()]);
+    }
+}
+
+public static function editLog($logId){
+    $data = json_decode(file_get_contents("php://input") , true);
+    if(!$logId || !$data){
+        echo ResponseService::errorResponse(["message" => "Missing arguments"]);
+        return;
+    }
+    if(!isset($data["editData"])){
+        echo ResponseService::errorResponse(["message" => "Edit data not provided"]);
+        return;
+    }
+    $editData = $data["editData"];
+    try{
+        UserServices::editLog($logId , $editData);
+        echo ResponseService::okResponse(["message" => "Log edited successfuly"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
 }

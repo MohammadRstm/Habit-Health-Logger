@@ -2,6 +2,7 @@
 require_once __DIR__ ."/../database/db_connection.php";
 require_once __DIR__ ."/../models/Entry.php";
 require_once __DIR__ ."/openAiServices/entryResponse.php";
+require_once __DIR__ ."/openAiServices/weeklySummary.php";
 require_once __DIR__ ."/../models/Entry_Details.php";
 
 class EntryServices{
@@ -31,6 +32,23 @@ class EntryServices{
         }else{
             return null;
         }
+    }
+
+    public static function getWeeklySummary($userId){
+        global $conn;
+
+        // check if user exist
+        $user = User::findById($conn, $userId);
+        if(!$user) throw new Exception("User doesn't exist");
+
+        // get all user logs from the current day till last monday (current week logs)
+        $curretnWeekLogs = Entry::getCurrentWeekLogs($conn , $userId);
+        if(!$curretnWeekLogs) throw new Exception("Failed to get current week logs");
+
+        // pass logs to ai for a summary
+        $weeklySummary = getWeeklySummary($curretnWeekLogs);// from open ai services
+
+        return $weeklySummary;
     }
 
 

@@ -60,6 +60,38 @@ class Entry extends Model {
         $this->entryDate = $entryDate;
     }
 
+    public static function getWeeklyLogs(mysqli $connection , $userId){
+        // gets all records
+        // we need to get all records between today & last monday
+        $today = date('Y-m-d');  // example: 2025-11-15
+
+        // get last Monday - can be the same as today if today is monday - fine
+        $lastMonday = date('Y-m-d', strtotime('monday this week')); 
+
+        $sql = "SELECT * 
+                FROM users u , entreis e , entry_details ed
+                WHERE u.id = ? and e.entry_date between ? and ?
+                and u.id = e.user_id
+                and ed.id = e.entry_detials_id
+                ";
+        $query = $connection->prepare($sql);
+        $query->bind_param("iss" , $userId , $lastMonday , $today);
+
+        $query->execute();
+        $result = $query->get_result();
+
+        $currentWeekLogs = [];
+        while($row = $result->fetch_assoc()){
+            $currentWeekLogs = $row;
+        }
+
+        if(empty($currentWeekLogs)){
+            return null;
+        }else{
+            return $currentWeekLogs;
+        }
+    }
+
     public function toArray(): array {
         return [
             "id" => $this->id,
@@ -70,5 +102,5 @@ class Entry extends Model {
         ];
     }
 
-    
+
 }

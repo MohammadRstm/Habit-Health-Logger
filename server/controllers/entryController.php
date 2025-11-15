@@ -23,6 +23,19 @@ class EntryController{
         }
     }
 
+    public static function getWeeklySummary($userId){
+        if(!$userId){
+            echo ResponseService::errorResponse(["error" => "User id must be provided"] , 402);
+            return;
+        }
+        try{
+            $weeklySummary = EntryServices::getWeeklySummary($userId);
+            echo ResponseService::okResponse($weeklySummary);
+        }catch(Exception $ex){
+            echo ResponseService::errorResponse(["error" => "Failed to get weekly summary ". $ex->getMessage()]);
+        }
+    }
+
 
 
 }

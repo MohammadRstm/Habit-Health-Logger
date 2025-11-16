@@ -8,7 +8,7 @@ class UserController{
 
 public static function login(){
     $data = json_decode(file_get_contents("php://input") , true);
-    if(isset($data)){
+    if($data){
         if(isset($data["loginInfo"])){
             $loginInfo = $data["loginInfo"];
             if(isset($loginInfo["email"]) && isset($loginInfo["password"])){
@@ -31,7 +31,7 @@ public static function login(){
 
 public static function registerUser(){
     $data = json_decode(file_get_contents("php://input") , true);
-    if(isset($data)){
+    if($data){
         if(!$data["signupInfo"]){
             $signupInfo = $data["signupInfo"];
             if(isset($signupInfo["email"]) && isset($signupInfo["password"]) &&

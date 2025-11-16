@@ -39,7 +39,6 @@ abstract class Model{
         // figure out column types
         $types = "";
         $values = [];
-        print_r($data);
         foreach($data as $value){
             // handle nullabels
             if (is_null($value)) {

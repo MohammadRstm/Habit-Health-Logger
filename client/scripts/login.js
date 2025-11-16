@@ -1,13 +1,13 @@
-import "./../utils/handleError";
 import { handleError } from "./../utils/handleError.js";
 
 const submitLoginBtnElem = document.getElementById("submitLoginBtn");
 const emailInputElem = document.getElementById("emailInput");
 const passwordInputElem = document.getElementById("passwordInputElem");
 
-submitLoginBtnElem.addEventListener('click' , async () =>{
-    const email = emailInputElem.target.value.trim();
-    const password = passwordInputElem.target.value.trim();
+submitLoginBtnElem.addEventListener('click' , async (e) =>{
+    e.preventDefault();
+    const email = emailInputElem.value.trim();
+    const password = passwordInputElem.value.trim();
 
     if(email == "" || password == ""){
         alert("All fields are required");
@@ -21,15 +21,19 @@ submitLoginBtnElem.addEventListener('click' , async () =>{
                 password
             }
         });
-        const data = results.data;
-        const userInfo = data?.userInfo;
-        if(userInfo){
+        const data = results.data.data;
+        console.log(data);
+        if(data){
             const token = {
-                id : userInfo.id,
-                email : userInfo.email
+                id : data.id,
+                email : data.email
             }
-            localStorage.setItem("token" , token);
+            console.log(token);
+            localStorage.setItem("token" , JSON.stringify(token));
+            setTimeout(()=>{} , 2000);// dramatic effect
             window.location.href="./../index.html";
+        }else{
+            console.log("fdisfj")
         }
     }catch(err){
         handleError(err);

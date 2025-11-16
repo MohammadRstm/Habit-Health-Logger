@@ -1,2 +1,3623 @@
-[2025-11-16 07:25:00] Rout : Array index  Array
-[2025-11-16 07:25:19] Rout : Array user regiter Array
+[2025-11-16 09:24:15] RAW RESPONSE: {
+  "id": "chatcmpl-CcSLLXa4gW9lSsqVIj06ilrY8rYyY",
+  "object": "chat.completion",
+  "created": 1763281451,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:24:15] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:27:18] RAW RESPONSE: {
+  "id": "chatcmpl-CcSOIZWTZOwiWvi60f8D0MoIXuHgt",
+  "object": "chat.completion",
+  "created": 1763281634,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:27:18] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:27:18] Nu uh
+[2025-11-16 09:28:35] RAW RESPONSE: {
+  "id": "chatcmpl-CcSPWRbWTcBNynndSqn9VgptChKwU",
+  "object": "chat.completion",
+  "created": 1763281710,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:28:35] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:28:35] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:29:44] RAW RESPONSE: {
+  "id": "chatcmpl-CcSQfBgxbFYZa1nzKTmYdg62aqGfd",
+  "object": "chat.completion",
+  "created": 1763281781,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 547,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 384,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:29:44] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:29:44] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:32:46] RAW RESPONSE: {
+  "id": "chatcmpl-CcSTaYm7lXcxobYFtKtnltk4uP1kj",
+  "object": "chat.completion",
+  "created": 1763281962,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:32:46] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:32:46] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:35:23] RAW RESPONSE: {
+  "id": "chatcmpl-CcSW8RGHdezyJkoQYeREf1xcOg0Xz",
+  "object": "chat.completion",
+  "created": 1763282120,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:35:23] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:35:23] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:37:14] RAW RESPONSE: {
+  "id": "chatcmpl-CcSXtkIH5ueS9CGKwWHdQLY6MYFCp",
+  "object": "chat.completion",
+  "created": 1763282229,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:37:14] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:37:14] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:37:18] RAW RESPONSE: {
+  "id": "chatcmpl-CcSXzCgFn8e1WP46joZUbZkAKMrTW",
+  "object": "chat.completion",
+  "created": 1763282235,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits are described in the input. Please provide information on diet, physical activity, sleep, substance use, and medical history to enable a health assessment.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 505,
+    "total_tokens": 788,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:37:18] RAW CONTENT | {
+  "feedBack": "No health-related habits are described in the input. Please provide information on diet, physical activity, sleep, substance use, and medical history to enable a health assessment.",
+  "rate": 0
+}
+[2025-11-16 09:39:46] RAW RESPONSE: {
+  "id": "chatcmpl-CcSaKYKVSth3mXIxowYwElbC1ej6W",
+  "object": "chat.completion",
+  "created": 1763282380,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"sleep_duration_minutes\": null, \"exercise_duration_minutes\": null, \"exercise_type\": null, \"steps\": null, \"meals_count\": null, \"water_ml\": null, \"estimated_calories\": null, \"food_items\": [], \"coffee_count\": null, \"energy_drinks_count\": null, \"caffeine_mg_estimate\": null, \"mood\": null, \"stress_level\": null, \"notes\": null, \"screen_time_minutes\": null, \"study_minutes\": null, \"work_minutes\": null, \"custom_habits\": [], \"alcohol_ml\": null, \"cigarettes_count\": null}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 845,
+    "total_tokens": 1174,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:39:46] RAW CONTENT | {"sleep_duration_minutes": null, "exercise_duration_minutes": null, "exercise_type": null, "steps": null, "meals_count": null, "water_ml": null, "estimated_calories": null, "food_items": [], "coffee_count": null, "energy_drinks_count": null, "caffeine_mg_estimate": null, "mood": null, "stress_level": null, "notes": null, "screen_time_minutes": null, "study_minutes": null, "work_minutes": null, "custom_habits": [], "alcohol_ml": null, "cigarettes_count": null}
+[2025-11-16 09:39:46] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:40:10] RAW RESPONSE: {
+  "id": "chatcmpl-CcSalj2jO09epUPcFh1NoIcHZBB4Q",
+  "object": "chat.completion",
+  "created": 1763282407,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 483,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 320,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:40:10] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:40:10] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:40:16] RAW RESPONSE: {
+  "id": "chatcmpl-CcSapowkdoHQvRjxH6PFoTCSWO532",
+  "object": "chat.completion",
+  "created": 1763282411,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described. To provide tailored feedback, please share information about daily diet, physical activity, sleep patterns, substance use (tobacco, alcohol), medications or supplements, and any medical conditions or concerns.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 773,
+    "total_tokens": 1056,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:40:16] RAW CONTENT | {
+  "feedBack": "No health-related habits were described. To provide tailored feedback, please share information about daily diet, physical activity, sleep patterns, substance use (tobacco, alcohol), medications or supplements, and any medical conditions or concerns.",
+  "rate": 0
+}
+[2025-11-16 09:41:21] RAW RESPONSE: {
+  "id": "chatcmpl-CcSbt8ctNezGxi6Ff5qdlnK2YToOn",
+  "object": "chat.completion",
+  "created": 1763282477,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 677,
+    "total_tokens": 1006,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:41:21] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:41:21] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:42:05] RAW RESPONSE: {
+  "id": "chatcmpl-CcScbMwMszW57ToSw3LhesymfyZ2e",
+  "object": "chat.completion",
+  "created": 1763282521,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:42:05] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:42:05] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:42:43] RAW RESPONSE: {
+  "id": "chatcmpl-CcSdCFM2UdynpbDBYwqxDJPOGfcpw",
+  "object": "chat.completion",
+  "created": 1763282558,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 931,
+    "total_tokens": 1260,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 768,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:42:43] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:42:43] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:45:27] RAW RESPONSE: {
+  "id": "chatcmpl-CcSfrEbFmATW5H6eBOAwWt2CZBcCp",
+  "object": "chat.completion",
+  "created": 1763282723,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 547,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 384,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:45:27] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:45:27] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:45:33] RAW RESPONSE: {
+  "id": "chatcmpl-CcSfvlfbF7UfkaXpNFAK3kGa2xhKO",
+  "object": "chat.completion",
+  "created": 1763282727,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the provided text. To assess health status and provide guidance, please supply specific information on daily routines such as diet, physical activity, sleep patterns, tobacco use, alcohol consumption, stress management, medical conditions, medications, and any symptoms.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 718,
+    "total_tokens": 1001,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:45:33] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the provided text. To assess health status and provide guidance, please supply specific information on daily routines such as diet, physical activity, sleep patterns, tobacco use, alcohol consumption, stress management, medical conditions, medications, and any symptoms.",
+  "rate": 0
+}
+[2025-11-16 09:55:11] RAW RESPONSE: {
+  "id": "chatcmpl-CcSpHCEh8XywM0uMpDUzuiMF8kx2b",
+  "object": "chat.completion",
+  "created": 1763283307,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"sleep_duration_minutes\": null,\n\"exercise_duration_minutes\": null,\n\"exercise_type\": null,\n\"steps\": null,\n\"meals_count\": null,\n\"water_ml\": null,\n\"estimated_calories\": null,\n\"food_items\": [],\n\"coffee_count\": null,\n\"energy_drinks_count\": null,\n\"caffeine_mg_estimate\": null,\n\"mood\": null,\n\"stress_level\": null,\n\"notes\": null,\n\"screen_time_minutes\": null,\n\"study_minutes\": null,\n\"work_minutes\": null,\n\"custom_habits\": [],\n\"alcohol_ml\": null,\n\"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 591,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:55:11] RAW CONTENT | {
+"sleep_duration_minutes": null,
+"exercise_duration_minutes": null,
+"exercise_type": null,
+"steps": null,
+"meals_count": null,
+"water_ml": null,
+"estimated_calories": null,
+"food_items": [],
+"coffee_count": null,
+"energy_drinks_count": null,
+"caffeine_mg_estimate": null,
+"mood": null,
+"stress_level": null,
+"notes": null,
+"screen_time_minutes": null,
+"study_minutes": null,
+"work_minutes": null,
+"custom_habits": [],
+"alcohol_ml": null,
+"cigarettes_count": null
+}
+[2025-11-16 09:55:11] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:55:15] RAW RESPONSE: {
+  "id": "chatcmpl-CcSpMn6AiwdkeCFh6knjOSkuiEajm",
+  "object": "chat.completion",
+  "created": 1763283312,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Please provide information on diet, physical activity, sleep, substance use, or other lifestyle factors to receive an assessment and guidance.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 508,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:55:15] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Please provide information on diet, physical activity, sleep, substance use, or other lifestyle factors to receive an assessment and guidance.",
+  "rate": 0
+}
+[2025-11-16 09:56:19] RAW RESPONSE: {
+  "id": "chatcmpl-CcSqNJOrwAygpSSQFOOP65NXHW8xl",
+  "object": "chat.completion",
+  "created": 1763283375,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:56:19] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:56:19] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:56:24] RAW RESPONSE: {
+  "id": "chatcmpl-CcSqSVEsnJT8qqvq1ZoYiGvghftCc",
+  "object": "chat.completion",
+  "created": 1763283380,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Please provide details about your daily diet, physical activity, sleep patterns, tobacco or alcohol use, medications, and any chronic conditions so I can offer a professional health assessment.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 580,
+    "total_tokens": 863,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:56:24] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Please provide details about your daily diet, physical activity, sleep patterns, tobacco or alcohol use, medications, and any chronic conditions so I can offer a professional health assessment.",
+  "rate": 0
+}
+[2025-11-16 09:56:55] RAW RESPONSE: {
+  "id": "chatcmpl-CcSqxandaugPlIojd1j4KVKmp3Tdc",
+  "object": "chat.completion",
+  "created": 1763283411,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:56:55] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:56:55] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:57:02] RAW RESPONSE: {
+  "id": "chatcmpl-CcSr4qlHMCCjKrJYgjRLZTKS1bokp",
+  "object": "chat.completion",
+  "created": 1763283418,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Please provide information on daily routines, diet, exercise, sleep, and other health behaviors to allow assessment and personalized guidance.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 634,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:57:02] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Please provide information on daily routines, diet, exercise, sleep, and other health behaviors to allow assessment and personalized guidance.",
+  "rate": 0
+}
+[2025-11-16 09:57:15] RAW RESPONSE: {
+  "id": "chatcmpl-CcSrHXu5IQ9u4NEIYLKPulhp4i1MD",
+  "object": "chat.completion",
+  "created": 1763283431,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 547,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 384,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:57:15] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:57:15] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:57:21] RAW RESPONSE: {
+  "id": "chatcmpl-CcSrME4n5BcQdqM9e6zYORjDwZDZI",
+  "object": "chat.completion",
+  "created": 1763283436,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits are described in the input. To provide meaningful guidance, please share details about daily routines such as diet, physical activity, sleep patterns, tobacco or alcohol use, medications, and other health behaviors.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 771,
+    "total_tokens": 1054,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:57:21] RAW CONTENT | {
+  "feedBack": "No health-related habits are described in the input. To provide meaningful guidance, please share details about daily routines such as diet, physical activity, sleep patterns, tobacco or alcohol use, medications, and other health behaviors.",
+  "rate": 0
+}
+[2025-11-16 09:58:57] RAW RESPONSE: {
+  "id": "chatcmpl-CcSsvyZJTkZZocIFQmn9vvcKNAVA3",
+  "object": "chat.completion",
+  "created": 1763283533,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:58:57] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 09:58:57] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 09:59:03] RAW RESPONSE: {
+  "id": "chatcmpl-CcSt1vfDFJURuoGKk3DJLP5FGJkgw",
+  "object": "chat.completion",
+  "created": 1763283539,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits are described in the input. Please provide details on diet, physical activity, sleep, hydration, alcohol and tobacco use, and other lifestyle factors for a health assessment.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 765,
+    "total_tokens": 1048,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 09:59:03] RAW CONTENT | {
+  "feedBack": "No health-related habits are described in the input. Please provide details on diet, physical activity, sleep, hydration, alcohol and tobacco use, and other lifestyle factors for a health assessment.",
+  "rate": 0
+}
+[2025-11-16 10:00:08] RAW RESPONSE: {
+  "id": "chatcmpl-CcSu5a3zltbLOCj1ZOJ1P7ZpCrRhy",
+  "object": "chat.completion",
+  "created": 1763283605,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 483,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 320,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:00:08] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:00:08] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:00:15] RAW RESPONSE: {
+  "id": "chatcmpl-CcSuAHI91LdFOcZXsivD0gMAtJtQt",
+  "object": "chat.completion",
+  "created": 1763283610,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health habits were described in the input. Please provide details about diet, exercise, sleep, and other health-related practices to receive targeted feedback.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 886,
+    "total_tokens": 1169,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 832,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:00:15] RAW CONTENT | {
+  "feedBack": "No health habits were described in the input. Please provide details about diet, exercise, sleep, and other health-related practices to receive targeted feedback.",
+  "rate": 0
+}
+[2025-11-16 10:00:34] RAW RESPONSE: {
+  "id": "chatcmpl-CcSuVlRY9hfjOw6Av74scv85uwFNU",
+  "object": "chat.completion",
+  "created": 1763283631,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:00:34] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:00:34] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:00:41] RAW RESPONSE: {
+  "id": "chatcmpl-CcSubgBSBiz43Rm265rPO99MgaoDx",
+  "object": "chat.completion",
+  "created": 1763283637,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input; cannot assess the healthiness of the individual's lifestyle. Please provide information on diet, physical activity, sleep, hydration, and substance use for a proper evaluation.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 769,
+    "total_tokens": 1052,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:00:41] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input; cannot assess the healthiness of the individual's lifestyle. Please provide information on diet, physical activity, sleep, hydration, and substance use for a proper evaluation.",
+  "rate": 0
+}
+[2025-11-16 10:01:23] RAW RESPONSE: {
+  "id": "chatcmpl-CcSvIyYgXn8pIX8pQxhGIbovLQlLQ",
+  "object": "chat.completion",
+  "created": 1763283680,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 483,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 320,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:01:23] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:01:23] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:01:31] RAW RESPONSE: {
+  "id": "chatcmpl-CcSvNCmMNGCwnU28MkrKyFoOVqO6T",
+  "object": "chat.completion",
+  "created": 1763283685,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Please provide details on diet, physical activity, sleep, smoking or alcohol use, hydration, and any medical conditions so I can offer a concise, professional assessment and guidance.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 900,
+    "total_tokens": 1183,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 832,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:01:31] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Please provide details on diet, physical activity, sleep, smoking or alcohol use, hydration, and any medical conditions so I can offer a concise, professional assessment and guidance.",
+  "rate": 0
+}
+[2025-11-16 10:03:15] RAW RESPONSE: {
+  "id": "chatcmpl-CcSx5RPXJhN2LJ16D7MNBmT8oa8M6",
+  "object": "chat.completion",
+  "created": 1763283791,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 676,
+    "total_tokens": 1005,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:03:15] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:03:15] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:03:21] RAW RESPONSE: {
+  "id": "chatcmpl-CcSxA6YnmfAJ2WbKupg4iX7bhSB8F",
+  "object": "chat.completion",
+  "created": 1763283796,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in your input. To provide accurate feedback and guidance, please share details about daily diet, physical activity, sleep patterns, hydration, caffeine/alcohol use, smoking status, weight goals, and any medical conditions or medications.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 971,
+    "total_tokens": 1254,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 896,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:03:21] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in your input. To provide accurate feedback and guidance, please share details about daily diet, physical activity, sleep patterns, hydration, caffeine/alcohol use, smoking status, weight goals, and any medical conditions or medications.",
+  "rate": 0
+}
+[2025-11-16 10:06:35] RAW RESPONSE: {
+  "id": "chatcmpl-CcT0JH2mvUBNx65owcN6Mc6MTe4od",
+  "object": "chat.completion",
+  "created": 1763283991,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 612,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:06:35] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:06:35] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:06:42] RAW RESPONSE: {
+  "id": "chatcmpl-CcT0Q7FJ5cDJjT4Jhg3djOpv2r0fQ",
+  "object": "chat.completion",
+  "created": 1763283998,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Unable to assess health status or provide tailored guidance based on habits alone. If you share details about your diet, physical activity, sleep, tobacco and alcohol use, medications, or chronic conditions, I can offer evidence-based recommendations.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 591,
+    "total_tokens": 874,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:06:42] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Unable to assess health status or provide tailored guidance based on habits alone. If you share details about your diet, physical activity, sleep, tobacco and alcohol use, medications, or chronic conditions, I can offer evidence-based recommendations.",
+  "rate": 0
+}
+[2025-11-16 10:08:17] RAW RESPONSE: {
+  "id": "chatcmpl-CcT1wxbZicTVLnAkGuVUw7BGOWrKz",
+  "object": "chat.completion",
+  "created": 1763284092,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"sleep_duration_minutes\": null,\n\"exercise_duration_minutes\": null,\n\"exercise_type\": null,\n\"steps\": null,\n\"meals_count\": null,\n\"water_ml\": null,\n\"estimated_calories\": null,\n\"food_items\": [],\n\"coffee_count\": null,\n\"energy_drinks_count\": null,\n\"caffeine_mg_estimate\": null,\n\"mood\": null,\n\"stress_level\": null,\n\"notes\": null,\n\"screen_time_minutes\": null,\n\"study_minutes\": null,\n\"work_minutes\": null,\n\"custom_habits\": [],\n\"alcohol_ml\": null,\n\"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 591,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:08:17] RAW CONTENT | {
+"sleep_duration_minutes": null,
+"exercise_duration_minutes": null,
+"exercise_type": null,
+"steps": null,
+"meals_count": null,
+"water_ml": null,
+"estimated_calories": null,
+"food_items": [],
+"coffee_count": null,
+"energy_drinks_count": null,
+"caffeine_mg_estimate": null,
+"mood": null,
+"stress_level": null,
+"notes": null,
+"screen_time_minutes": null,
+"study_minutes": null,
+"work_minutes": null,
+"custom_habits": [],
+"alcohol_ml": null,
+"cigarettes_count": null
+}
+[2025-11-16 10:08:17] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:08:22] RAW RESPONSE: {
+  "id": "chatcmpl-CcT22daENGCVh46DT06XxHVbGj8dE",
+  "object": "chat.completion",
+  "created": 1763284098,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. Please provide details on daily routines (diet, exercise, sleep duration and quality, hydration, alcohol or tobacco use, stress management, and any medical conditions) so I can assess overall health and offer guidance.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 651,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:08:22] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. Please provide details on daily routines (diet, exercise, sleep duration and quality, hydration, alcohol or tobacco use, stress management, and any medical conditions) so I can assess overall health and offer guidance.",
+  "rate": 0
+}
+[2025-11-16 10:10:35] RAW RESPONSE: {
+  "id": "chatcmpl-CcT4ByMq62BxzeqpGiJ46PZkvWEOO",
+  "object": "chat.completion",
+  "created": 1763284231,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:10:35] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:10:35] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:10:43] RAW RESPONSE: {
+  "id": "chatcmpl-CcT4Hcn5VPh3lDZMmvfOJNVUD7YjO",
+  "object": "chat.completion",
+  "created": 1763284237,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input; therefore a health assessment and rating cannot be derived from the provided text.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 752,
+    "total_tokens": 1035,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 704,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:10:43] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input; therefore a health assessment and rating cannot be derived from the provided text.",
+  "rate": 0
+}
+[2025-11-16 10:11:18] RAW RESPONSE: {
+  "id": "chatcmpl-CcT4riI6YvXZYTAECoZmS79ojz2JZ",
+  "object": "chat.completion",
+  "created": 1763284273,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 547,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 384,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:11:18] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:11:18] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:11:25] RAW RESPONSE: {
+  "id": "chatcmpl-CcT4yB2JdTFeDaP6gX5LRvgRqRi0A",
+  "object": "chat.completion",
+  "created": 1763284280,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the input. To assess health behaviors, please provide details on diet, physical activity, sleep patterns, tobacco and alcohol use, and any chronic conditions.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 637,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:11:25] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the input. To assess health behaviors, please provide details on diet, physical activity, sleep patterns, tobacco and alcohol use, and any chronic conditions.",
+  "rate": 0
+}
+[2025-11-16 10:11:53] RAW RESPONSE: {
+  "id": "chatcmpl-CcT5SaIPpjThYP4vochgjX5y1xQ6M",
+  "object": "chat.completion",
+  "created": 1763284310,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 330,
+    "completion_tokens": 675,
+    "total_tokens": 1005,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:11:53] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:11:53] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:12:00] RAW RESPONSE: {
+  "id": "chatcmpl-CcT5YhHTRWBPIspNE2Ono7NXzUGSL",
+  "object": "chat.completion",
+  "created": 1763284316,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits are described in the input. To assess healthiness or provide guidance, please share details about daily routines (diet, physical activity, sleep, hydration, caffeine/alcohol use, smoking), or other relevant habits.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 284,
+    "completion_tokens": 646,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:12:00] RAW CONTENT | {
+  "feedBack": "No health-related habits are described in the input. To assess healthiness or provide guidance, please share details about daily routines (diet, physical activity, sleep, hydration, caffeine/alcohol use, smoking), or other relevant habits.",
+  "rate": 0
+}
+[2025-11-16 10:13:30] RAW RESPONSE: {
+  "id": "chatcmpl-CcT70MkyuNAqI9Wc5H35mRMCCLTqP",
+  "object": "chat.completion",
+  "created": 1763284406,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 675,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:13:30] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:13:30] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:13:35] RAW RESPONSE: {
+  "id": "chatcmpl-CcT75iICHSVfPI4PBIzlRQoZEJCyt",
+  "object": "chat.completion",
+  "created": 1763284411,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits were described in the text. No assessment of diet, physical activity, sleep, substance use, or other lifestyle factors can be made. Please provide details on daily routines and health behaviours for an informed review.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 645,
+    "total_tokens": 928,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:13:35] RAW CONTENT | {
+  "feedBack": "No health-related habits were described in the text. No assessment of diet, physical activity, sleep, substance use, or other lifestyle factors can be made. Please provide details on daily routines and health behaviours for an informed review.",
+  "rate": 0
+}
+[2025-11-16 10:19:47] RAW RESPONSE: {
+  "id": "chatcmpl-CcTD4YwJGdGWMrowpVTwwV6xNYCmZ",
+  "object": "chat.completion",
+  "created": 1763284782,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 803,
+    "total_tokens": 1132,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:19:47] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:19:47] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:19:54] RAW RESPONSE: {
+  "id": "chatcmpl-CcTDA0D2E74CIvtHJnmUJMYoRUJkr",
+  "object": "chat.completion",
+  "created": 1763284788,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health-related habits are described in the input. To assess health status and provide tailored guidance, please share details such as diet, physical activity, sleep patterns, and any substance use.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 701,
+    "total_tokens": 984,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:19:54] RAW CONTENT | {
+  "feedBack": "No health-related habits are described in the input. To assess health status and provide tailored guidance, please share details such as diet, physical activity, sleep patterns, and any substance use.",
+  "rate": 0
+}
+[2025-11-16 10:22:26] RAW RESPONSE: {
+  "id": "chatcmpl-CcTFfXmoRQEfK62W3cXYMRceuCKqP",
+  "object": "chat.completion",
+  "created": 1763284943,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 611,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 448,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:22:26] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:22:26] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:22:31] RAW RESPONSE: {
+  "id": "chatcmpl-CcTFjwJLWzjAWlWANIquLtDgyGOaE",
+  "object": "chat.completion",
+  "created": 1763284947,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"No health habits were described in the message. To provide accurate feedback and guidance, please share details about your diet, physical activity, sleep patterns, tobacco and alcohol use, hydration, and any medical conditions or medications. Once provided, I can offer tailored, evidence-based recommendations.\",\n  \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 655,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 576,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:22:31] RAW CONTENT | {
+  "feedBack": "No health habits were described in the message. To provide accurate feedback and guidance, please share details about your diet, physical activity, sleep patterns, tobacco and alcohol use, hydration, and any medical conditions or medications. Once provided, I can offer tailored, evidence-based recommendations.",
+  "rate": 0
+}
+[2025-11-16 10:45:46] RAW RESPONSE: {
+  "id": "chatcmpl-CcTc65wI57itl4PsbWiAVAO2HDOkK",
+  "object": "chat.completion",
+  "created": 1763286334,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 540,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": \"Five meals fast food; 6 cups of coffee; 2 energy drinks; slept 2 hours; minimal water.\",\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 1794,
+    "total_tokens": 2159,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1600,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:45:46] RAW CONTENT | {
+  "sleep_duration_minutes": 120,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": 5,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": ["fast food"],
+  "coffee_count": 6,
+  "energy_drinks_count": 2,
+  "caffeine_mg_estimate": 540,
+  "mood": null,
+  "stress_level": null,
+  "notes": "Five meals fast food; 6 cups of coffee; 2 energy drinks; slept 2 hours; minimal water.",
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:45:46] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 120
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 5
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+            [0] => fast food
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 2
+    [caffeine_mg_estimate] => 540
+    [mood] => 
+    [stress_level] => 
+    [notes] => Five meals fast food; 6 cups of coffee; 2 energy drinks; slept 2 hours; minimal water.
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:46:00] RAW RESPONSE: {
+  "id": "chatcmpl-CcTcJsgQtpEpckssZeMrgihwFpY5j",
+  "object": "chat.completion",
+  "created": 1763286347,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"The user reports five fast-food meals in one day, six cups of coffee, two energy drinks, only two hours of sleep the previous night, and minimal water intake. This combination indicates high caffeine consumption, poor sleep, and inadequate hydration alongside multiple fast-food meals, which is unhealthy in the short term and could contribute to adverse effects if continued.\",\n  \"rate\": 2\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 318,
+    "completion_tokens": 2077,
+    "total_tokens": 2395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1984,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:46:00] RAW CONTENT | {
+  "feedBack": "The user reports five fast-food meals in one day, six cups of coffee, two energy drinks, only two hours of sleep the previous night, and minimal water intake. This combination indicates high caffeine consumption, poor sleep, and inadequate hydration alongside multiple fast-food meals, which is unhealthy in the short term and could contribute to adverse effects if continued.",
+  "rate": 2
+}
+[2025-11-16 10:50:03] RAW RESPONSE: {
+  "id": "chatcmpl-CcTgJF7qaIQoDUNaZiS5hWSGgIrwT",
+  "object": "chat.completion",
+  "created": 1763286595,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 700,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 1323,
+    "total_tokens": 1688,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1152,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:50:03] RAW CONTENT | {
+  "sleep_duration_minutes": 120,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": 5,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": ["fast food"],
+  "coffee_count": 6,
+  "energy_drinks_count": 2,
+  "caffeine_mg_estimate": 700,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-16 10:50:03] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 120
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 5
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+            [0] => fast food
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 2
+    [caffeine_mg_estimate] => 700
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-16 10:50:14] RAW RESPONSE: {
+  "id": "chatcmpl-CcTgSvxgscmMm9FKCFIWt6ErE9lIw",
+  "object": "chat.completion",
+  "created": 1763286604,
+  "model": "gpt-5-nano-2025-08-07",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"feedBack\": \"High-risk lifestyle snapshot: five fast-food meals in a day, coupled with six cups of coffee and two energy drinks, two hours of sleep, and minimal water intake. These habits suggest poor dietary quality, heavy stimulant exposure, substantial sleep debt, and dehydration risk. Potential consequences include caffeine-related side effects (jitters, anxiety, palpitations), impaired cognitive function, poor metabolic regulation, and increased dehydration risk. To mitigate risk, consider reducing or avoiding energy drinks, limiting caffeine intake overall, opting for balanced meals with fruits/vegetables, lean protein, and whole grains; increasing daily water intake; prioritizing sleep hygiene and aiming for adequate nightly sleep; distribute meals and avoid late eating. Seek medical attention if you experience chest palpitations, dizziness, severe dehydration, or other concerning symptoms.\",\n  \"rate\": 2\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 318,
+    "completion_tokens": 1528,
+    "total_tokens": 1846,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1344,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
+
+[2025-11-16 10:50:14] RAW CONTENT | {
+  "feedBack": "High-risk lifestyle snapshot: five fast-food meals in a day, coupled with six cups of coffee and two energy drinks, two hours of sleep, and minimal water intake. These habits suggest poor dietary quality, heavy stimulant exposure, substantial sleep debt, and dehydration risk. Potential consequences include caffeine-related side effects (jitters, anxiety, palpitations), impaired cognitive function, poor metabolic regulation, and increased dehydration risk. To mitigate risk, consider reducing or avoiding energy drinks, limiting caffeine intake overall, opting for balanced meals with fruits/vegetables, lean protein, and whole grains; increasing daily water intake; prioritizing sleep hygiene and aiming for adequate nightly sleep; distribute meals and avoid late eating. Seek medical attention if you experience chest palpitations, dizziness, severe dehydration, or other concerning symptoms.",
+  "rate": 2
+}

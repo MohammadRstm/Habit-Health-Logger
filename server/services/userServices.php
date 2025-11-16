@@ -20,10 +20,9 @@ class UserServices{
             throw new Exception("User not found");
         
         // check password
-        $foundUser = $user->toArray();
         $hashedPassword = hash("sha256" , $password);
-        if($hashedPassword === $foundUser["password"]){
-            return $foundUser;
+        if($hashedPassword === $user["password"]){
+            return $user;
         }else{
             throw new Exception("Wrong credentials");
         }

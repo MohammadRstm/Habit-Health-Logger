@@ -1,1 +1,1 @@
-const BASE_URL = "http://localhost:/server";
+const BASE_URL = "http://localhost/Habit-Health-Logger/server";

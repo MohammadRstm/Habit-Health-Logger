@@ -1,7 +1,7 @@
 <?php
-require_once __DIR__ . "/../config.php";
-require_once __DIR__. "/../logs/logMessage.php";
-require_once __DIR__. "/responseService.php";
+require_once __DIR__ . "/../../config.php";
+require_once __DIR__. "/../../logs/logMessage.php";
+require_once __DIR__. "/../responseService.php";
 
 function requestOpenAi($instruction){// call the openAI
     // generate request

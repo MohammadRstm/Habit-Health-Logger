@@ -31,13 +31,13 @@
             <h1>Signup</h1>
 
             <form>
-                <input type="text" placeholder="First name...">
-                <input type="text" placeholder="Last name...">
-                <input type="email" placeholder="Email...">
-                <input type="password" placeholder="Password">
-                <input type="text" placeholder="Date of birth">
+                <input id="firstNameInputElem" type="text" placeholder="First name...">
+                <input id="lastNameInputElem" type="text" placeholder="Last name...">
+                <input id="emailInput" type="email" placeholder="Email...">
+                <input id="passwordInputElem" type="password" placeholder="Password">
+                <input id="birthDateInputElem" type="date" placeholder="Date of birth" min="">
                 
-                <button type="submit">Submit</button>
+                <button id="submitSignupBtn" type="submit">Submit</button>
             </form>
 
             <!-- LOGIN LINK -->
@@ -49,5 +49,6 @@
 
 </body>
 <script src="./../config.js"></script>
+<script src="./../scripts/axios.min.js"></script>
 <script src="./../scripts/signup.js" type="module"></script>
 </html>

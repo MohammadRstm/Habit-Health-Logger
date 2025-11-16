@@ -32,7 +32,7 @@ public static function login(){
 public static function registerUser(){
     $data = json_decode(file_get_contents("php://input") , true);
     if($data){
-        if(!$data["signupInfo"]){
+        if(isset($data["signupInfo"])){   
             $signupInfo = $data["signupInfo"];
             if(isset($signupInfo["email"]) && isset($signupInfo["password"]) &&
                 isset($signupInfo["firstName"]) && isset($signupInfo["lastName"]) &&

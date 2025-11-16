@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    <!-- NAVBAR -->
     <header class="navbar">
         <div class="logo-area">
             <div class="logo"></div>
@@ -25,7 +24,6 @@
         </nav>
     </header>
 
-    <!-- LOGIN BOX -->
     <div class="login-container">
         <div class="login-box">
             <h1>Login</h1>
@@ -34,14 +32,14 @@
                 <input type="email" placeholder="Email...">
                 <input type="password" placeholder="Password">
                 <input type="text" placeholder="Date of birth">
-                
+                <p>Don't have an account? <a href="./signup.html">Sign up</a></p>
                 <button type="submit">Submit</button>
             </form>
         </div>
     </div>
-
+    <script src="./../scripts/axios.min.js"></script>
+    <script src="./../config.js"></script>
+    <script src="./../scripts/login.js" type="module"></script>
 </body>
-<script src="./../config.js"></script>
-<script src="./../scripts/login.js" type="module"></script>
 
 </html>

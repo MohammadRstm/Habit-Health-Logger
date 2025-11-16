@@ -3,11 +3,11 @@
     const logResponseCardElem = document.getElementById("logResponseCard");
 
     submitLogBtnElem.addEventListener('click', async () => {
-        // const user = localStorage.getItem('user');
-        // if (!user) {
-        //     alert("You have to be logged in to use this feature");
-        //     return;
-        // }
+        const user = localStorage.getItem('user');
+        if (!user) {
+            alert("You have to be logged in to use this feature");
+            return;
+        }
 
         logResponseCardElem.classList.add("visible");
         logResponseCardElem.innerHTML = `
@@ -27,14 +27,14 @@
         submitLogBtnElem.disabled = true;
 
         try {
-            // const results = await axios.post(`${BASE_URL}/entry/create/${user.id}`, {
-            //     freeText: logTxt
-            // });
-            // const data = results.data.immediateFeedBack;
+            const results = await axios.post(`${BASE_URL}/entry/create/${user.id}`, {
+                freeText: logTxt
+            });
+            const data = results.data.immediateFeedBack;
             
             setTimeout(() => {
                 const mockResponse = "Based on your daily log, I notice you had a productive day with good exercise and nutrition habits. Your sleep pattern seems consistent, which is excellent for maintaining energy levels. Consider adding more hydration throughout the day to optimize your performance.";
-                populateResponseText(mockResponse);
+                populateResponseText(data);
                 submitLogBtnElem.disabled = false;
             }, 2000);
             

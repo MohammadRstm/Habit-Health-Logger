@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ ."/../models/User.php";
+require_once __DIR__ ."/../logs/logMessage.php";
 require_once __DIR__ ."/../database/db_connection.php";
 // require_once __DIR__ ."/../hashing/hashPassword.php";
 
@@ -73,8 +74,10 @@ class UserServices{
             "email" => $email,
             "firstName" => $firstName,
             "lastName" => $lastName,
-            "birthDate" => $birthDate
+            "birthdate" => $birthDate,
+            "role_id" => 2 // user
         ];
+
 
         // register user
         $newUser = new User($newUserData);

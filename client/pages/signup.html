@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../styles/signup.css" />
+    <title>Signup</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo-area">
+            <div class="logo"></div>
+            <div class="logo-text">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <!-- SIGNUP BOX -->
+    <div class="signup-container">
+        <div class="signup-box">
+            <h1>Signup</h1>
+
+            <form>
+                <input id="firstNameInputElem" type="text" placeholder="First name...">
+                <input id="lastNameInputElem" type="text" placeholder="Last name...">
+                <input id="emailInput" type="email" placeholder="Email...">
+                <input id="passwordInputElem" type="password" placeholder="Password">
+                <input id="birthDateInputElem" type="date" placeholder="Date of birth" min="">
+                
+                <button id="submitSignupBtn" type="submit">Submit</button>
+            </form>
+
+            <!-- LOGIN LINK -->
+            <div class="login-link">
+                Already have an account? <a href="./login.html">Login here</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="./../config.js"></script>
+<script src="./../scripts/axios.min.js"></script>
+<script src="./../scripts/signup.js" type="module"></script>
+</html>

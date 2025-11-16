@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../styles/login.css" />
+    <title>Login</title>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-area">
+            <div class="logo"></div>
+            <div class="logo-text">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a id="aLoginElem"href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Login</h1>
+
+            <form>
+                <input id="emailInput" type="email" placeholder="Email...">
+                <input id="passwordInputElem" type="password" placeholder="Password">
+                <p>Don't have an account? <a href="./signup.html">Sign up</a></p>
+                <button id="submitLoginBtn" type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <script src="./../scripts/axios.min.js"></script>
+    <script src="./../config.js"></script>
+    <script src="./../scripts/login.js" type="module"></script>
+</body>
+
+</html>

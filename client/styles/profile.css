@@ -1,0 +1,157 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        h2 {
+            color: #3498db;
+            font-size: 22px;
+            margin: 25px 0 15px;
+            font-weight: 500;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        
+        .summary {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #3498db;
+        }
+        
+        .summary p {
+            color: #555;
+            font-size: 16px;
+        }
+        
+        .divider {
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 25px 0;
+        }
+        
+        .category {
+            margin-bottom: 25px;
+        }
+        
+        .category-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .percentage {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .sub-items {
+            margin-left: 20px;
+        }
+        
+        .sub-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding: 5px 0;
+        }
+        
+        .sub-item-name {
+            color: #555;
+        }
+        
+        .sub-item-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .highlight-section {
+            margin: 25px 0;
+        }
+        
+        .highlight-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .highlight-items {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .highlight-item {
+            flex: 1;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .highlight-item-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #3498db;
+        }
+        
+        .nutrition-guide {
+            background-color: #e8f4fc;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 30px;
+            border: 1px solid #c5e1f5;
+        }
+        
+        .nutrition-guide p {
+            color: #2c3e50;
+            font-size: 16px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            h2 {
+                font-size: 20px;
+            }
+            
+            .highlight-items {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }

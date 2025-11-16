@@ -42,6 +42,8 @@ class EntryDetails extends Model {
     private ?DateTime $createdAt;
     private ?DateTime $updatedAt;
 
+    protected static string $table = "entry_details";   
+
     public function __construct(array $data) {
         $this->id = $data['id'] ?? null;
         $this->entryId = $data['entry_id'] ?? null;

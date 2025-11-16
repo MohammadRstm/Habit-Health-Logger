@@ -21,9 +21,9 @@ class EntryServices{
             // isnert entery record 
             $newEntry = [
                 "user_id" => $userId,
-                "rawText" => $freeTextEntry,
+                "raw_text" => $freeTextEntry,
                 "entry_details_id" => $inserted_entry_details_id,
-                "entryDate"=>(new DateTime())->format('Y-m-d')
+                "entry_date"=>(new DateTime())->format('Y-m-d')
             ];
             $inserted_entry_id = Entry::create($conn , $newEntry);
             if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");

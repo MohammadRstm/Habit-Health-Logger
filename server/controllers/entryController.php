@@ -4,7 +4,7 @@ require_once __DIR__ ."/../services/responseService.php";
 class EntryController{
     public static function registerEntry($userId){
         $data = json_decode(file_get_contents("php://input") , true);
-        if(!$data){
+        if($data){
             if(isset($data["freeText"]) && $userId){
                 $freeTextEntry = trim($data["freeText"]);
                 try{

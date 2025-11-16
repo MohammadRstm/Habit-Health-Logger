@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ ."/../models/User.php";
+require_once __DIR__ ."/../logs/logMessage.php";
 require_once __DIR__ ."/../database/db_connection.php";
 // require_once __DIR__ ."/../hashing/hashPassword.php";
 
@@ -19,10 +20,9 @@ class UserServices{
             throw new Exception("User not found");
         
         // check password
-        $foundUser = $user->toArray();
         $hashedPassword = hash("sha256" , $password);
-        if($hashedPassword === $foundUser["password"]){
-            return $foundUser;
+        if($hashedPassword === $user["password"]){
+            return $user;
         }else{
             throw new Exception("Wrong credentials");
         }
@@ -73,8 +73,10 @@ class UserServices{
             "email" => $email,
             "firstName" => $firstName,
             "lastName" => $lastName,
-            "birthDate" => $birthDate
+            "birthdate" => $birthDate,
+            "role_id" => 2 // user
         ];
+
 
         // register user
         $newUser = new User($newUserData);

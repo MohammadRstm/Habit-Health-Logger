@@ -1,7 +1,7 @@
 <?php
-require_once __DIR__ . "/../config.php";
-require_once __DIR__. "/../logs/logMessage.php";
-require_once __DIR__. "/responseService.php";
+require_once __DIR__ . "/../../config.php";
+require_once __DIR__. "/../../logs/logMessage.php";
+require_once __DIR__. "/../responseService.php";
 
 function requestOpenAi($instruction){// call the openAI
     // generate request
@@ -14,9 +14,8 @@ function requestOpenAi($instruction){// call the openAI
                     "content" => $instruction
                 )
                 ),
-                "temperature" => 0.3,
-                "max_tokens" => MAX_Tokens,
-                "frequency_penalty" => 0.3,
+                
+                "max_completion_tokens" => MAX_TOKENS,
                 "presence_penalty" => 0 
             ),JSON_UNESCAPED_UNICODE
         );

@@ -37,14 +37,17 @@ function validEntryResponse($response){
     ];
 
     $valid = validateEntryResponse($schema , $decodedContent);
-    if(!$valid) return null;
+    if(!$valid){
+        logMessage("Nu uh");
+        return null;
+    } 
 
     // passed all validations
     logMessage("VALID ENTRY RESPONSE | " . print_r($decodedContent, true));
     return $decodedContent;
 }
 
-function getEntryResposne($freeTextEntry , $retry = 0){
+function getEntryResposne($freeTextEntry){
 
     $instruction = <<<EOD
     You are a strict health data parser. Your ONLY task is to extract health and habit metrics from the user's text and return a JSON object that matches the following schema exactly.
@@ -101,17 +104,17 @@ function getEntryResposne($freeTextEntry , $retry = 0){
         return $decodedContent;
     }else{
         // best effort
-        if($retry < 4){
-            return getEntryResposne($freeTextEntry , $retry + 1);
-        }else{
-            return null;
-        }
+        // if($retry < 4){
+        //     return getEntryResposne($freeTextEntry , $retry + 1);
+        // }else{
+        //     return null;
+        // }
+        return null;
     }  
 }
 
 
 // get immediate feedback
-
 function validateImmediateResponse($response) {
     $decodedContent = validateResponseStructure($response);
     if ($decodedContent === null) {
@@ -162,7 +165,7 @@ function validateImmediateResponse($response) {
 }
 
 
-function getImmediateFeedback($freeTextEntry , $retry = 0){
+function getImmediateFeedback($freeTextEntry ){
     $instruction =<<<EOD
     You are a STRICT and RULE-BOUND health reviewer. 
     You MUST analyze the user's text and return feedback ONLY in the EXACT JSON schema below.
@@ -201,11 +204,12 @@ function getImmediateFeedback($freeTextEntry , $retry = 0){
     if($decodedContent !== null){
         return $decodedContent;
     }else{
-        if($retry < 4){
-            return getImmediateFeedback($freeTextEntry , $retry + 1);
-        }else{
-            return null;
-        }
+        // if($retry < 4){
+        //     return getImmediateFeedback($freeTextEntry , $retry + 1);
+        // }else{
+        //     return null;
+        // }
+        return null;
     }
 }
 

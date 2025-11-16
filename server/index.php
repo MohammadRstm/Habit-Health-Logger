@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . "/routes/apis.php";
+require_once __DIR__ . "/logs/logMessage.php";
 require_once __DIR__ . "/services/responseService.php";
 
 // code's state = ["bugs" => 90%];
@@ -18,9 +19,9 @@ require_once __DIR__ . "/services/responseService.php";
 // admins manage other users , users manage thier habits & own profiles
 // admins can deactivate/activate user accounts or delete their data all together
 
-// testing no fe yet: 
-// user controller
-// entry controller
+// Testing :
+// signup -- working
+// login -- pending 
 
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');

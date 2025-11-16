@@ -6,7 +6,7 @@ require_once __DIR__ ."/openAiServices/weeklySummary.php";
 require_once __DIR__ ."/../models/Entry_Details.php";
 
 class EntryServices{
-    public static function registerEntry($userInfo, $freeTextEntry){
+    public static function registerEntry($userId, $freeTextEntry){
         global $conn;
 
         $entryResponse = getEntryResposne($freeTextEntry);// from openAi services
@@ -20,10 +20,10 @@ class EntryServices{
             if(!$inserted_entry_details_id) throw new Exception("Failed to insert entry details record");
             // isnert entery record 
             $newEntry = [
-                "user_id" => $userInfo["id"],
-                "rawText" => $freeTextEntry,
+                "user_id" => $userId,
+                "raw_text" => $freeTextEntry,
                 "entry_details_id" => $inserted_entry_details_id,
-                "entryDate"=>(new DateTime())->format('Y-m-d')
+                "entry_date"=>(new DateTime())->format('Y-m-d')
             ];
             $inserted_entry_id = Entry::create($conn , $newEntry);
             if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");

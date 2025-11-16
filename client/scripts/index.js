@@ -1,3 +1,5 @@
+import { handleError } from "../utils/handleError";
+
 // Log input & button 
 const submitLogBtnElem = document.getElementById("submitBtn");
 const logInputElem = document.getElementById("logInput");
@@ -30,8 +32,7 @@ submitLogBtnElem.addEventListener('click' , async () =>{
         const data = results.data.immediateFeedBack;
         populateResponseText(data);
     }catch(err){
-        alert("Server error, please try again");
-        console.error(err.message);
+        handleError(err);
     }
 });
 

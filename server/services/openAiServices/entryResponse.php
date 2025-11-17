@@ -89,6 +89,7 @@ function getEntryResposne($freeTextEntry){
 
     Rules:
     - If a field is not mentioned in the text, return null (or empty array for lists).
+    - When to comes to estimates (calories, alcohol) try your best to estimate it, most of the time users won't give you this info it's up to you
     - Convert all durations to minutes.
     - Convert sleep start/end references into total sleep minutes if possible.
     - Convert units: 1 cup of coffee = 90mg caffeine (approx).
@@ -190,6 +191,7 @@ function getImmediateFeedback($freeTextEntry ){
 
     VERY STRICT RULES:
     - "feedBack" MUST be a professional, medical-style summary based ONLY on the health habits mentioned.
+    - focus on giving the user advice on how to better their lifestyle if necessary 
     - "rate" MUST be a number from 0 to 10 (integers OR decimals allowed).
     - If user habits seem healthy → give higher ratings. Poor habits → lower ratings.
     - DO NOT invent health data. ONLY use what is present in the text.

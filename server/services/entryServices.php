@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ ."/../database/db_connection.php";
 require_once __DIR__ ."/../models/Entry.php";
+require_once __DIR__ ."/../models/User.php";
 require_once __DIR__ ."/openAiServices/entryResponse.php";
 require_once __DIR__ ."/openAiServices/weeklySummary.php";
 require_once __DIR__ ."/../models/Entry_Details.php";
@@ -15,29 +16,37 @@ class EntryServices{
 
             $entryResponse["food_items"] = json_encode($entryResponse["food_items"]);
             $entryResponse["custom_habits"] = json_encode($entryResponse["custom_habits"]);
-
             $inserted_entry_details_id = EntryDetails::create($conn , $entryResponse);
+
             if(!$inserted_entry_details_id) throw new Exception("Failed to insert entry details record");
-            // isnert entery record 
+            // insert entery record 
             $newEntry = [
                 "user_id" => $userId,
                 "raw_text" => $freeTextEntry,
                 "entry_details_id" => $inserted_entry_details_id,
                 "entry_date"=>(new DateTime())->format('Y-m-d')
             ];
+
             $inserted_entry_id = Entry::create($conn , $newEntry);
             if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");
-            // get immediate response to show for user
-            $immediateResponse = getImmediateFeedback($freeTextEntry);
-            if($immediateResponse == null) throw new Exception("Failed to get immediate feed back");
+
             return [
                 "insertedEntryDetailsId" => $inserted_entry_details_id,
                 "insertedEntryId" => $inserted_entry_id,
-                "immediateFeedBack" => $immediateResponse
+                "entryDetails" => $entryResponse
             ];
         }else{
             throw new Exception("Failed to get Ai's review");
         }
+    }
+
+    public static function getFeedBack($freeTextEntry){
+        $immediateResponse = getImmediateFeedback($freeTextEntry);
+        if($immediateResponse == null) throw new Exception("Failed to get immediate feed back");
+
+        return[
+            "immediateFeedBack" => $immediateResponse
+        ];
     }
 
     public static function getWeeklySummary($userId){

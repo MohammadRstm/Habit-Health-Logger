@@ -8,8 +8,20 @@ class EntryController{
             if(isset($data["freeText"]) && $userId){
                 $freeTextEntry = trim($data["freeText"]);
                 try{
+                    // get feedback & send it to user first
+                    $immediateFeeBack = EntryServices::getFeedBack($freeTextEntry);
+                    $response = ResponseService::okResponse( $immediateFeeBack);
+
+                    self::sendImmediateResponse($response);
+
+                    // save entry & entry details
                     $entryResponse = EntryServices::registerEntry($userId , $freeTextEntry);
-                    echo ResponseService::okResponse( $entryResponse);
+
+                    // update tracked habit
+                    $updated_habits = HabitServices::updateHabits($userId , $entryResponse["entryDetials"]);
+                    if($updated_habits) echo ResponseService::okResponse("habits updated successfully");
+                    else echo ResponseService::errorResponse(["message" => "failed to upgrade habits"]);
+                    
                 }catch(Exception $ex){
                     echo ResponseService::errorResponse(["message" => "Failed to register entry" . $ex->getMessage()]);
                 }
@@ -33,6 +45,33 @@ class EntryController{
             echo ResponseService::errorResponse(["message" => "Failed to get weekly summary ". $ex->getMessage()]);
         }
     }
+
+    // close the http request and send data
+    private static function sendImmediateResponse($response) {
+        // turn off output buffering
+        while (ob_get_level() > 0) {
+            ob_end_clean();
+        }
+
+
+        // tell browser we're done sending data
+        header("Content-Type: application/json");
+        header("Connection: close");
+        header("Content-Length: " . strlen($response));
+
+        // send response
+        echo $response;
+
+        // flush it
+        flush();
+        // just took it off of someone in overflaw don't know what it does
+        if (function_exists('fastcgi_finish_request')) {
+            fastcgi_finish_request(); 
+        }else{
+            ignore_user_abort(true);
+        }
+    }
+ 
 
 
 

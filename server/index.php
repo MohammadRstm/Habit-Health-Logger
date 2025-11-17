@@ -21,7 +21,8 @@ require_once __DIR__ . "/services/responseService.php";
 
 // Testing :
 // signup -- working
-// login -- pending 
+// login -- working 
+// index -- working
 
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');

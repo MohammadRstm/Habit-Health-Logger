@@ -11,6 +11,9 @@ $apis = [
         "editLog" => "editLog",
         "deleteLog" => "deleteLog"
     ]],
+    "habit" => ["controller" => "habitController" , "reqMethod" =>[
+        "getUserHabits" => "getUserHabits"
+    ]]
 ];
 
 

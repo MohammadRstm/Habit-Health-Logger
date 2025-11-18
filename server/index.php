@@ -13,11 +13,16 @@ require_once __DIR__ . "/services/responseService.php";
 // users should have the ability to review previous entries and edit/delete it
 // users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us -- we need to implement the fe to finish this 
 // habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them
-// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well -- maybe done
+// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well -- done
 
 // admin pannel integration -- fe to finish this -- not done
 // admins manage other users , users manage thier habits & own profiles
 // admins can deactivate/activate user accounts or delete their data all together
+
+// we need to rethink the way we deliver weekly summaries
+// everytime a user registers a log, we add the log and its details then update the habits
+// now we must also update the weekly summary, add an update weekly summary, based on the current date we know
+// what weekly summary to update, this opens the door to weekly comparisons
 
 // Testing :
 // signup -- working

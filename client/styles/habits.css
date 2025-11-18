@@ -151,7 +151,7 @@ body {
 }
 
 /* Active Habits Table Styling */
-#yourHabits table {
+#yourHabits table , #logsTable{
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
@@ -160,27 +160,27 @@ body {
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-#yourHabits th {
+#yourHabits th , #logsTable th{
     background: var(--brown-dark);
     color: white;
     padding: 15px;
     text-align: left;
 }
 
-#yourHabits td {
+#yourHabits td , #logsTable td{
     padding: 15px;
     border-bottom: 1px solid #eee;
 }
 
-#yourHabits tr:nth-child(even) {
+#yourHabits tr:nth-child(even) , #logsTable tr:nth-child(even){
     background-color: #f9f9f9;
 }
 
-#yourHabits tr:hover {
+#yourHabits tr:hover , #logsTable tr:hover{
     background-color: #f0f0f0;
 }
 
-.toggleBtn {
+.toggleBtn , .deleteEntryBtn , .editModeBtn , #submitEntryBtn{
     padding: 8px 14px;
     background: var(--aILightOrange);
     border: none;
@@ -190,12 +190,23 @@ body {
     transition: 0.3s;
     font-weight: 600;
 }
-.deleteBtn{
+.deleteBtn , .deleteEntryBtn{
     background: var(red);
 }
 
-.toggleBtn:hover {
+.toggleBtn:hover  ,.deleteEntryBtn:hover , .editModeBtn:hover , #submitEntryBtn:hover {
     background: #b30066;
+}
+
+#rawTextInput {
+width: 100%;
+padding: 24px;
+background: white;
+border-radius: 15px;
+font-size: 16px;
+background-origin: border-box;
+resize: vertical;
+overflow: auto;
 }
 
 /* Responsive */

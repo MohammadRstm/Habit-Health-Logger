@@ -195,6 +195,10 @@ function populateTable(){
 }
 
 async function init(){
+    // loading state : 
+    weeklyOverallSummary.innerHTML = `<div class="spinner"></div>`;
+    document.getElementById("graphPlaceHolder").innerHTML = `<div class="spinner"></div>`;
+    habitsTableElem.innerHTML = `<div class="spinner"></div>`;
     // init weekly summary
     await loadWeeklySummary();
     if(!weeklySummary) return;

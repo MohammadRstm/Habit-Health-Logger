@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Logs</title>
+    <!-- <link rel="stylesheet" href="./../styles/styles.css"> -->
+    <link rel="stylesheet" href="./../styles/habits.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-area">
+            <div class="logo"></div>
+            <div class="logo-text">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a href="./habits.html">Habits</a>
+            <a id="loginLink" href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Your Logs</h2>
+            </div>
+
+            <div id="logsTable"></div>
+        </section>
+
+    </main>
+
+    <script src="./../config.js"></script>
+    <script src="./../scripts/axios.min.js"></script>
+    <script src="./../scripts/userLogs.js" type="module"></script>
+</body>
+</html>

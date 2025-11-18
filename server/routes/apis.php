@@ -4,6 +4,9 @@ $apis = [
     "entry" => ["controller" => "entryController" , "reqMethod" =>[
         "create" => "registerEntry",
         "weeklySummary" => "getWeeklySummary",
+        "userLogs" => "getUserLogs",
+        "deleteEntry" => "deleteUserEntry",
+        "updateEntry" => "updateUserEntry"
     ]],
     "user" => [ "controller" => "userController" , "reqMethod" => [
         "register" => "registerUser",

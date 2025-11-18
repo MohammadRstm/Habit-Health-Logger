@@ -8,63 +8,55 @@
     <title>Nutrition Coach</title>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Habits & Health Logger</h1>
-            <h2>Nutrition Coach</h2>
-            <nav class="profile-nav">
-                <a href="#" class="profile-link">Profile</a>
-            </nav>
-        </header>
-        
+
+    <header class="navbar">
+        <div class="logo-area">
+            <img src="../assets/logo.png" class="logo"></img>
+            <div class="logo-text">
+                <a class="logo-home-link" href="../index.html">
+                    <h2>Habits & Health</h2>
+                    <p>Logger</p>
+                </a>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a href="./habits.html">Habits</a>
+            <a id="loginLink" href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">        
         <main>
             <section class="goal-section">
                 <h3>What is your goal...</h3>
+                <input name="goal-checkbox" type="radio" checked value="loseWeight" /> Lose Weight
+                <input name="goal-checkbox" type="radio"  value="gainWeight" /> Gain Weight
+                <input name="goal-checkbox" type="radio"  value="beacomeLean" /> Become lean
+                <input name="goal-checkbox" type="radio"  value="gainMuscles" /> Gain Muscles
+                <input name="goal-checkbox" type="radio"  value="healthy" /> Be healthy in general
             </section>
+
+            <section class="advice-mode">
+                <input name="goal-mode" type="radio" checked value="easy" /> Leanient
+                <input name="goal-mode" type="radio"  value="medium" /> Normal
+                <input name="goal-mode" type="radio"  value="hard" /> Strict 
+            </section>
+
+            <button id="submitBtn">Submit</button>
             
-            <section class="summary-section">
+            <section class="summary-section hidden">
                 <h3>Weekly nutrition based summary</h3>
-                <p>- bla bla bla bla</p>
-            </section>
-            
-            <div class="divider"></div>
-            
-            <section class="stats-section">
-                <div class="stat-category">
-                    <div class="stat-item">
-                        <span class="stat-label">Conservative</span>
-                        <span class="stat-value">51.3%</span>
-                    </div>
-                </div>
-                
-                <div class="stat-subcategory">
-                    <div class="stat-item">
-                        <span class="stat-label">Bisc</span>
-                        <span class="stat-value">17.5%</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">MDP</span>
-                        <span class="stat-value">6.2%</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">Incl.</span>
-                        <span class="stat-value">1.0%</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">Vacant</span>
-                        <span class="stat-value">0.3%</span>
-                    </div>
-                </div>
-                
-                <div class="stat-category">
-                    <div class="stat-item">
-                        <span class="stat-label">Liberal</span>
-                        <span class="stat-value">43.7%</span>
-                    </div>
-                </div>
+                <p id="ai-advice"></p>
+                <h3>Plan</h3>
+                <p id="ai-plan"></p>
             </section>
         </main>
     </div>
-    <script src="./../scripts/nutritionist.js"></script>
+    <script src="./../config.js"></script>
+    <script src="./../scripts/packages/axios.min.js"></script>
+    <script src="./../scripts/nutritionist.js" type="module"></script>
 </body>
 </html>

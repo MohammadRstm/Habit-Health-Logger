@@ -1,8 +1,17 @@
+import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
 import { handleError } from "../utils/handleError.js";
 
+// DOM elements
 const logsTabelElem = document.getElementById("logsTable");
+const aLoginElem = document.getElementById("loginLink");
+
 // get token
 const token = JSON.parse(localStorage.getItem('token'));
+checkIfLoggedIn(token , aLoginElem);
+
+if(!token){
+    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+}
 
 // states
 let userLogs = [];// used to manage user logs
@@ -45,7 +54,7 @@ const populateLogsTable = () =>{
                 <td> ${l.id} </td>
                 <td> ${
                         toBeEdited === l.id ?
-                            `<input id ="rawTextInput" value="${l.raw_text}" />`
+                            `<textarea id="rawTextInput">${l.raw_text}</textarea>`
                         :
                             l.raw_text 
                     } 

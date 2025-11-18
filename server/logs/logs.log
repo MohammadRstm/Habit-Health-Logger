@@ -1,14 +1,14 @@
-[2025-11-18 03:01:25] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5JyMHeQqmAX7t2XCZN8ywSz3aMg",
+[2025-11-18 22:02:01] RAW RESPONSE: {
+  "id": "chatcmpl-CdN7Gj88gFznNiRowigwO5KCBqkPH",
   "object": "chat.completion",
-  "created": 1763431282,
+  "created": 1763499686,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in one day, excessive caffeine intake from six cups of coffee and two energy drinks, minimal hydration, and only sleeping for two hours are practices that can potentially lead to negative health outcomes such as cardiovascular issues, sleep disturbances, dehydration, and nutritional deficiencies. It is advisable to balance your diet with nutritious foods, limit caffeine consumption, ensure adequate hydration by drinking water regularly, and aim for 7-9 hours of sleep per night to enhance overall health.\",\n    \"rate\": 2\n}",
+        "content": "{\n\"analysis\": \"Based on last week's data, it's evident that improving sleep quality, meal choices, and hydration should be prioritized. On November 17, your strong commitment to exercise and a decent sleep of 11 hours shows good potential, but the energy drink and food choices (e.g., pizza and ice for dinner) do not align well with your weight loss goal. On November 18, there was a significant drop in sleep to only 2 hours, and the intake included a high amount of caffeine and calories, predominantly from fast food, which poses a risk to your health and contradicts the weight loss goal. The inconsistent meal pattern and extreme caffeine intake suggest a possible tendency to rely on unhealthy ways to manage energy levels and stress, which could be detrimental in the long run.\",\n\"plan\": \"For the coming week, let's focus on establishing a consistent and sustainable routine aligned with an 'easy' level of difficulty: 1. **Calorie Intake**: Aim for between 1600-1800 calories per day, focusing on nutritionally dense foods. Plan your meals to include lean proteins, whole grains, and plenty of vegetables. Avoid processed fast foods and high-sugar snacks. 2. **Meals**: Try to have 3-4 well-balanced meals per day. Incorporate a variety of food to avoid monotony and control hunger better. 3. **Exercise**: Continue with your gym sessions focusing on cardio and weights, but aim for 3 sessions per week, each lasting about 60-90 minutes. Include one day of light activity like walking or yoga to help recovery. 4. **Hydration**: Aim to drink at least 2 liters of water daily. Minimize caffeinated beverages to no more than 2 cups of coffee per day and avoid energy drinks. 5. **Sleep**: Prioritize 7-8 hours of consistent quality sleep every night. Practicing good sleep hygiene by reducing screen time before bed and maintaining a regular sleep schedule can be beneficial. 6. **Daily Habits**: Introduce at least 30 minutes of some downtime or relaxing activity such as meditation, reading, or a walk in nature to help manage stress levels effectively.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -17,9 +17,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 341,
-    "completion_tokens": 111,
-    "total_tokens": 452,
+    "prompt_tokens": 1312,
+    "completion_tokens": 452,
+    "total_tokens": 1764,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -35,21 +35,17 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:01:25] RAW CONTENT | {
-    "feedBack": "Consuming five fast food meals in one day, excessive caffeine intake from six cups of coffee and two energy drinks, minimal hydration, and only sleeping for two hours are practices that can potentially lead to negative health outcomes such as cardiovascular issues, sleep disturbances, dehydration, and nutritional deficiencies. It is advisable to balance your diet with nutritious foods, limit caffeine consumption, ensure adequate hydration by drinking water regularly, and aim for 7-9 hours of sleep per night to enhance overall health.",
-    "rate": 2
-}
-[2025-11-18 03:01:36] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5K31qLyCNs5ZqvR1I2ksDRTWsEs",
+[2025-11-18 22:02:01] RAW RESPONSE |{
+  "id": "chatcmpl-CdN7Gj88gFznNiRowigwO5KCBqkPH",
   "object": "chat.completion",
-  "created": 1763431287,
+  "created": 1763499686,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": 4000,\n  \"food_items\": [\n    \"fast food\"\n  ],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"Based on last week's data, it's evident that improving sleep quality, meal choices, and hydration should be prioritized. On November 17, your strong commitment to exercise and a decent sleep of 11 hours shows good potential, but the energy drink and food choices (e.g., pizza and ice for dinner) do not align well with your weight loss goal. On November 18, there was a significant drop in sleep to only 2 hours, and the intake included a high amount of caffeine and calories, predominantly from fast food, which poses a risk to your health and contradicts the weight loss goal. The inconsistent meal pattern and extreme caffeine intake suggest a possible tendency to rely on unhealthy ways to manage energy levels and stress, which could be detrimental in the long run.\",\n\"plan\": \"For the coming week, let's focus on establishing a consistent and sustainable routine aligned with an 'easy' level of difficulty: 1. **Calorie Intake**: Aim for between 1600-1800 calories per day, focusing on nutritionally dense foods. Plan your meals to include lean proteins, whole grains, and plenty of vegetables. Avoid processed fast foods and high-sugar snacks. 2. **Meals**: Try to have 3-4 well-balanced meals per day. Incorporate a variety of food to avoid monotony and control hunger better. 3. **Exercise**: Continue with your gym sessions focusing on cardio and weights, but aim for 3 sessions per week, each lasting about 60-90 minutes. Include one day of light activity like walking or yoga to help recovery. 4. **Hydration**: Aim to drink at least 2 liters of water daily. Minimize caffeinated beverages to no more than 2 cups of coffee per day and avoid energy drinks. 5. **Sleep**: Prioritize 7-8 hours of consistent quality sleep every night. Practicing good sleep hygiene by reducing screen time before bed and maintaining a regular sleep schedule can be beneficial. 6. **Daily Habits**: Introduce at least 30 minutes of some downtime or relaxing activity such as meditation, reading, or a walk in nature to help manage stress levels effectively.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -58,9 +54,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 401,
-    "completion_tokens": 167,
-    "total_tokens": 568,
+    "prompt_tokens": 1312,
+    "completion_tokens": 452,
+    "total_tokens": 1764,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -76,20 +72,185 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:01:36] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
+[2025-11-18 22:02:01] RAW CONTENT | {
+"analysis": "Based on last week's data, it's evident that improving sleep quality, meal choices, and hydration should be prioritized. On November 17, your strong commitment to exercise and a decent sleep of 11 hours shows good potential, but the energy drink and food choices (e.g., pizza and ice for dinner) do not align well with your weight loss goal. On November 18, there was a significant drop in sleep to only 2 hours, and the intake included a high amount of caffeine and calories, predominantly from fast food, which poses a risk to your health and contradicts the weight loss goal. The inconsistent meal pattern and extreme caffeine intake suggest a possible tendency to rely on unhealthy ways to manage energy levels and stress, which could be detrimental in the long run.",
+"plan": "For the coming week, let's focus on establishing a consistent and sustainable routine aligned with an 'easy' level of difficulty: 1. **Calorie Intake**: Aim for between 1600-1800 calories per day, focusing on nutritionally dense foods. Plan your meals to include lean proteins, whole grains, and plenty of vegetables. Avoid processed fast foods and high-sugar snacks. 2. **Meals**: Try to have 3-4 well-balanced meals per day. Incorporate a variety of food to avoid monotony and control hunger better. 3. **Exercise**: Continue with your gym sessions focusing on cardio and weights, but aim for 3 sessions per week, each lasting about 60-90 minutes. Include one day of light activity like walking or yoga to help recovery. 4. **Hydration**: Aim to drink at least 2 liters of water daily. Minimize caffeinated beverages to no more than 2 cups of coffee per day and avoid energy drinks. 5. **Sleep**: Prioritize 7-8 hours of consistent quality sleep every night. Practicing good sleep hygiene by reducing screen time before bed and maintaining a regular sleep schedule can be beneficial. 6. **Daily Habits**: Introduce at least 30 minutes of some downtime or relaxing activity such as meditation, reading, or a walk in nature to help manage stress levels effectively."
+}
+[2025-11-18 22:07:38] RAW RESPONSE: {
+  "id": "chatcmpl-CdND9k8g86KN9PRoTiktjy1cG6gmS",
+  "object": "chat.completion",
+  "created": 1763500051,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The user shows a varied sleep pattern with possible insufficient rest over the observed period. Exercise activities include strength and aerobic training, but inconsistent. Meal consumption is high with significant caloric intake on certain days. Hydration levels and consumption specifics (like water intake) are unclear due to missing data. The user consumes a high level of caffeine, primarily from coffee and energy drinks, which may affect sleep quality. No alcohol was reported. Regular health monitoring is recommended to better understand patterns and improve lifestyle choices.\",\n    \"sleep_duration_minutes\": 390,\n    \"exercise_duration_minutes\": 60,\n    \"exercise_types\": \"cardio and weight lifting\",\n    \"steps\": null,\n    \"meals_count\": 4,\n    \"water_ml\": null,\n    \"estimated_calories\": 2900,\n    \"coffee_count\": 6,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 400,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [\"touched grass\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1351,
+    "completion_tokens": 264,
+    "total_tokens": 1615,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 22:07:38] RAW CONTENT | {
+    "overallSummary": "The user shows a varied sleep pattern with possible insufficient rest over the observed period. Exercise activities include strength and aerobic training, but inconsistent. Meal consumption is high with significant caloric intake on certain days. Hydration levels and consumption specifics (like water intake) are unclear due to missing data. The user consumes a high level of caffeine, primarily from coffee and energy drinks, which may affect sleep quality. No alcohol was reported. Regular health monitoring is recommended to better understand patterns and improve lifestyle choices.",
+    "sleep_duration_minutes": 390,
+    "exercise_duration_minutes": 60,
+    "exercise_types": "cardio and weight lifting",
+    "steps": null,
+    "meals_count": 4,
+    "water_ml": null,
+    "estimated_calories": 2900,
+    "coffee_count": 6,
+    "energy_drinks_count": 1,
+    "caffeine_mg_estimate": 400,
+    "mood": null,
+    "stress_level": null,
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": null,
+    "custom_habits": ["touched grass"],
+    "alcohol_ml": 0,
+    "cigarettes_count": null
+}
+[2025-11-18 22:07:38] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The user shows a varied sleep pattern with possible insufficient rest over the observed period. Exercise activities include strength and aerobic training, but inconsistent. Meal consumption is high with significant caloric intake on certain days. Hydration levels and consumption specifics (like water intake) are unclear due to missing data. The user consumes a high level of caffeine, primarily from coffee and energy drinks, which may affect sleep quality. No alcohol was reported. Regular health monitoring is recommended to better understand patterns and improve lifestyle choices.
+    [sleep_duration_minutes] => 390
+    [exercise_duration_minutes] => 60
+    [exercise_types] => cardio and weight lifting
+    [steps] => 
+    [meals_count] => 4
+    [water_ml] => 
+    [estimated_calories] => 2900
+    [coffee_count] => 6
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 400
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+            [0] => touched grass
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 
+)
+
+[2025-11-18 22:09:45] RAW RESPONSE: {
+  "id": "chatcmpl-CdNFHKDVG1HGb2CZ00o5pZSqKSCB2",
+  "object": "chat.completion",
+  "created": 1763500183,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"The content provided does not offer sufficient context or specific information regarding health habits. For meaningful health feedback, specific habits or concerns related to sexual health should be mentioned.\",\n    \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 47,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 22:09:45] RAW CONTENT | {
+    "feedBack": "The content provided does not offer sufficient context or specific information regarding health habits. For meaningful health feedback, specific habits or concerns related to sexual health should be mentioned.",
+    "rate": 0
+}
+[2025-11-18 22:09:53] RAW RESPONSE: {
+  "id": "chatcmpl-CdNFL7fZrHKWOc1SYk1Snulgp1khp",
+  "object": "chat.completion",
+  "created": 1763500187,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 153,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 22:09:53] RAW CONTENT | {
+  "sleep_duration_minutes": null,
   "exercise_duration_minutes": null,
   "exercise_type": null,
   "steps": null,
-  "meals_count": 5,
+  "meals_count": null,
   "water_ml": null,
-  "estimated_calories": 4000,
-  "food_items": [
-    "fast food"
-  ],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
   "mood": null,
   "stress_level": null,
   "notes": null,
@@ -100,23 +261,22 @@
   "alcohol_ml": null,
   "cigarettes_count": null
 }
-[2025-11-18 03:01:36] VALID ENTRY RESPONSE | Array
+[2025-11-18 22:09:53] VALID ENTRY RESPONSE | Array
 (
-    [sleep_duration_minutes] => 120
+    [sleep_duration_minutes] => 
     [exercise_duration_minutes] => 
     [exercise_type] => 
     [steps] => 
-    [meals_count] => 5
+    [meals_count] => 
     [water_ml] => 
-    [estimated_calories] => 4000
+    [estimated_calories] => 
     [food_items] => Array
         (
-            [0] => fast food
         )
 
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
     [mood] => 
     [stress_level] => 
     [notes] => 
@@ -131,17 +291,17 @@
     [cigarettes_count] => 
 )
 
-[2025-11-18 03:04:22] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5Miun5DZfgwTzkSfpSeKtJYACUv",
+[2025-11-18 22:09:55] RAW RESPONSE: {
+  "id": "chatcmpl-CdNFT89R9ZRdxB1S62nfg1jHuX9nW",
   "object": "chat.completion",
-  "created": 1763431452,
+  "created": 1763500195,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"It appears that Mohammad has engaged in some significant physical activity, however, there is a concerning pattern of potentially detrimental dietary choices and insufficient sleep on multiple days. The high consumption of caffeinated beverages coupled with the irregular sleep pattern could be contributing to Mohammad's stress levels. It's imperative to address these patterns for better overall health.\",\n    \"sleep_duration_minutes\": 310,\n    \"exercise_duration_minutes\": 90,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 4.17,\n    \"water_ml\": 50,\n    \"estimated_calories\": 2900,\n    \"coffee_count\": 3,\n    \"energy_drinks_count\": 1.2,\n    \"caffeine_mg_estimate\": 470,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 330,\n    \"cigarettes_count\": null\n}",
+        "content": "[]",
         "refusal": null,
         "annotations": []
       },
@@ -150,9 +310,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 2263,
-    "completion_tokens": 233,
-    "total_tokens": 2496,
+    "prompt_tokens": 615,
+    "completion_tokens": 1,
+    "total_tokens": 616,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -168,1813 +328,55 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:04:22] RAW CONTENT | {
-    "overallSummary": "It appears that Mohammad has engaged in some significant physical activity, however, there is a concerning pattern of potentially detrimental dietary choices and insufficient sleep on multiple days. The high consumption of caffeinated beverages coupled with the irregular sleep pattern could be contributing to Mohammad's stress levels. It's imperative to address these patterns for better overall health.",
-    "sleep_duration_minutes": 310,
-    "exercise_duration_minutes": 90,
-    "exercise_types": "cardio and weight lifting, run",
+[2025-11-18 22:09:55] RAW CONTENT | []
+[2025-11-18 22:09:55] ERROR UPDATING HABITS | Response structure error
+[2025-11-18 22:16:29] RAW RESPONSE: {
+  "id": "chatcmpl-CdNLh6X1HUkXzhsFxEfROwLhAbSiA",
+  "object": "chat.completion",
+  "created": 1763500581,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The individual demonstrated a varied health routine with some instances of high activity and significant rest disparities as indicated by fluctuating sleep patterns and exercise inconsistencies. High caffeine intake from coffee and energy drinks could pose health risks. Nutrition intake is imbalanced with high-calorie meals and insufficient hydration, evident from the missing data on water intake. Attention to consistent exercise, nutritional balance, and sleep regularity is advised.\",\n    \"sleep_duration_minutes\": 390,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting\",\n    \"steps\": null,\n    \"meals_count\": 4,\n    \"water_ml\": null,\n    \"estimated_calories\": 2900,\n    \"coffee_count\": 6,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 400,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1600,
+    "completion_tokens": 240,
+    "total_tokens": 1840,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 22:16:29] RAW CONTENT | {
+    "overallSummary": "The individual demonstrated a varied health routine with some instances of high activity and significant rest disparities as indicated by fluctuating sleep patterns and exercise inconsistencies. High caffeine intake from coffee and energy drinks could pose health risks. Nutrition intake is imbalanced with high-calorie meals and insufficient hydration, evident from the missing data on water intake. Attention to consistent exercise, nutritional balance, and sleep regularity is advised.",
+    "sleep_duration_minutes": 390,
+    "exercise_duration_minutes": 120,
+    "exercise_types": "cardio and weight lifting",
     "steps": null,
-    "meals_count": 4.17,
-    "water_ml": 50,
+    "meals_count": 4,
+    "water_ml": null,
     "estimated_calories": 2900,
-    "coffee_count": 3,
-    "energy_drinks_count": 1.2,
-    "caffeine_mg_estimate": 470,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 330,
-    "cigarettes_count": null
-}
-[2025-11-18 03:04:22] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => It appears that Mohammad has engaged in some significant physical activity, however, there is a concerning pattern of potentially detrimental dietary choices and insufficient sleep on multiple days. The high consumption of caffeinated beverages coupled with the irregular sleep pattern could be contributing to Mohammad's stress levels. It's imperative to address these patterns for better overall health.
-    [sleep_duration_minutes] => 310
-    [exercise_duration_minutes] => 90
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 4.17
-    [water_ml] => 50
-    [estimated_calories] => 2900
-    [coffee_count] => 3
-    [energy_drinks_count] => 1.2
-    [caffeine_mg_estimate] => 470
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 330
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:04:53] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5NKHUCVrPmd63rlElsAQ0CZW7aj",
-  "object": "chat.completion",
-  "created": 1763431490,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five meals of fast food in a single day can significantly increase caloric intake and contribute to poor nutritional quality, possibly leading to health issues such as obesity and cardiovascular diseases. Excessive caffeine intake from six cups of coffee and two energy drinks can lead to dehydration, anxiety, heart palpitations, and disturbed sleep patterns. It is advisable to moderate caffeine consumption and consider healthier meal options. Sleeping for only 2 hours is substantially below recommended levels and can impair cognitive function and overall health. Hydration is crucial and should be prioritized especially on days with physical activities like running. Incorporating regular water intake, balanced meals, reducing caffeine, and ensuring adequate sleep would greatly improve health.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 152,
-    "total_tokens": 513,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:04:53] RAW CONTENT | {
-    "feedBack": "Consuming five meals of fast food in a single day can significantly increase caloric intake and contribute to poor nutritional quality, possibly leading to health issues such as obesity and cardiovascular diseases. Excessive caffeine intake from six cups of coffee and two energy drinks can lead to dehydration, anxiety, heart palpitations, and disturbed sleep patterns. It is advisable to moderate caffeine consumption and consider healthier meal options. Sleeping for only 2 hours is substantially below recommended levels and can impair cognitive function and overall health. Hydration is crucial and should be prioritized especially on days with physical activities like running. Incorporating regular water intake, balanced meals, reducing caffeine, and ensuring adequate sleep would greatly improve health.",
-    "rate": 2
-}
-[2025-11-18 03:04:59] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5NO9XMKKWQzgpMfpn4XNa9pkj6h",
-  "object": "chat.completion",
-  "created": 1763431494,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 163,
-    "total_tokens": 583,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:04:59] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "running",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": null,
-  "estimated_calories": null,
-  "food_items": ["fast food"],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:04:59] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:07:55] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5QGkrKie2yzwIchbcJ9oxW2fJWs",
-  "object": "chat.completion",
-  "created": 1763431672,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five meals consisting solely of fast food is excessive in calories and typically lacks nutritional balance. The intake of six cups of coffee coupled with two energy drinks significantly exceeds recommended caffeine limits, potentially leading to sleep disturbances and increased heart rate. A short sleep duration of only 2 hours is insufficient for optimal health and can negatively affect mental and physical performance. It's concerning that water intake was also minimal. Regular hydration is crucial especially when engaging in physical activities, such as the 2-hour run you mentioned, to maintain bodily functions and prevent dehydration.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 124,
-    "total_tokens": 485,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:07:55] RAW CONTENT | {
-    "feedBack": "Consuming five meals consisting solely of fast food is excessive in calories and typically lacks nutritional balance. The intake of six cups of coffee coupled with two energy drinks significantly exceeds recommended caffeine limits, potentially leading to sleep disturbances and increased heart rate. A short sleep duration of only 2 hours is insufficient for optimal health and can negatively affect mental and physical performance. It's concerning that water intake was also minimal. Regular hydration is crucial especially when engaging in physical activities, such as the 2-hour run you mentioned, to maintain bodily functions and prevent dehydration.",
-    "rate": 2
-}
-[2025-11-18 03:07:55] Entering Register Entry
-[2025-11-18 03:08:01] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5QL1lQwg9miKnCMMj96rQwui5s1",
-  "object": "chat.completion",
-  "created": 1763431677,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": 0,\n  \"estimated_calories\": 4000,\n  \"food_items\": [\n    \"fast food\"\n  ],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 170,
-    "total_tokens": 590,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:08:01] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "running",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": 0,
-  "estimated_calories": 4000,
-  "food_items": [
-    "fast food"
-  ],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:08:01] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 0
-    [estimated_calories] => 4000
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:08:01] Entering Update Habits
-[2025-11-18 03:09:51] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5S5Yjg6qhuJQmlwF6s6pR9eVlh0",
-  "object": "chat.completion",
-  "created": 1763431785,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in one day is excessive and nutritionally imbalanced, contributing to potential health risks such as heart disease and obesity. The high intake of six cups of coffee and two energy drinks can lead to dehydration, sleep disturbances, and increased anxiety. It is also medically concerning to have only 2 hours of sleep as this severely undermines mental and physical health. Increase water intake significantly to aid in hydration. Regular physical activity like running is beneficial, however, it should be balanced with adequate rest and nutrition. Adjust your diet to include more whole foods, decrease caffeine and processed food consumption, and ensure sufficient sleep and hydration.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 142,
-    "total_tokens": 503,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:09:51] RAW CONTENT | {
-    "feedBack": "Consuming five fast food meals in one day is excessive and nutritionally imbalanced, contributing to potential health risks such as heart disease and obesity. The high intake of six cups of coffee and two energy drinks can lead to dehydration, sleep disturbances, and increased anxiety. It is also medically concerning to have only 2 hours of sleep as this severely undermines mental and physical health. Increase water intake significantly to aid in hydration. Regular physical activity like running is beneficial, however, it should be balanced with adequate rest and nutrition. Adjust your diet to include more whole foods, decrease caffeine and processed food consumption, and ensure sufficient sleep and hydration.",
-    "rate": 2
-}
-[2025-11-18 03:09:51] Entering Register Entry
-[2025-11-18 03:09:57] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5SC5qM2m6OZf8i832UW2zB4KlF0",
-  "object": "chat.completion",
-  "created": 1763431792,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n\"sleep_duration_minutes\": 120,\n\n\"exercise_duration_minutes\": 120,\n\"exercise_type\": \"run\",\n\"steps\": null,\n\n\"meals_count\": 5,\n\"water_ml\": null,\n\"estimated_calories\": null,\n\"food_items\": [\"fast food\"],\n\n\"coffee_count\": 6,\n\"energy_drinks_count\": 2,\n\"caffeine_mg_estimate\": 720,\n\n\"mood\": null,\n\"stress_level\": null,\n\"notes\": null,\n\n\"screen_time_minutes\": null,\n\"study_minutes\": null,\n\"work_minutes\": null,\n\"custom_habits\": [],\n\n\"alcohol_ml\": null,\n\"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 144,
-    "total_tokens": 564,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:09:57] RAW CONTENT | {
-"sleep_duration_minutes": 120,
-
-"exercise_duration_minutes": 120,
-"exercise_type": "run",
-"steps": null,
-
-"meals_count": 5,
-"water_ml": null,
-"estimated_calories": null,
-"food_items": ["fast food"],
-
-"coffee_count": 6,
-"energy_drinks_count": 2,
-"caffeine_mg_estimate": 720,
-
-"mood": null,
-"stress_level": null,
-"notes": null,
-
-"screen_time_minutes": null,
-"study_minutes": null,
-"work_minutes": null,
-"custom_habits": [],
-
-"alcohol_ml": null,
-"cigarettes_count": null
-}
-[2025-11-18 03:09:57] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => run
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:09:57] Entering Update Habits1
-[2025-11-18 03:11:46] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5TzB1ogQsW1pjd01KNOv1Jr0D9I",
-  "object": "chat.completion",
-  "created": 1763431903,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in one day greatly exceeds typical caloric and fat intake recommendations, potentially leading to weight gain and other health issues. High caffeine consumption from six cups of coffee and two energy drinks can cause sleep disturbances and increase heart rate and blood pressure. The lack of sufficient sleep (2 hours) can negatively affect overall health and cognitive function. Limited water intake may lead to dehydration. Regular physical activity like running is beneficial; however, balancing it with appropriate nutrition and hydration is crucial.\",\n    \"rate\": 3.5\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 116,
-    "total_tokens": 477,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:11:46] RAW CONTENT | {
-    "feedBack": "Consuming five fast food meals in one day greatly exceeds typical caloric and fat intake recommendations, potentially leading to weight gain and other health issues. High caffeine consumption from six cups of coffee and two energy drinks can cause sleep disturbances and increase heart rate and blood pressure. The lack of sufficient sleep (2 hours) can negatively affect overall health and cognitive function. Limited water intake may lead to dehydration. Regular physical activity like running is beneficial; however, balancing it with appropriate nutrition and hydration is crucial.",
-    "rate": 3.5
-}
-[2025-11-18 03:11:46] Entering Register Entry
-[2025-11-18 03:11:52] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5U3q6HRj4gJOXcBnfwODmOs1aKL",
-  "object": "chat.completion",
-  "created": 1763431907,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 163,
-    "total_tokens": 583,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:11:52] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "running",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": null,
-  "estimated_calories": null,
-  "food_items": ["fast food"],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:11:52] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:11:52] What we send to update habbits Array
-[2025-11-18 03:11:52] Entering Update Habits 1
-[2025-11-18 03:13:19] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5VPd4QkaQK9MU6cxMvjpq0TnKoD",
-  "object": "chat.completion",
-  "created": 1763431991,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"You consumed excessive fast food and caffeine, which are unhealthy dietary choices. It's essential to diversify your diet with more nutritious options and moderate your caffeine intake to prevent potential health risks. Additionally, chronic sleep deprivation and inadequate hydration can negatively impact overall health. Consider increasing water intake and aiming for 7-9 hours of sleep per night. Regular physical activity, like your running, is beneficial; however, overall lifestyle balance is crucial.\",\n    \"rate\": 3\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 102,
-    "total_tokens": 463,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:13:19] RAW CONTENT | {
-    "feedBack": "You consumed excessive fast food and caffeine, which are unhealthy dietary choices. It's essential to diversify your diet with more nutritious options and moderate your caffeine intake to prevent potential health risks. Additionally, chronic sleep deprivation and inadequate hydration can negatively impact overall health. Consider increasing water intake and aiming for 7-9 hours of sleep per night. Regular physical activity, like your running, is beneficial; however, overall lifestyle balance is crucial.",
-    "rate": 3
-}
-[2025-11-18 03:13:19] Entering Register Entry
-[2025-11-18 03:13:25] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5VYXnzGAzT0Q7YdoHbfOfJxmyww",
-  "object": "chat.completion",
-  "created": 1763432000,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 163,
-    "total_tokens": 583,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:13:25] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "running",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": null,
-  "estimated_calories": null,
-  "food_items": ["fast food"],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:13:25] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:13:25] What we send to update habbits Array
-[2025-11-18 03:13:25] Entering Update Habits Array
-(
-    [insertedEntryDetailsId] => 42
-    [insertedEntryId] => 41
-    [entryDetails] => Array
-        (
-            [sleep_duration_minutes] => 120
-            [exercise_duration_minutes] => 120
-            [exercise_type] => running
-            [steps] => 
-            [meals_count] => 5
-            [water_ml] => 
-            [estimated_calories] => 
-            [food_items] => ["fast food"]
-            [coffee_count] => 6
-            [energy_drinks_count] => 2
-            [caffeine_mg_estimate] => 720
-            [mood] => 
-            [stress_level] => 
-            [notes] => 
-            [screen_time_minutes] => 
-            [study_minutes] => 
-            [work_minutes] => 
-            [custom_habits] => []
-            [alcohol_ml] => 
-            [cigarettes_count] => 
-        )
-
-)
-
-[2025-11-18 03:15:38] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5XjkTyKHQqFGhGw5f8wFuOmHLCK",
-  "object": "chat.completion",
-  "created": 1763432135,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in a day and a high intake of caffeinated beverages like six cups of coffee and two energy drinks is not recommended due to potential negative impacts on your cardiovascular and metabolic health. Lack of sufficient hydration and minimal sleep can detrimental to your overall well-being, affecting cognitive functions and physical health. While engaging in physical activity such as running is beneficial, balance and moderation in dietary intake, hydration, and rest are crucial for optimal health.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 106,
-    "total_tokens": 467,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:15:38] RAW CONTENT | {
-    "feedBack": "Consuming five fast food meals in a day and a high intake of caffeinated beverages like six cups of coffee and two energy drinks is not recommended due to potential negative impacts on your cardiovascular and metabolic health. Lack of sufficient hydration and minimal sleep can detrimental to your overall well-being, affecting cognitive functions and physical health. While engaging in physical activity such as running is beneficial, balance and moderation in dietary intake, hydration, and rest are crucial for optimal health.",
-    "rate": 2
-}
-[2025-11-18 03:15:38] Entering Register Entry
-[2025-11-18 03:15:44] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5XoMh4SegeXEPzNg3reV17lvp64",
-  "object": "chat.completion",
-  "created": 1763432140,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"run\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": 4000,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 165,
-    "total_tokens": 585,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:15:44] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "run",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": null,
-  "estimated_calories": 4000,
-  "food_items": ["fast food"],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:15:44] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => run
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 4000
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:15:44] What we send to update habbits Array
-[2025-11-18 03:15:44] Entering Update Habits Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => run
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 4000
-    [food_items] => ["fast food"]
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => []
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:17:45] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5ZlxFHvFM3LmPU4F3rrUvBsfVPT",
-  "object": "chat.completion",
-  "created": 1763432261,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five meals from fast food is excessive in unhealthy fats, sugars, and sodium which can lead to various health problems. Intake of six cups of coffee and two energy drinks significantly exceeds recommended caffeine limits, increasing the risk of insomnia, nervousness, and heart issues. Sleeping only for 2 hours is severely insufficient and can negatively affect both physical and mental health. It's advisable to increase water intake, adopt a more balanced diet, reduce caffeine consumption, and ensure at least 7-9 hours of sleep per night to improve overall health. While the 2-hour run is beneficial for cardiovascular health, it does not compensate for the other unhealthy behaviors.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 147,
-    "total_tokens": 508,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:17:45] RAW CONTENT | {
-    "feedBack": "Consuming five meals from fast food is excessive in unhealthy fats, sugars, and sodium which can lead to various health problems. Intake of six cups of coffee and two energy drinks significantly exceeds recommended caffeine limits, increasing the risk of insomnia, nervousness, and heart issues. Sleeping only for 2 hours is severely insufficient and can negatively affect both physical and mental health. It's advisable to increase water intake, adopt a more balanced diet, reduce caffeine consumption, and ensure at least 7-9 hours of sleep per night to improve overall health. While the 2-hour run is beneficial for cardiovascular health, it does not compensate for the other unhealthy behaviors.",
-    "rate": 2
-}
-[2025-11-18 03:17:45] Entering Register Entry
-[2025-11-18 03:17:50] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5Zqi7Bd3Jk8aC8HFCCg7ZbiYtPR",
-  "object": "chat.completion",
-  "created": 1763432266,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n\"sleep_duration_minutes\": 120,\n\n\"exercise_duration_minutes\": 120,\n\"exercise_type\": \"running\",\n\"steps\": null,\n\n\"meals_count\": 5,\n\"water_ml\": null,\n\"estimated_calories\": 3500,\n\"food_items\": [\"fast food\"],\n\n\"coffee_count\": 6,\n\"energy_drinks_count\": 2,\n\"caffeine_mg_estimate\": 720,\n\n\"mood\": null,\n\"stress_level\": null,\n\"notes\": null,\n\n\"screen_time_minutes\": null,\n\"study_minutes\": null,\n\"work_minutes\": null,\n\"custom_habits\": [],\n\n\"alcohol_ml\": null,\n\"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 146,
-    "total_tokens": 566,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:17:50] RAW CONTENT | {
-"sleep_duration_minutes": 120,
-
-"exercise_duration_minutes": 120,
-"exercise_type": "running",
-"steps": null,
-
-"meals_count": 5,
-"water_ml": null,
-"estimated_calories": 3500,
-"food_items": ["fast food"],
-
-"coffee_count": 6,
-"energy_drinks_count": 2,
-"caffeine_mg_estimate": 720,
-
-"mood": null,
-"stress_level": null,
-"notes": null,
-
-"screen_time_minutes": null,
-"study_minutes": null,
-"work_minutes": null,
-"custom_habits": [],
-
-"alcohol_ml": null,
-"cigarettes_count": null
-}
-[2025-11-18 03:17:50] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 3500
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:17:50] What we send to update habbits Array
-[2025-11-18 03:17:50] Entering updateHabits
-[2025-11-18 03:22:19] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5eClZVmWgKSZu8HZh7mDtQp5XJU",
-  "object": "chat.completion",
-  "created": 1763432536,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in a day, excessive caffeine intake from six cups of coffee and two energy drinks, along with insufficient sleep of only 2 hours, are unhealthy habits that can lead to nutritional deficiencies, sleep disorders, and cardiovascular concerns. It is essential to reduce fast food consumption and caffeine intake, improve hydration by drinking more water, and ensure adequate sleep each night for better restorative health benefits. Incorporating more balanced, nutritious meals and establishing a regular sleep routine would enhance overall wellness. The physical activity of running for two hours is positive, but should be complemented with a well-rounded approach to health.\",\n    \"rate\": 2\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 361,
-    "completion_tokens": 139,
-    "total_tokens": 500,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:22:19] RAW CONTENT | {
-    "feedBack": "Consuming five fast food meals in a day, excessive caffeine intake from six cups of coffee and two energy drinks, along with insufficient sleep of only 2 hours, are unhealthy habits that can lead to nutritional deficiencies, sleep disorders, and cardiovascular concerns. It is essential to reduce fast food consumption and caffeine intake, improve hydration by drinking more water, and ensure adequate sleep each night for better restorative health benefits. Incorporating more balanced, nutritious meals and establishing a regular sleep routine would enhance overall wellness. The physical activity of running for two hours is positive, but should be complemented with a well-rounded approach to health.",
-    "rate": 2
-}
-[2025-11-18 03:22:19] Entering Register Entry
-[2025-11-18 03:22:26] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5eHhvGUVTsnl08IzBr4LdRcC6Lf",
-  "object": "chat.completion",
-  "created": 1763432541,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 420,
-    "completion_tokens": 163,
-    "total_tokens": 583,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:22:26] RAW CONTENT | {
-  "sleep_duration_minutes": 120,
-  "exercise_duration_minutes": 120,
-  "exercise_type": "running",
-  "steps": null,
-  "meals_count": 5,
-  "water_ml": null,
-  "estimated_calories": null,
-  "food_items": ["fast food"],
-  "coffee_count": 6,
-  "energy_drinks_count": 2,
-  "caffeine_mg_estimate": 720,
-  "mood": null,
-  "stress_level": null,
-  "notes": null,
-  "screen_time_minutes": null,
-  "study_minutes": null,
-  "work_minutes": null,
-  "custom_habits": [],
-  "alcohol_ml": null,
-  "cigarettes_count": null
-}
-[2025-11-18 03:22:26] VALID ENTRY RESPONSE | Array
-(
-    [sleep_duration_minutes] => 120
-    [exercise_duration_minutes] => 120
-    [exercise_type] => running
-    [steps] => 
-    [meals_count] => 5
-    [water_ml] => 
-    [estimated_calories] => 
-    [food_items] => Array
-        (
-            [0] => fast food
-        )
-
-    [coffee_count] => 6
-    [energy_drinks_count] => 2
-    [caffeine_mg_estimate] => 720
-    [mood] => 
-    [stress_level] => 
-    [notes] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:22:26] What we send to update habbits Array
-[2025-11-18 03:22:26] Entering updateHabits
-[2025-11-18 03:22:26] before getting habits
-[2025-11-18 03:22:26] got user habits | Array
-(
-    [0] => Array
-        (
-            [id] => 2
-            [role_id] => 2
-            [first_name] => Mohammad
-            [last_name] => Rostom
-            [birth_date] => 2025-11-16
-            [email] => mohammad@example.com
-            [password] => 6faba6e4ed724c5b54fad19eca98923e2198cdbba78db5e74672c83217fb33a6
-            [user_id] => 1
-            [habit_id] => 2
-            [activated] => 1
-            [points] => 0
-            [name] => running
-        )
-
-    [1] => Array
-        (
-            [id] => 11
-            [role_id] => 2
-            [first_name] => Mohammad
-            [last_name] => Rostom
-            [birth_date] => 2025-11-16
-            [email] => mohammad@example.com
-            [password] => 6faba6e4ed724c5b54fad19eca98923e2198cdbba78db5e74672c83217fb33a6
-            [user_id] => 1
-            [habit_id] => 11
-            [activated] => 1
-            [points] => 0
-            [name] => Touch Grass
-        )
-
-)
-
-[2025-11-18 03:22:27] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5eOScpVCLNwbzAQPqT09uOeb2ns",
-  "object": "chat.completion",
-  "created": 1763432548,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "[{\"id\":2,\"points\":5}]",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 619,
-    "completion_tokens": 10,
-    "total_tokens": 629,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:22:27] RAW CONTENT | [{"id":2,"points":5}]
-[2025-11-18 03:22:27] UPDATE HABIT SERVICE | 1
-[2025-11-18 03:24:59] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5gjjXE1Vzka1zSNSjaCbMjm6hhY",
-  "object": "chat.completion",
-  "created": 1763432693,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual has a varied health pattern, displaying a mix of high and low activity days, a fluctuating sleep schedule, and a diet that includes high-calorie meals and a significant amount of caffeine and alcohol. Attention should be given to the imbalance in nutrition and the excessive intake of stimulants and alcohol. Regular sleep patterns and consistent healthy eating habits are recommended.\",\n    \"sleep_duration_minutes\": 600,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.33,\n    \"coffee_count\": 2.33,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 244,
-    "total_tokens": 1927,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:24:59] RAW CONTENT | {
-    "overallSummary": "The individual has a varied health pattern, displaying a mix of high and low activity days, a fluctuating sleep schedule, and a diet that includes high-calorie meals and a significant amount of caffeine and alcohol. Attention should be given to the imbalance in nutrition and the excessive intake of stimulants and alcohol. Regular sleep patterns and consistent healthy eating habits are recommended.",
-    "sleep_duration_minutes": 600,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633.33,
-    "coffee_count": 2.33,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 296.67,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:24:59] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual has a varied health pattern, displaying a mix of high and low activity days, a fluctuating sleep schedule, and a diet that includes high-calorie meals and a significant amount of caffeine and alcohol. Attention should be given to the imbalance in nutrition and the excessive intake of stimulants and alcohol. Regular sleep patterns and consistent healthy eating habits are recommended.
-    [sleep_duration_minutes] => 600
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633.33
-    [coffee_count] => 2.33
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.67
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:25:40] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5hNE5ncc0h9wWwXr99TeGlQJYDV",
-  "object": "chat.completion",
-  "created": 1763432733,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual displayed varied health behaviors throughout the week, predominantly characterized by insufficient sleep, substantial exercise, and frequent consumption of high-calorie meals. Notable consumption of caffeinated beverages and alcohol, coupled with a discernible lack of water intake, raises concerns regarding hydration and potential impacts on sleep quality and overall health. Adhering to a more balanced diet, increasing water consumption, and ensuring consistent sleep patterns are recommended to improve health outcomes.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 3.5,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 445,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 254,
-    "total_tokens": 1937,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:25:40] RAW CONTENT | {
-    "overallSummary": "The individual displayed varied health behaviors throughout the week, predominantly characterized by insufficient sleep, substantial exercise, and frequent consumption of high-calorie meals. Notable consumption of caffeinated beverages and alcohol, coupled with a discernible lack of water intake, raises concerns regarding hydration and potential impacts on sleep quality and overall health. Adhering to a more balanced diet, increasing water consumption, and ensuring consistent sleep patterns are recommended to improve health outcomes.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 3.5,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 445,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:25:40] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual displayed varied health behaviors throughout the week, predominantly characterized by insufficient sleep, substantial exercise, and frequent consumption of high-calorie meals. Notable consumption of caffeinated beverages and alcohol, coupled with a discernible lack of water intake, raises concerns regarding hydration and potential impacts on sleep quality and overall health. Adhering to a more balanced diet, increasing water consumption, and ensuring consistent sleep patterns are recommended to improve health outcomes.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 3.5
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 445
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:27:36] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5jFzhS4P0abqOIJO2OtqPPL2UTm",
-  "object": "chat.completion",
-  "created": 1763432849,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual seems to have a fluctuating health pattern with inconsistent sleep, substantial caffeine intake, and high alcohol consumption on certain days. Exercise habits include diverse activities but the nutritional choices and the amount of meals indicate an irregular diet, possibly high in calories and low in essential nutrients.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 2.3333333333333335,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 298,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 225,
-    "total_tokens": 1908,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:27:36] RAW CONTENT | {
-    "overallSummary": "The individual seems to have a fluctuating health pattern with inconsistent sleep, substantial caffeine intake, and high alcohol consumption on certain days. Exercise habits include diverse activities but the nutritional choices and the amount of meals indicate an irregular diet, possibly high in calories and low in essential nutrients.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 2.3333333333333335,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 298,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:27:36] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual seems to have a fluctuating health pattern with inconsistent sleep, substantial caffeine intake, and high alcohol consumption on certain days. Exercise habits include diverse activities but the nutritional choices and the amount of meals indicate an irregular diet, possibly high in calories and low in essential nutrients.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 2.3333333333333
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 298
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:29:00] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5kextougZM16jbnFlS7OPtSdwjm",
-  "object": "chat.completion",
-  "created": 1763432936,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The evaluated individual has had a week with varying sleep patterns, significant intake of caffeinated beverages, and moderate physical activity. There was inconsistent nutritional intake with high calorie meals observed. It's recommended to focus on a more balanced diet, regular sleeping schedule, and consistent hydration.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 3.5,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 445,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 221,
-    "total_tokens": 1904,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:29:00] RAW CONTENT | {
-    "overallSummary": "The evaluated individual has had a week with varying sleep patterns, significant intake of caffeinated beverages, and moderate physical activity. There was inconsistent nutritional intake with high calorie meals observed. It's recommended to focus on a more balanced diet, regular sleeping schedule, and consistent hydration.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 3.5,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 445,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:29:00] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The evaluated individual has had a week with varying sleep patterns, significant intake of caffeinated beverages, and moderate physical activity. There was inconsistent nutritional intake with high calorie meals observed. It's recommended to focus on a more balanced diet, regular sleeping schedule, and consistent hydration.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 3.5
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 445
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:35:14] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5qaqAT2wBsF3tuyVsHDg8uEz3Ju",
-  "object": "chat.completion",
-  "created": 1763433304,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual has a fluctuating and somewhat irregular sleep pattern with instances of both adequate and inadequate rest. Exercise is consistent but varies in type which might suggest a diverse regimen, yet lacks detail on intensity or goals achieved. Significant alcohol and caffeine consumption is recorded, raising concerns about potential impacts on health.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.33,\n    \"coffee_count\": 1.17,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 268,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 228,
-    "total_tokens": 1911,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:35:14] RAW CONTENT | {
-    "overallSummary": "The individual has a fluctuating and somewhat irregular sleep pattern with instances of both adequate and inadequate rest. Exercise is consistent but varies in type which might suggest a diverse regimen, yet lacks detail on intensity or goals achieved. Significant alcohol and caffeine consumption is recorded, raising concerns about potential impacts on health.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633.33,
-    "coffee_count": 1.17,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 268,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:35:14] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual has a fluctuating and somewhat irregular sleep pattern with instances of both adequate and inadequate rest. Exercise is consistent but varies in type which might suggest a diverse regimen, yet lacks detail on intensity or goals achieved. Significant alcohol and caffeine consumption is recorded, raising concerns about potential impacts on health.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633.33
-    [coffee_count] => 1.17
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 268
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:35:16] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5qcVGYe7K1rcm6xrwn6FNAygIL6",
-  "object": "chat.completion",
-  "created": 1763433306,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"Mohammad consistently maintains a high caloric intake with a predominance of processed foods, while his exercise routine is varied but somewhat irregular. His caffeine consumption is notably high and should be monitored given the inclusion of energy drinks. Sleep patterns appear quite varied and are likely inadequate on some days, necessitating attention to ensure sufficient rest for optimal health.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.75,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.33,\n    \"coffee_count\": 3.5,\n    \"energy_drinks_count\": 0.75,\n    \"caffeine_mg_estimate\": 222.5,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 241,
-    "total_tokens": 1924,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:35:16] RAW CONTENT | {
-    "overallSummary": "Mohammad consistently maintains a high caloric intake with a predominance of processed foods, while his exercise routine is varied but somewhat irregular. His caffeine consumption is notably high and should be monitored given the inclusion of energy drinks. Sleep patterns appear quite varied and are likely inadequate on some days, necessitating attention to ensure sufficient rest for optimal health.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.75,
-    "water_ml": null,
-    "estimated_calories": 2633.33,
-    "coffee_count": 3.5,
-    "energy_drinks_count": 0.75,
-    "caffeine_mg_estimate": 222.5,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:35:16] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => Mohammad consistently maintains a high caloric intake with a predominance of processed foods, while his exercise routine is varied but somewhat irregular. His caffeine consumption is notably high and should be monitored given the inclusion of energy drinks. Sleep patterns appear quite varied and are likely inadequate on some days, necessitating attention to ensure sufficient rest for optimal health.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.75
-    [water_ml] => 
-    [estimated_calories] => 2633.33
-    [coffee_count] => 3.5
-    [energy_drinks_count] => 0.75
-    [caffeine_mg_estimate] => 222.5
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:38:28] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5th2stYaLjNro9yLjHfuKIjkDyG",
-  "object": "chat.completion",
-  "created": 1763433497,
-  "model": "gpt-4-turbo-2024-04-09",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual's health practices this week show a combination of moderate physical activity and potentially concerning dietary choices. Adequate sleep was recorded on one occasion, but another entry indicates significantly insufficient sleep. Regular dietary habits included high-calorie meals with substantial caffeine intake from coffee and energy drinks, which may impact overall health negatively. Alcohol consumption on one occasion was notably high. Continued monitoring and adjustment of food, caffeine, and alcohol intake along with consistent sleep and exercise routines are recommended for better health outcomes.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 7,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 400,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 1980,\n    \"cigarettes_count\": null\n}",
-        "refusal": null,
-        "annotations": []
-      },
-      "logprobs": null,
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 261,
-    "total_tokens": 1944,
-    "prompt_tokens_details": {
-      "cached_tokens": 0,
-      "audio_tokens": 0
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "audio_tokens": 0,
-      "accepted_prediction_tokens": 0,
-      "rejected_prediction_tokens": 0
-    }
-  },
-  "service_tier": "default",
-  "system_fingerprint": "fp_de235176ee"
-}
-
-[2025-11-18 03:38:28] RAW CONTENT | {
-    "overallSummary": "The individual's health practices this week show a combination of moderate physical activity and potentially concerning dietary choices. Adequate sleep was recorded on one occasion, but another entry indicates significantly insufficient sleep. Regular dietary habits included high-calorie meals with substantial caffeine intake from coffee and energy drinks, which may impact overall health negatively. Alcohol consumption on one occasion was notably high. Continued monitoring and adjustment of food, caffeine, and alcohol intake along with consistent sleep and exercise routines are recommended for better health outcomes.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 7,
+    "coffee_count": 6,
     "energy_drinks_count": 1,
     "caffeine_mg_estimate": 400,
     "mood": null,
@@ -1983,20 +385,20 @@
     "study_minutes": null,
     "work_minutes": null,
     "custom_habits": [],
-    "alcohol_ml": 1980,
+    "alcohol_ml": 0,
     "cigarettes_count": null
 }
-[2025-11-18 03:38:28] VALID WEEKLY RESPONSE |Array
+[2025-11-18 22:16:29] VALID WEEKLY RESPONSE |Array
 (
-    [overallSummary] => The individual's health practices this week show a combination of moderate physical activity and potentially concerning dietary choices. Adequate sleep was recorded on one occasion, but another entry indicates significantly insufficient sleep. Regular dietary habits included high-calorie meals with substantial caffeine intake from coffee and energy drinks, which may impact overall health negatively. Alcohol consumption on one occasion was notably high. Continued monitoring and adjustment of food, caffeine, and alcohol intake along with consistent sleep and exercise routines are recommended for better health outcomes.
-    [sleep_duration_minutes] => 500
+    [overallSummary] => The individual demonstrated a varied health routine with some instances of high activity and significant rest disparities as indicated by fluctuating sleep patterns and exercise inconsistencies. High caffeine intake from coffee and energy drinks could pose health risks. Nutrition intake is imbalanced with high-calorie meals and insufficient hydration, evident from the missing data on water intake. Attention to consistent exercise, nutritional balance, and sleep regularity is advised.
+    [sleep_duration_minutes] => 390
     [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
+    [exercise_types] => cardio and weight lifting
     [steps] => 
-    [meals_count] => 3
+    [meals_count] => 4
     [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 7
+    [estimated_calories] => 2900
+    [coffee_count] => 6
     [energy_drinks_count] => 1
     [caffeine_mg_estimate] => 400
     [mood] => 
@@ -2008,21 +410,21 @@
         (
         )
 
-    [alcohol_ml] => 1980
+    [alcohol_ml] => 0
     [cigarettes_count] => 
 )
 
-[2025-11-18 03:38:41] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5twxI4TCCyj81Is2BJeSCE8oo30",
+[2025-11-18 22:16:42] RAW RESPONSE: {
+  "id": "chatcmpl-CdNLry6BxkZFV6PKcqQOno6nIsNP1",
   "object": "chat.completion",
-  "created": 1763433512,
+  "created": 1763500591,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual displays a highly variable lifestyle over the observed period, with substantial caloric intake and irregular sleep patterns. A significant consumption of alcohol and caffeine is noted, which may impact overall health. Physical activity levels are adequate with diversified types of exercises recorded. Attention to hydration and moderation in caffeine and alcohol consumption is recommended.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 1.33,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"After analyzing your last week's data, it appears that your lifestyle and eating habits are somewhat inconsistent and could be better aligned with your weight loss goals. On certain days, such as the one with a long gym session and a relatively balanced meal plan, you showed great potential. However, your sleep was irregular, with some nights significantly lacking, and your hydration levels are not recorded, which is crucial for weight management. Excessive caffeine intake and high-calorie fast food meals further complicate your goal to lose weight.\",\n\"plan\": \"1. Aim for a calorie intake of about 1800-2000 calories per day to support weight loss in a gradual manner. 2. Incorporate at least three balanced meals per day, focusing on high-fiber foods, lean proteins, and plenty of vegetables to keep you full and nutritionally satisfied. 3. Establish a routine exercise program that includes at least 30 minutes of moderate activity (like brisk walking) five days a week. Increase the intensity or duration slightly if this becomes too comfortable. 4. Increase your daily water intake to at least 8 glasses (around 2 liters) and reduce your caffeine and energy drink consumption to one coffee per day, avoiding energy drinks. 5. Strive for 7-8 hours of quality sleep per night. Establish a regular sleep schedule even on weekends to improve sleep quality and support weight loss. 6. Implement daily habits such as walking during breaks at work or after meals and regular short mindfulness exercises to reduce stress levels.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2031,9 +433,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 232,
-    "total_tokens": 1915,
+    "prompt_tokens": 1583,
+    "completion_tokens": 314,
+    "total_tokens": 1897,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2049,64 +451,17 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:38:41] RAW CONTENT | {
-    "overallSummary": "The individual displays a highly variable lifestyle over the observed period, with substantial caloric intake and irregular sleep patterns. A significant consumption of alcohol and caffeine is noted, which may impact overall health. Physical activity levels are adequate with diversified types of exercises recorded. Attention to hydration and moderation in caffeine and alcohol consumption is recommended.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 1.33,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 296.67,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:38:41] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual displays a highly variable lifestyle over the observed period, with substantial caloric intake and irregular sleep patterns. A significant consumption of alcohol and caffeine is noted, which may impact overall health. Physical activity levels are adequate with diversified types of exercises recorded. Attention to hydration and moderation in caffeine and alcohol consumption is recommended.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 1.33
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.67
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:39:02] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5uHRSRpevlLv2GB37nbAIPymEeN",
+[2025-11-18 22:16:42] RAW RESPONSE |{
+  "id": "chatcmpl-CdNLry6BxkZFV6PKcqQOno6nIsNP1",
   "object": "chat.completion",
-  "created": 1763433533,
+  "created": 1763500591,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"Patient shows a variable and somewhat concerning health pattern marked by irregular sleep, inconsistent exercise, and high calorie and caffeine intake. There is a notable over-reliance on stimulants and large variability in alcohol consumption. Dietary habits indicate a significant consumption of fast food and calorie-dense meals. Limited exercise diversity and substantial sedentary activities could lead to potential health risks if sustained over time.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.5,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 2.3333333333333335,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 298,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"After analyzing your last week's data, it appears that your lifestyle and eating habits are somewhat inconsistent and could be better aligned with your weight loss goals. On certain days, such as the one with a long gym session and a relatively balanced meal plan, you showed great potential. However, your sleep was irregular, with some nights significantly lacking, and your hydration levels are not recorded, which is crucial for weight management. Excessive caffeine intake and high-calorie fast food meals further complicate your goal to lose weight.\",\n\"plan\": \"1. Aim for a calorie intake of about 1800-2000 calories per day to support weight loss in a gradual manner. 2. Incorporate at least three balanced meals per day, focusing on high-fiber foods, lean proteins, and plenty of vegetables to keep you full and nutritionally satisfied. 3. Establish a routine exercise program that includes at least 30 minutes of moderate activity (like brisk walking) five days a week. Increase the intensity or duration slightly if this becomes too comfortable. 4. Increase your daily water intake to at least 8 glasses (around 2 liters) and reduce your caffeine and energy drink consumption to one coffee per day, avoiding energy drinks. 5. Strive for 7-8 hours of quality sleep per night. Establish a regular sleep schedule even on weekends to improve sleep quality and support weight loss. 6. Implement daily habits such as walking during breaks at work or after meals and regular short mindfulness exercises to reduce stress levels.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2115,9 +470,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 250,
-    "total_tokens": 1933,
+    "prompt_tokens": 1583,
+    "completion_tokens": 314,
+    "total_tokens": 1897,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2133,64 +488,21 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:39:02] RAW CONTENT | {
-    "overallSummary": "Patient shows a variable and somewhat concerning health pattern marked by irregular sleep, inconsistent exercise, and high calorie and caffeine intake. There is a notable over-reliance on stimulants and large variability in alcohol consumption. Dietary habits indicate a significant consumption of fast food and calorie-dense meals. Limited exercise diversity and substantial sedentary activities could lead to potential health risks if sustained over time.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.5,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 2.3333333333333335,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 298,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
+[2025-11-18 22:16:42] RAW CONTENT | {
+"analysis": "After analyzing your last week's data, it appears that your lifestyle and eating habits are somewhat inconsistent and could be better aligned with your weight loss goals. On certain days, such as the one with a long gym session and a relatively balanced meal plan, you showed great potential. However, your sleep was irregular, with some nights significantly lacking, and your hydration levels are not recorded, which is crucial for weight management. Excessive caffeine intake and high-calorie fast food meals further complicate your goal to lose weight.",
+"plan": "1. Aim for a calorie intake of about 1800-2000 calories per day to support weight loss in a gradual manner. 2. Incorporate at least three balanced meals per day, focusing on high-fiber foods, lean proteins, and plenty of vegetables to keep you full and nutritionally satisfied. 3. Establish a routine exercise program that includes at least 30 minutes of moderate activity (like brisk walking) five days a week. Increase the intensity or duration slightly if this becomes too comfortable. 4. Increase your daily water intake to at least 8 glasses (around 2 liters) and reduce your caffeine and energy drink consumption to one coffee per day, avoiding energy drinks. 5. Strive for 7-8 hours of quality sleep per night. Establish a regular sleep schedule even on weekends to improve sleep quality and support weight loss. 6. Implement daily habits such as walking during breaks at work or after meals and regular short mindfulness exercises to reduce stress levels."
 }
-[2025-11-18 03:39:02] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => Patient shows a variable and somewhat concerning health pattern marked by irregular sleep, inconsistent exercise, and high calorie and caffeine intake. There is a notable over-reliance on stimulants and large variability in alcohol consumption. Dietary habits indicate a significant consumption of fast food and calorie-dense meals. Limited exercise diversity and substantial sedentary activities could lead to potential health risks if sustained over time.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.5
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 2.3333333333333
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 298
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:40:34] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5voMOr3qEFqd908tM5UueacBwnP",
+[2025-11-18 22:19:57] RAW RESPONSE: {
+  "id": "chatcmpl-CdNOxUqcm7tMoq7qteveAZl8Yvtl4",
   "object": "chat.completion",
-  "created": 1763433628,
+  "created": 1763500783,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The user has a varied yet unhealthy diet with high caffeine and alcohol consumption, accompanied by considerable exercise activities. Sleep patterns are inconsistent and generally insufficient. Recommendations include more balanced nutrition, reduced intake of caffeine and alcohol, and establishing a regular sleep schedule.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.6666666666666665,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.3333333333335,\n    \"coffee_count\": 2.3333333333333335,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.6666666666667,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"Reviewing your past week's data, it’s evident that there are challenges with your routine that conflict with your goal to lose weight. On November 17, you engaged in a significant amount of exercise and consumed a balanced amount of calories (1800 kcal). However, the nutritional quality of meals varied, including high-fat options like pizza and boiled eggs, which might not align well with your weight loss goal. On the next day, you reported high caffeine intake and excessive calorie consumption (4000 kcal primarily from fast food), which are detrimental for weight management. Lack of water intake, exceedingly high caffeine, and minimal sleep (only 2 hours) on this day are concerning for both your metabolic health and general well-being. Additionally, there are days with missing data which might indicate inconsistent tracking.\\nYour strengths last week include the commitment to engage in intensive exercise and adherence to a sleep schedule on at least one day. To achieve your weight loss goal, focusing on consistent healthy habits, improved diet quality, and proper sleep is imperative.\",\n\"plan\": \"Considering the 'easy' difficulty level, here’s a structured yet lenient plan to help you smoothly transition towards better habits and effective weight loss:\\n1. **Calorie Intake**: Aim for a daily intake of around 2000-2200 calories. This moderate reduction from your high-calorie days should help in gradual weight loss.\\n2. **Meals**: Limit to 3-4 balanced meals per day. Include plenty of vegetables, lean proteins (like chicken, fish, or legumes), and whole grains. Reduce fast food and high-fat foods gradually.\\n3. **Exercise**: Continue with regular exercise but aim for at least 30 minutes a day, combining both cardio (like swimming, cycling) and strength training. This balance will help in burning calories and building muscle.\\n4. **Hydration and Sleep**: Aim to drink at least 2 liters of water daily. Gradually increase your sleep to achieve at least 7 hours per night; this can significantly influence your weight loss efforts and overall health.\\n5. **Daily Habits**: Try to reduce your caffeine intake by cutting back to 2-3 cups of coffee per day with no energy drinks. Engage in relaxing activities before bed to improve sleep quality. Try to maintain consistent food and activity logs to monitor your progress and make necessary adjustments.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2199,9 +511,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 238,
-    "total_tokens": 1921,
+    "prompt_tokens": 1583,
+    "completion_tokens": 488,
+    "total_tokens": 2071,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2217,64 +529,17 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:40:34] RAW CONTENT | {
-    "overallSummary": "The user has a varied yet unhealthy diet with high caffeine and alcohol consumption, accompanied by considerable exercise activities. Sleep patterns are inconsistent and generally insufficient. Recommendations include more balanced nutrition, reduced intake of caffeine and alcohol, and establishing a regular sleep schedule.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.6666666666666665,
-    "water_ml": null,
-    "estimated_calories": 2633.3333333333335,
-    "coffee_count": 2.3333333333333335,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 296.6666666666667,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:40:34] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The user has a varied yet unhealthy diet with high caffeine and alcohol consumption, accompanied by considerable exercise activities. Sleep patterns are inconsistent and generally insufficient. Recommendations include more balanced nutrition, reduced intake of caffeine and alcohol, and establishing a regular sleep schedule.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.6666666666667
-    [water_ml] => 
-    [estimated_calories] => 2633.3333333333
-    [coffee_count] => 2.3333333333333
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.66666666667
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:41:59] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5x6zsZKkWtPuv7jy6WzS5SrQ3Iz",
+[2025-11-18 22:19:57] RAW RESPONSE |{
+  "id": "chatcmpl-CdNOxUqcm7tMoq7qteveAZl8Yvtl4",
   "object": "chat.completion",
-  "created": 1763433708,
+  "created": 1763500783,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual has exhibited a mixed pattern of health behaviors, showing periods of physical activity intermixed with high calorie and caffeine consumption. Sleep patterns are inconsistent with a concerning low quantity on two registered days. There is a substantial intake of alcohol noted, which should be evaluated for potential health risks. Regular monitoring and adjustments to diet and lifestyle are recommended to improve overall health.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.75,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 1.75,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 278,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 661,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"Reviewing your past week's data, it’s evident that there are challenges with your routine that conflict with your goal to lose weight. On November 17, you engaged in a significant amount of exercise and consumed a balanced amount of calories (1800 kcal). However, the nutritional quality of meals varied, including high-fat options like pizza and boiled eggs, which might not align well with your weight loss goal. On the next day, you reported high caffeine intake and excessive calorie consumption (4000 kcal primarily from fast food), which are detrimental for weight management. Lack of water intake, exceedingly high caffeine, and minimal sleep (only 2 hours) on this day are concerning for both your metabolic health and general well-being. Additionally, there are days with missing data which might indicate inconsistent tracking.\\nYour strengths last week include the commitment to engage in intensive exercise and adherence to a sleep schedule on at least one day. To achieve your weight loss goal, focusing on consistent healthy habits, improved diet quality, and proper sleep is imperative.\",\n\"plan\": \"Considering the 'easy' difficulty level, here’s a structured yet lenient plan to help you smoothly transition towards better habits and effective weight loss:\\n1. **Calorie Intake**: Aim for a daily intake of around 2000-2200 calories. This moderate reduction from your high-calorie days should help in gradual weight loss.\\n2. **Meals**: Limit to 3-4 balanced meals per day. Include plenty of vegetables, lean proteins (like chicken, fish, or legumes), and whole grains. Reduce fast food and high-fat foods gradually.\\n3. **Exercise**: Continue with regular exercise but aim for at least 30 minutes a day, combining both cardio (like swimming, cycling) and strength training. This balance will help in burning calories and building muscle.\\n4. **Hydration and Sleep**: Aim to drink at least 2 liters of water daily. Gradually increase your sleep to achieve at least 7 hours per night; this can significantly influence your weight loss efforts and overall health.\\n5. **Daily Habits**: Try to reduce your caffeine intake by cutting back to 2-3 cups of coffee per day with no energy drinks. Engage in relaxing activities before bed to improve sleep quality. Try to maintain consistent food and activity logs to monitor your progress and make necessary adjustments.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2283,9 +548,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 239,
-    "total_tokens": 1922,
+    "prompt_tokens": 1583,
+    "completion_tokens": 488,
+    "total_tokens": 2071,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2301,64 +566,21 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:41:59] RAW CONTENT | {
-    "overallSummary": "The individual has exhibited a mixed pattern of health behaviors, showing periods of physical activity intermixed with high calorie and caffeine consumption. Sleep patterns are inconsistent with a concerning low quantity on two registered days. There is a substantial intake of alcohol noted, which should be evaluated for potential health risks. Regular monitoring and adjustments to diet and lifestyle are recommended to improve overall health.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.75,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 1.75,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 278,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 661,
-    "cigarettes_count": null
+[2025-11-18 22:19:57] RAW CONTENT | {
+"analysis": "Reviewing your past week's data, it’s evident that there are challenges with your routine that conflict with your goal to lose weight. On November 17, you engaged in a significant amount of exercise and consumed a balanced amount of calories (1800 kcal). However, the nutritional quality of meals varied, including high-fat options like pizza and boiled eggs, which might not align well with your weight loss goal. On the next day, you reported high caffeine intake and excessive calorie consumption (4000 kcal primarily from fast food), which are detrimental for weight management. Lack of water intake, exceedingly high caffeine, and minimal sleep (only 2 hours) on this day are concerning for both your metabolic health and general well-being. Additionally, there are days with missing data which might indicate inconsistent tracking.\nYour strengths last week include the commitment to engage in intensive exercise and adherence to a sleep schedule on at least one day. To achieve your weight loss goal, focusing on consistent healthy habits, improved diet quality, and proper sleep is imperative.",
+"plan": "Considering the 'easy' difficulty level, here’s a structured yet lenient plan to help you smoothly transition towards better habits and effective weight loss:\n1. **Calorie Intake**: Aim for a daily intake of around 2000-2200 calories. This moderate reduction from your high-calorie days should help in gradual weight loss.\n2. **Meals**: Limit to 3-4 balanced meals per day. Include plenty of vegetables, lean proteins (like chicken, fish, or legumes), and whole grains. Reduce fast food and high-fat foods gradually.\n3. **Exercise**: Continue with regular exercise but aim for at least 30 minutes a day, combining both cardio (like swimming, cycling) and strength training. This balance will help in burning calories and building muscle.\n4. **Hydration and Sleep**: Aim to drink at least 2 liters of water daily. Gradually increase your sleep to achieve at least 7 hours per night; this can significantly influence your weight loss efforts and overall health.\n5. **Daily Habits**: Try to reduce your caffeine intake by cutting back to 2-3 cups of coffee per day with no energy drinks. Engage in relaxing activities before bed to improve sleep quality. Try to maintain consistent food and activity logs to monitor your progress and make necessary adjustments."
 }
-[2025-11-18 03:41:59] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual has exhibited a mixed pattern of health behaviors, showing periods of physical activity intermixed with high calorie and caffeine consumption. Sleep patterns are inconsistent with a concerning low quantity on two registered days. There is a substantial intake of alcohol noted, which should be evaluated for potential health risks. Regular monitoring and adjustments to diet and lifestyle are recommended to improve overall health.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.75
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 1.75
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 278
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 661
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:42:45] RAW RESPONSE: {
-  "id": "chatcmpl-Cd5xpzZNU7hmrDlYJrLbiFIK8uEtj",
+[2025-11-18 22:20:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdNPZTOnXm8QIVxoZrSOD2d9GOxH8",
   "object": "chat.completion",
-  "created": 1763433753,
+  "created": 1763500821,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The patient exhibits variable health behavior with periods of high physical activity and very high caloric intake. Caffeine consumption is significantly high and sleep patterns are inconsistent, which may indicate stress or poor lifestyle management. Alcohol consumption is sporadically excessive. Recommended to focus on balanced diet, regular sleep, and manage caffeine and alcohol intake for better well-being.\",\n    \"sleep_duration_minutes\": 400,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.6666666666666665,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.3333333333335,\n    \"coffee_count\": 2.3333333333333335,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.6666666666667,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"The analysis of your week's activities and habits indicates several areas for improvement, particularly in relation to your goal of losing weight. On one day, you had a balanced exercise session including cardio and weightlifting, which is great. However, your dietary choices, especially having meals high in calories and consuming significant amounts of caffeine and energy drinks, are not conducive to weight loss. Furthermore, a major concern is the erratic pattern of sleep ranging from ample sleep (11 hours) one day to severely insufficient sleep (2 hours) on another. This inconsistency can affect your metabolism and overall health negatively. Lack of hydration data and the mention of high screen time later at night suggest room for lifestyle adjustments to better align with your weight loss goal.\",\n\"plan\": \"Given your aim and the 'easy' difficulty mode, here is a gentle yet effective plan to improve your weight management: 1. Aim for a daily caloric intake between 1800-2000 calories, focusing on nutrient-dense foods rather than fast food. 2. Structure your meals to include three main meals and possibly one snack, ensuring they contain vegetables, lean proteins, and whole grains. 3. Continue with cardio and weightlifting sessions, aiming for at least three sessions per week. Each session should last between 60 to 90 minutes. 4. Hydrate adequately by drinking at least 2 liters of water a day. Reduce caffeine intake to no more than two cups of coffee per day and avoid energy drinks. 5. Aim for a consistent 7-8 hours of sleep nightly, and try to minimize screen time before bed to improve sleep quality. 6. Incorporate walking daily to accumulate at least 7500 steps each day. This will help with gradual weight loss and overall health improvement.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2367,9 +589,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 259,
-    "total_tokens": 1942,
+    "prompt_tokens": 1583,
+    "completion_tokens": 365,
+    "total_tokens": 1948,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2385,64 +607,17 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:42:45] RAW CONTENT | {
-    "overallSummary": "The patient exhibits variable health behavior with periods of high physical activity and very high caloric intake. Caffeine consumption is significantly high and sleep patterns are inconsistent, which may indicate stress or poor lifestyle management. Alcohol consumption is sporadically excessive. Recommended to focus on balanced diet, regular sleep, and manage caffeine and alcohol intake for better well-being.",
-    "sleep_duration_minutes": 400,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.6666666666666665,
-    "water_ml": null,
-    "estimated_calories": 2633.3333333333335,
-    "coffee_count": 2.3333333333333335,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 296.6666666666667,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:42:45] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The patient exhibits variable health behavior with periods of high physical activity and very high caloric intake. Caffeine consumption is significantly high and sleep patterns are inconsistent, which may indicate stress or poor lifestyle management. Alcohol consumption is sporadically excessive. Recommended to focus on balanced diet, regular sleep, and manage caffeine and alcohol intake for better well-being.
-    [sleep_duration_minutes] => 400
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.6666666666667
-    [water_ml] => 
-    [estimated_calories] => 2633.3333333333
-    [coffee_count] => 2.3333333333333
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.66666666667
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:46:53] RAW RESPONSE: {
-  "id": "chatcmpl-Cd61ucjpaV0BoXMiavxbXbZkx4JpU",
+[2025-11-18 22:20:33] RAW RESPONSE |{
+  "id": "chatcmpl-CdNPZTOnXm8QIVxoZrSOD2d9GOxH8",
   "object": "chat.completion",
-  "created": 1763434006,
+  "created": 1763500821,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.\",\n    \"sleep_duration_minutes\": 500.0,\n    \"exercise_duration_minutes\": 120.0,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.33,\n    \"coffee_count\": 3.33,\n    \"energy_drinks_count\": 1.0,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660.0,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"The analysis of your week's activities and habits indicates several areas for improvement, particularly in relation to your goal of losing weight. On one day, you had a balanced exercise session including cardio and weightlifting, which is great. However, your dietary choices, especially having meals high in calories and consuming significant amounts of caffeine and energy drinks, are not conducive to weight loss. Furthermore, a major concern is the erratic pattern of sleep ranging from ample sleep (11 hours) one day to severely insufficient sleep (2 hours) on another. This inconsistency can affect your metabolism and overall health negatively. Lack of hydration data and the mention of high screen time later at night suggest room for lifestyle adjustments to better align with your weight loss goal.\",\n\"plan\": \"Given your aim and the 'easy' difficulty mode, here is a gentle yet effective plan to improve your weight management: 1. Aim for a daily caloric intake between 1800-2000 calories, focusing on nutrient-dense foods rather than fast food. 2. Structure your meals to include three main meals and possibly one snack, ensuring they contain vegetables, lean proteins, and whole grains. 3. Continue with cardio and weightlifting sessions, aiming for at least three sessions per week. Each session should last between 60 to 90 minutes. 4. Hydrate adequately by drinking at least 2 liters of water a day. Reduce caffeine intake to no more than two cups of coffee per day and avoid energy drinks. 5. Aim for a consistent 7-8 hours of sleep nightly, and try to minimize screen time before bed to improve sleep quality. 6. Incorporate walking daily to accumulate at least 7500 steps each day. This will help with gradual weight loss and overall health improvement.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2451,9 +626,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 235,
-    "total_tokens": 1918,
+    "prompt_tokens": 1583,
+    "completion_tokens": 365,
+    "total_tokens": 1948,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2469,64 +644,21 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:46:53] RAW CONTENT | {
-    "overallSummary": "The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.",
-    "sleep_duration_minutes": 500.0,
-    "exercise_duration_minutes": 120.0,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633.33,
-    "coffee_count": 3.33,
-    "energy_drinks_count": 1.0,
-    "caffeine_mg_estimate": 296.67,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660.0,
-    "cigarettes_count": null
+[2025-11-18 22:20:33] RAW CONTENT | {
+"analysis": "The analysis of your week's activities and habits indicates several areas for improvement, particularly in relation to your goal of losing weight. On one day, you had a balanced exercise session including cardio and weightlifting, which is great. However, your dietary choices, especially having meals high in calories and consuming significant amounts of caffeine and energy drinks, are not conducive to weight loss. Furthermore, a major concern is the erratic pattern of sleep ranging from ample sleep (11 hours) one day to severely insufficient sleep (2 hours) on another. This inconsistency can affect your metabolism and overall health negatively. Lack of hydration data and the mention of high screen time later at night suggest room for lifestyle adjustments to better align with your weight loss goal.",
+"plan": "Given your aim and the 'easy' difficulty mode, here is a gentle yet effective plan to improve your weight management: 1. Aim for a daily caloric intake between 1800-2000 calories, focusing on nutrient-dense foods rather than fast food. 2. Structure your meals to include three main meals and possibly one snack, ensuring they contain vegetables, lean proteins, and whole grains. 3. Continue with cardio and weightlifting sessions, aiming for at least three sessions per week. Each session should last between 60 to 90 minutes. 4. Hydrate adequately by drinking at least 2 liters of water a day. Reduce caffeine intake to no more than two cups of coffee per day and avoid energy drinks. 5. Aim for a consistent 7-8 hours of sleep nightly, and try to minimize screen time before bed to improve sleep quality. 6. Incorporate walking daily to accumulate at least 7500 steps each day. This will help with gradual weight loss and overall health improvement."
 }
-[2025-11-18 03:46:53] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633.33
-    [coffee_count] => 3.33
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.67
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:48:18] RAW RESPONSE: {
-  "id": "chatcmpl-Cd63EEUoMtvADnemTkhCjp4dONsBG",
+[2025-11-18 22:22:43] RAW RESPONSE: {
+  "id": "chatcmpl-CdNRdcaZq2AL0vydlsobchbRIqlzx",
   "object": "chat.completion",
-  "created": 1763434088,
+  "created": 1763500949,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 3.5,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 220,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"Reviewing your weekly data, there are noticeable areas where improvements can be made to align better with your goal of losing weight. Initially, you have demonstrated commitment to exercising as shown by a 2-hour gym session involving cardio and weight lifting. However, this positive is somewhat offset by irregular sleep patterns (from 11 hours one night to just 2 hours another) and dietary choices that included high-calorie meals like pizza and fast food, alongside significant caffeine intake through coffee and energy drinks. Notably, high caffeine consumption can disrupt sleep quality and overall health. Also, hydration details are missing, which is crucial for weight loss and overall wellness.\",\n\"plan\": \"1. Aim for a daily calorie intake of around 1800-2000 calories to support gradual weight loss. 2. Opt for 3 balanced meals per day, rich in vegetables, lean proteins, and whole grains. Avoid fast food and high-calorie snacks. 3. Continue with your exercise routine but try to make it regular, aiming for at least 150 minutes of moderate exercise per week, including both cardio and strength training. 4. Focus on improving sleep hygiene: try for 7-8 hours per night consistently. Avoid caffeine at least 6 hours before bedtime to enhance sleep quality. 5. Aim to drink at least 2 liters of water daily; hydration aids in metabolism and helps reduce appetite. 6. Limit caffeine to no more than 200 mg per day (about 2 cups of coffee) and avoid energy drinks to support overall health and better sleep patterns.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2535,9 +667,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 260,
-    "total_tokens": 1943,
+    "prompt_tokens": 1583,
+    "completion_tokens": 322,
+    "total_tokens": 1905,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2553,64 +685,17 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:48:18] RAW CONTENT | {
-    "overallSummary": "Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 3.5,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 220,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
-}
-[2025-11-18 03:48:18] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 3.5
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 220
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 03:49:23] RAW RESPONSE: {
-  "id": "chatcmpl-Cd64JQ4FCePoqY4G2LxeAXrakz27J",
+[2025-11-18 22:22:43] RAW RESPONSE |{
+  "id": "chatcmpl-CdNRdcaZq2AL0vydlsobchbRIqlzx",
   "object": "chat.completion",
-  "created": 1763434155,
+  "created": 1763500949,
   "model": "gpt-4-turbo-2024-04-09",
   "choices": [
     {
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "{\n    \"overallSummary\": \"The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 1.67,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "content": "{\n\"analysis\": \"Reviewing your weekly data, there are noticeable areas where improvements can be made to align better with your goal of losing weight. Initially, you have demonstrated commitment to exercising as shown by a 2-hour gym session involving cardio and weight lifting. However, this positive is somewhat offset by irregular sleep patterns (from 11 hours one night to just 2 hours another) and dietary choices that included high-calorie meals like pizza and fast food, alongside significant caffeine intake through coffee and energy drinks. Notably, high caffeine consumption can disrupt sleep quality and overall health. Also, hydration details are missing, which is crucial for weight loss and overall wellness.\",\n\"plan\": \"1. Aim for a daily calorie intake of around 1800-2000 calories to support gradual weight loss. 2. Opt for 3 balanced meals per day, rich in vegetables, lean proteins, and whole grains. Avoid fast food and high-calorie snacks. 3. Continue with your exercise routine but try to make it regular, aiming for at least 150 minutes of moderate exercise per week, including both cardio and strength training. 4. Focus on improving sleep hygiene: try for 7-8 hours per night consistently. Avoid caffeine at least 6 hours before bedtime to enhance sleep quality. 5. Aim to drink at least 2 liters of water daily; hydration aids in metabolism and helps reduce appetite. 6. Limit caffeine to no more than 200 mg per day (about 2 cups of coffee) and avoid energy drinks to support overall health and better sleep patterns.\"\n}",
         "refusal": null,
         "annotations": []
       },
@@ -2619,9 +704,9 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 1683,
-    "completion_tokens": 238,
-    "total_tokens": 1921,
+    "prompt_tokens": 1583,
+    "completion_tokens": 322,
+    "total_tokens": 1905,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "audio_tokens": 0
@@ -2637,116 +722,85 @@
   "system_fingerprint": "fp_de235176ee"
 }
 
-[2025-11-18 03:49:23] RAW CONTENT | {
-    "overallSummary": "The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.",
-    "sleep_duration_minutes": 500,
-    "exercise_duration_minutes": 120,
-    "exercise_types": "cardio and weight lifting, run",
-    "steps": null,
-    "meals_count": 3.67,
-    "water_ml": null,
-    "estimated_calories": 2633,
-    "coffee_count": 1.67,
-    "energy_drinks_count": 1,
-    "caffeine_mg_estimate": 296.67,
-    "mood": null,
-    "stress_level": null,
-    "screen_time_minutes": null,
-    "study_minutes": null,
-    "work_minutes": null,
-    "custom_habits": [],
-    "alcohol_ml": 660,
-    "cigarettes_count": null
+[2025-11-18 22:22:43] RAW CONTENT | {
+"analysis": "Reviewing your weekly data, there are noticeable areas where improvements can be made to align better with your goal of losing weight. Initially, you have demonstrated commitment to exercising as shown by a 2-hour gym session involving cardio and weight lifting. However, this positive is somewhat offset by irregular sleep patterns (from 11 hours one night to just 2 hours another) and dietary choices that included high-calorie meals like pizza and fast food, alongside significant caffeine intake through coffee and energy drinks. Notably, high caffeine consumption can disrupt sleep quality and overall health. Also, hydration details are missing, which is crucial for weight loss and overall wellness.",
+"plan": "1. Aim for a daily calorie intake of around 1800-2000 calories to support gradual weight loss. 2. Opt for 3 balanced meals per day, rich in vegetables, lean proteins, and whole grains. Avoid fast food and high-calorie snacks. 3. Continue with your exercise routine but try to make it regular, aiming for at least 150 minutes of moderate exercise per week, including both cardio and strength training. 4. Focus on improving sleep hygiene: try for 7-8 hours per night consistently. Avoid caffeine at least 6 hours before bedtime to enhance sleep quality. 5. Aim to drink at least 2 liters of water daily; hydration aids in metabolism and helps reduce appetite. 6. Limit caffeine to no more than 200 mg per day (about 2 cups of coffee) and avoid energy drinks to support overall health and better sleep patterns."
 }
-[2025-11-18 03:49:23] VALID WEEKLY RESPONSE |Array
-(
-    [overallSummary] => The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.
-    [sleep_duration_minutes] => 500
-    [exercise_duration_minutes] => 120
-    [exercise_types] => cardio and weight lifting, run
-    [steps] => 
-    [meals_count] => 3.67
-    [water_ml] => 
-    [estimated_calories] => 2633
-    [coffee_count] => 1.67
-    [energy_drinks_count] => 1
-    [caffeine_mg_estimate] => 296.67
-    [mood] => 
-    [stress_level] => 
-    [screen_time_minutes] => 
-    [study_minutes] => 
-    [work_minutes] => 
-    [custom_habits] => Array
-        (
-        )
-
-    [alcohol_ml] => 660
-    [cigarettes_count] => 
-)
-
-[2025-11-18 14:10:11] RAW RESPONSE: {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:10:11] INVALID API RESPONSE FORMAT | {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:34:29] RAW RESPONSE: {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:34:29] INVALID API RESPONSE FORMAT | {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:36:12] RAW RESPONSE: {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:36:12] INVALID API RESPONSE FORMAT | {
-  "error": {
-    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-    "type": "invalid_request_error",
-    "code": "invalid_api_key",
-    "param": null
-  }
-}
-[2025-11-18 14:49:27] RAW RESPONSE: {
-    "error": {
-        "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-        "type": "invalid_request_error",
-        "param": null,
-        "code": "invalid_api_key"
+[2025-11-18 22:23:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdNSPUCCs7s2oPmH9nMHLYFzIoOTk",
+  "object": "chat.completion",
+  "created": 1763500997,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"analysis\": \"Analyzing your last week's data highlights several concerns and areas that could be worked upon to align better with your goal of losing weight. On the positive side, engaging in cardio and weight lifting activities indicates a good foundation for exercise. However, significant fluctuations in sleep (from 11 hours one night to only 2 hours another) and unbalanced dietary habits, with high-calorie meals and substantial caffeine intake, might hamper weight loss efforts. Limited hydration and the lack of detailed tracking for steps and exercise frequency further complicate your progress towards weight loss. Consistency in meal times, sleep, and exercise along with careful nutritional intake are crucial for successful, sustainable weight loss.\",\n\"plan\": \"Given your goal and the easy difficulty mode, the following week's plan will introduce gentle improvements that can help guide you towards losing weight without abrupt changes: 1. Aim for a steady calorie intake around 2200 calories per day, decreasing from your apparent highs. 2. Structure your day around three main meals with up to two healthy snacks - focus on vegetables, lean proteins, and whole grains. 3. Increase water intake to at least 2 liters per day to improve metabolism and reduce appetite. 4. Try to maintain a regular sleep schedule aiming for at least 7-8 hours per night. 5. Exercise at least four times a week, incorporating both cardio and strength training, each session lasting at least 30 minutes. 6. Limit caffeine to no more than two cups of coffee per day and avoid energy drinks to ensure better sleep quality. 7. Incorporate a daily walk to gradually increase your step count, aiming for 8,000 steps a day. Application of these gradual changes can offer a more balanced lifestyle aligning more effectively with your weight loss goals.\"\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
     }
-}
-
-[2025-11-18 14:49:27] INVALID API RESPONSE FORMAT | {
-    "error": {
-        "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
-        "type": "invalid_request_error",
-        "param": null,
-        "code": "invalid_api_key"
+  ],
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 367,
+    "total_tokens": 1950,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
     }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
 }
 
+[2025-11-18 22:23:33] RAW RESPONSE |{
+  "id": "chatcmpl-CdNSPUCCs7s2oPmH9nMHLYFzIoOTk",
+  "object": "chat.completion",
+  "created": 1763500997,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n\"analysis\": \"Analyzing your last week's data highlights several concerns and areas that could be worked upon to align better with your goal of losing weight. On the positive side, engaging in cardio and weight lifting activities indicates a good foundation for exercise. However, significant fluctuations in sleep (from 11 hours one night to only 2 hours another) and unbalanced dietary habits, with high-calorie meals and substantial caffeine intake, might hamper weight loss efforts. Limited hydration and the lack of detailed tracking for steps and exercise frequency further complicate your progress towards weight loss. Consistency in meal times, sleep, and exercise along with careful nutritional intake are crucial for successful, sustainable weight loss.\",\n\"plan\": \"Given your goal and the easy difficulty mode, the following week's plan will introduce gentle improvements that can help guide you towards losing weight without abrupt changes: 1. Aim for a steady calorie intake around 2200 calories per day, decreasing from your apparent highs. 2. Structure your day around three main meals with up to two healthy snacks - focus on vegetables, lean proteins, and whole grains. 3. Increase water intake to at least 2 liters per day to improve metabolism and reduce appetite. 4. Try to maintain a regular sleep schedule aiming for at least 7-8 hours per night. 5. Exercise at least four times a week, incorporating both cardio and strength training, each session lasting at least 30 minutes. 6. Limit caffeine to no more than two cups of coffee per day and avoid energy drinks to ensure better sleep quality. 7. Incorporate a daily walk to gradually increase your step count, aiming for 8,000 steps a day. Application of these gradual changes can offer a more balanced lifestyle aligning more effectively with your weight loss goals.\"\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 367,
+    "total_tokens": 1950,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 22:23:33] RAW CONTENT | {
+"analysis": "Analyzing your last week's data highlights several concerns and areas that could be worked upon to align better with your goal of losing weight. On the positive side, engaging in cardio and weight lifting activities indicates a good foundation for exercise. However, significant fluctuations in sleep (from 11 hours one night to only 2 hours another) and unbalanced dietary habits, with high-calorie meals and substantial caffeine intake, might hamper weight loss efforts. Limited hydration and the lack of detailed tracking for steps and exercise frequency further complicate your progress towards weight loss. Consistency in meal times, sleep, and exercise along with careful nutritional intake are crucial for successful, sustainable weight loss.",
+"plan": "Given your goal and the easy difficulty mode, the following week's plan will introduce gentle improvements that can help guide you towards losing weight without abrupt changes: 1. Aim for a steady calorie intake around 2200 calories per day, decreasing from your apparent highs. 2. Structure your day around three main meals with up to two healthy snacks - focus on vegetables, lean proteins, and whole grains. 3. Increase water intake to at least 2 liters per day to improve metabolism and reduce appetite. 4. Try to maintain a regular sleep schedule aiming for at least 7-8 hours per night. 5. Exercise at least four times a week, incorporating both cardio and strength training, each session lasting at least 30 minutes. 6. Limit caffeine to no more than two cups of coffee per day and avoid energy drinks to ensure better sleep quality. 7. Incorporate a daily walk to gradually increase your step count, aiming for 8,000 steps a day. Application of these gradual changes can offer a more balanced lifestyle aligning more effectively with your weight loss goals."
+}

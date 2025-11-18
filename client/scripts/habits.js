@@ -1,13 +1,20 @@
 import { handleError } from "../utils/handleError.js";
+import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
+
 
 // DOM elements
 const allHabitsElem = document.getElementById("allHabits");
 const addHabitsBtn = document.getElementById("addHabitsBtn");
 const addedHabitsElem = document.getElementById("yourHabits");
+const aLoginElem = document.getElementById("loginLink");
 
-// get token
-let token = JSON.parse(localStorage.getItem('token'));
-if (!token) window.location.href = "./login.html";
+// get user
+let user = JSON.parse(localStorage.getItem('token'));
+checkIfLoggedIn(user , aLoginElem);
+
+if(!user){
+    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+}
 
 // states
 let unAddedHabits = [];
@@ -15,6 +22,8 @@ let addedHabits = [];
 let selectedHabitIds = new Set();
 
 addHabitsBtn.addEventListener("click", async () => {
+    if(!user) return;// not logged in
+
     if (selectedHabitIds.size === 0) {
         alert("Please select at least one habit");
         return;
@@ -22,7 +31,7 @@ addHabitsBtn.addEventListener("click", async () => {
 
     const idsToAdd = Array.from(selectedHabitIds);
     try {
-        await axios.post(`${BASE_URL}/habit/addHabits/${token.id}`, {
+        await axios.post(`${BASE_URL}/habit/addHabits/${user.id}`, {
             habitIds: idsToAdd
         });
         // move to activated list
@@ -52,8 +61,10 @@ addHabitsBtn.addEventListener("click", async () => {
 });
 
 const loadUnAddeddHabits = async () => {
+    if(!user) return;// not logged in
+
     try {
-        const results = await axios.get(`${BASE_URL}/habit/getUnaddedHabits/${token.id}`);
+        const results = await axios.get(`${BASE_URL}/habit/getUnaddedHabits/${user.id}`);
         unAddedHabits = results.data.data || [];
     } catch (err) {
         handleError(err);
@@ -61,8 +72,10 @@ const loadUnAddeddHabits = async () => {
 };
 
 const loadAddedHabits = async () => {
+    if(!user) return;// not logged in
+
     try {
-        const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${token.id}`);
+        const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${user.id}`);
         addedHabits = results.data.data || [];
     } catch (err) {
         handleError(err);
@@ -136,7 +149,7 @@ const populateAddedHabitsContainer = () => {
             const habitId = parseInt(btn.dataset.id);
             const activate = parseInt(btn.dataset.activated);
             try {
-                await axios.post(`${BASE_URL}/habit/toggle${activate === 0 ? "Activate" : "Deactivate"}/${token.id}/${habitId}`);
+                await axios.post(`${BASE_URL}/habit/toggle${activate === 0 ? "Activate" : "Deactivate"}/${user.id}/${habitId}`);
 
                 // move habit
                 const target = addedHabits.find(h => h.id === habitId);
@@ -153,7 +166,7 @@ const populateAddedHabitsContainer = () => {
         btn.addEventListener('click' , async () =>{
             const habitId = parseInt(btn.dataset.id);
             try{
-                await axios.post(`${BASE_URL}/habit/deleteHabit/${token.id}/${habitId}`);
+                await axios.post(`${BASE_URL}/habit/deleteHabit/${user.id}/${habitId}`);
 
                 const target = addedHabits.find(h => h.id === habitId);
                 addedHabits = addedHabits.filter(h => h.id !== habitId);
@@ -171,6 +184,8 @@ const populateAddedHabitsContainer = () => {
 };
 
 const init = async () => {
+    if(!user) return;// not logged in
+
     await loadUnAddeddHabits();
     await loadAddedHabits();
     populateUnAddedHabitsContainer();

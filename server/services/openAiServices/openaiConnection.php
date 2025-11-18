@@ -20,7 +20,7 @@ function requestOpenAi($instruction){// call the openAI
             ),JSON_UNESCAPED_UNICODE
         );
 
-    $authorization = "Authorization: Bearer " . OPENAI_API_KEY_2;
+    $authorization = "Authorization: Bearer " . OPENAI_API_KEY;
     $ch = curl_init();
     curl_setopt($ch , CURLOPT_URL , "https://api.openai.com/v1/chat/completions");
     curl_setopt($ch,CURLOPT_POST , true);

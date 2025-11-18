@@ -1,4 +1,4 @@
-import { handleError } from "./../utils/handleError.js";
+import { handleError } from "../utils/handleError.js";
 
 // Login info
 const submitSignupBtnElem = document.getElementById("submitSignupBtn");

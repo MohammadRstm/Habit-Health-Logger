@@ -1,28 +1,32 @@
 import { handleError } from "../utils/handleError.js";
+import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
 
 // dom elements
 const weeklyOverallSummary = document.getElementById("weeklyOverallSummary");
 const habitsTableElem = document.getElementById("habitsTable");
+const aLoginElem = document.getElementById("loginLink");
 
 let weeklySummary = null;// weekly sumary state
 let userHabits = [];// user habits state
 
-// check token
-let token = JSON.parse(localStorage.getItem('token'));
-if(!token) window.location.href= "./login.html";
+// check user
+let user = JSON.parse(localStorage.getItem('token'));
+checkIfLoggedIn(user , aLoginElem);
+
+if(!user){
+    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+}
 
 
 async function loadWeeklySummary(){
-    if(!token) return;
     try{
-        const results = await axios.post(`${BASE_URL}/entry/weeklySummary/${token.id}`);
+        const results = await axios.post(`${BASE_URL}/entry/weeklySummary/${user.id}`);
         const data = results.data;
         if(data){
             weeklySummary = data.data;// set state
-            if(weeklySummary.length === 0){
+            if(weeklySummary && weeklySummary.length === 0){
                 weeklyOverallSummary.innerHTML = "No logs yet for this week";   
             }
-
         }
     }catch(err){
         handleError(err);
@@ -57,8 +61,11 @@ function populateBarGraph(weeklySummary) {
 
     let relevantData = {};
     for (const key in weeklySummary) {
-        const value = weeklySummary[key];
+        let value = weeklySummary[key];
         if (value && typeof value === "number") {
+            if(key === "estimated_calories"){// get average of calories
+                value /= weeklySummary.length;
+            }
             relevantData[key] = value;
         }
     }
@@ -128,20 +135,16 @@ function populateBarGraph(weeklySummary) {
         .attr("fill", "black");
 }
 
-
-
 function populateParagraph(){
     if(weeklySummary.length ===0 ) return;
     weeklyOverallSummary.innerHTML = weeklySummary.overallSummary;
 }
 
 async function loadHabits(){
-    if(!token) return;
-    const userId = token.id;
+    const userId = user.id;
     try{
         const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${userId}`);
         const data = results.data.data;
-        console.log(results.data);
         if(data){
             userHabits = data;
         }
@@ -195,10 +198,13 @@ function populateTable(){
 }
 
 async function init(){
+    if(!user) return;// not logged in
+
     // loading state : 
     weeklyOverallSummary.innerHTML = `<div class="spinner"></div>`;
     document.getElementById("graphPlaceHolder").innerHTML = `<div class="spinner"></div>`;
     habitsTableElem.innerHTML = `<div class="spinner"></div>`;
+
     // init weekly summary
     await loadWeeklySummary();
     if(!weeklySummary) return;

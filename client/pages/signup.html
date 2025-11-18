@@ -3,18 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../styles/styles.css" />
     <link rel="stylesheet" href="./../styles/signup.css" />
     <title>Signup</title>
 </head>
 <body>
 
-    <!-- NAVBAR -->
     <header class="navbar">
         <div class="logo-area">
-            <div class="logo"></div>
+            <img src="../assets/logo.png" class="logo"></img>
             <div class="logo-text">
-                <h2>Habits & Health</h2>
-                <p>Logger</p>
+                <a class="logo-home-link" href="../index.html">
+                    <h2>Habits & Health</h2>
+                    <p>Logger</p>
+                </a>
             </div>
         </div>
 
@@ -26,7 +28,6 @@
         </nav>
     </header>
 
-    <!-- SIGNUP BOX -->
     <div class="signup-container">
         <div class="signup-box">
             <h1>Signup</h1>
@@ -41,7 +42,6 @@
                 <button id="submitSignupBtn" type="submit">Submit</button>
             </form>
 
-            <!-- LOGIN LINK -->
             <div class="login-link">
                 Already have an account? <a href="./login.html">Login here</a>
             </div>
@@ -50,6 +50,6 @@
 
 </body>
 <script src="./../config.js"></script>
-<script src="./../scripts/axios.min.js"></script>
+<script src="./../scripts/packages/axios.min.js"></script>
 <script src="./../scripts/signup.js" type="module"></script>
 </html>

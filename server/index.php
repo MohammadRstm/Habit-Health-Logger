@@ -8,11 +8,11 @@ require_once __DIR__ . "/services/responseService.php";
 // create user login / signup -- done -- not debugged -- done
 // users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged -- done
 // create weekly & monthly ai summeries -- weekly is done - not debugged -- done
-// create nutirtion coach -- need to implement the fe to understand how this'll work
+// create nutirtion coach -- need to implement the fe to understand how this'll work -- done
 
-// users should have the ability to review previous entries and edit/delete it
+// users should have the ability to review previous entries and edit/delete it -- almost
 // users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us -- we need to implement the fe to finish this 
-// habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them
+// habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them -- done
 // habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well -- done
 
 // admin pannel integration -- fe to finish this -- not done
@@ -28,6 +28,10 @@ require_once __DIR__ . "/services/responseService.php";
 // signup -- working
 // login -- working 
 // index -- working
+// profile -- almost -- add statystical analysis
+// habits -- working
+// userLogs -- almost
+// nutritionistCouch -- done
 
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');

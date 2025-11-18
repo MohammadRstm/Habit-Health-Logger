@@ -120,7 +120,7 @@ function getWeeklySummary($currentWeekLogs){
 
         "meals_count": number or null,
         "water_ml": number or null,
-        "estimated_calories": number or null,
+        "estimated_calories": number or null,  
 
         "coffee_count": number or null,
         "energy_drinks_count": number or null,
@@ -137,6 +137,8 @@ function getWeeklySummary($currentWeekLogs){
         "alcohol_ml": number or null,
         "cigarettes_count": number or null
     }
+
+    estimated_calories MUST be the average of all given days
 
     STRICT RULES YOU MUST FOLLOW:
     - **Return ONLY the JSON object**. No explanations, no prefix text, no suffix text.

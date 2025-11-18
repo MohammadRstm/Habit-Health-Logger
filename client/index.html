@@ -11,21 +11,23 @@
 
 <header class="navbar">
     <div class="logo-area">
-        <div class="logo"></div>
+        <img src="assets/logo.png" class="logo"></img>
         <div class="logo-text">
-            <h2>Habits & Health</h2>
-            <p>Logger</p>
+            <a class="logo-home-link" href="../index.html">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </a>
         </div>
     </div>
 
     <nav class="nav-links">
         <a href="./pages/nutritionistCoach.html">Nutrition Coach</a>
         <a href="./pages/profile.html">Profile</a>
+        <a href="./habits.html">Habits</a>
         <a id="loginLink" href="./pages/login.html">Login</a>
     </nav>
 </header>
 
-<!-- DIARY INPUT -->
 <section class="diary-section">
     <div id="dayCircle" class="day-circle">Mon</div>
     <textarea class="diary-box" id="logInput" placeholder="Tell us about your day…"></textarea>
@@ -33,18 +35,15 @@
         <button class="submit-btn" id="submitBtn">Submit</button>
     </div>
     
-    <!-- Response Card -->
     <div class="response-card" id="logResponseCard"></div>
 </section>
 
-<!-- HELP US HELP YOU -->
 <section class="help-section">
     <h1>Help us help you</h1>
     <p class="guide-intro">Describe your day in a natural way. The more details you share, the better the AI can understand your habits and guide you.</p>
 
-    <!-- Sleep -->
     <div class="guide-row">
-        <div class="guide-img" style="background-color: #e0e0e0;"></div>
+        <img class="guide-img" src="./assets/icon_sleep.jpg" />
         <div class="guide-text">
             <h3>Sleep Info</h3>
             <ul>
@@ -53,12 +52,11 @@
                 <li>Woke up refreshed?</li>
             </ul>
         </div>
-        <div class="right-img" style="background-color: #d0d0d0;"></div>
+        <img class="right-img" src="./assets/doctor1.jpg">
     </div>
 
-    <!-- Exercise -->
     <div class="guide-row">
-        <div class="guide-img" style="background-color: #e0e0e0;"></div>
+        <img class="guide-img" src="assets/icon_gym.jpg">
         <div class="guide-text">
             <h3>Exercise</h3>
             <ul>
@@ -67,12 +65,11 @@
                 <li>Steps count</li>
             </ul>
         </div>
-        <div class="right-img" style="background-color: #d0d0d0;"></div>
+        <img class="right-img" src="assets/family1.jpg">
     </div>
 
-    <!-- Food -->
     <div class="guide-row">
-        <div class="guide-img" style="background-color: #e0e0e0;"></div>
+        <img class="guide-img" src="assets/icon_food.webp">
         <div class="guide-text">
             <h3>Meals</h3>
             <ul>
@@ -81,11 +78,10 @@
                 <li>Snacks or late meals</li>
             </ul>
         </div>
-        <div class="right-img" style="background-color: #d0d0d0;"></div>
+        <img class="right-img" src="assets/icon_heart.jpg">
     </div>
 </section>
 
-<!-- WHAT WE OFFER -->
 <section class="offer-section">
     <h2>What We Offer</h2>
 
@@ -98,7 +94,7 @@
         <div class="offer-card">Long-term habit<br>progress reports</div>
     </div>
 </section>
-<script src="./scripts/axios.min.js"></script>
+<script src="./scripts/packages/axios.min.js"></script>
 <script src="./config.js"></script>
 <script src="./scripts/index.js" type="module"></script>
 </body>

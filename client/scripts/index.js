@@ -1,4 +1,6 @@
-import { handleError } from "./../utils/handleError.js";
+import { handleError } from "../utils/handleError.js";
+import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
+import { typeText } from "../utils/typeText.js";
 
 // dom elements
 const submitLogBtnElem = document.getElementById("submitBtn");
@@ -14,15 +16,7 @@ document.getElementById("dayCircle").innerHTML = dayAbbr;
 
 // check if user is logged in  
 const user = JSON.parse(localStorage.getItem('token'));
-if(user){
-    aLoginElem.innerHTML = "Logout";
-    aLoginElem.href = "#"; 
-    aLoginElem.addEventListener("click", (e) => {
-        e.preventDefault();
-        localStorage.removeItem("token"); 
-        window.location.reload(); 
-    });
-}
+checkIfLoggedIn(user , aLoginElem);
 
 // submit button click for ai response
 submitLogBtnElem.addEventListener('click', async () => {
@@ -50,7 +44,6 @@ submitLogBtnElem.addEventListener('click', async () => {
         const results = await axios.post(`${BASE_URL}/entry/create/${user.id}`, {
             freeText: logTxt
         });
-        console.log(results.data);
         const feedbackObj = results.data.data.immediateFeedBack;
         if(feedbackObj){
             const feedbackText = feedbackObj.feedBack;    
@@ -80,20 +73,3 @@ const populateResponseText = (responseFeedBack) => {
     const typingTextElem = document.getElementById("typingText");
     typeText(typingTextElem, responseFeedBack, 30);
 }
-
-const typeText = (element, text, speed) => {
-    let i = 0;
-    element.innerHTML = '';
-    
-    const timer = setInterval(() => {
-        if (i < text.length) {
-            element.innerHTML += text.charAt(i);
-            i++;
-        } else {
-            clearInterval(timer);
-            element.innerHTML = text;
-        }
-    }, speed);
-}
-
-// displaying charts

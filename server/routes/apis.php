@@ -21,6 +21,9 @@ $apis = [
         "toggleDeactivate" => "deactivateHabit",
         "toggleActivate" => "activateHabit",
         "deleteHabit" => "deleteHabit"
+    ]],
+    "nutrition" => ["controller" => "nutritionCoachController" , "reqMethod" =>[
+        "getAdvice" => "getNutritionistAdvice"
     ]]
 ];
 

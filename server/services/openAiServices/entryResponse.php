@@ -206,11 +206,6 @@ function getImmediateFeedback($freeTextEntry ){
     if($decodedContent !== null){
         return $decodedContent;
     }else{
-        // if($retry < 4){
-        //     return getImmediateFeedback($freeTextEntry , $retry + 1);
-        // }else{
-        //     return null;
-        // }
         return null;
     }
 }

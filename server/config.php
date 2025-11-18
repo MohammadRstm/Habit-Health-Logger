@@ -1,5 +1,6 @@
 <?php
 
 define("OPENAI_API_KEY" , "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");
-define("MAX_TOKENS" , 10000);
-define("GPT_VER" , "gpt-5-nano");
+define("OPENAI_API_KEY_2" , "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");
+define("MAX_TOKENS" , 1000);
+define("GPT_VER" , "gpt-4-turbo");

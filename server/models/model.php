@@ -22,11 +22,11 @@ abstract class Model{
         $query = $connection->prepare($sql);
         $query->execute();
         $result = $query->get_result();
-        $cars = [];
+        $records = [];
         while($row = $result->fetch_assoc()){
-            $cars[] = new static($row);
+            $records[] = $row;
         }
-        return $cars;
+        return $records;
     }
 
     public static function create(mysqli $connection , $data){

@@ -25,7 +25,6 @@ body {
     overflow-x: hidden;
 }
 
-/* NAVBAR */
 .navbar {
     background: var(--brown-dark);
     padding: 15px 40px;
@@ -64,7 +63,6 @@ body {
     color: var(--amber);
 }
 
-/* Main Content */
 .main-content {
     padding: 40px;
     max-width: 1200px;
@@ -95,7 +93,6 @@ h2 {
     padding-bottom: 8px;
 }
 
-/* Weekly Summary Section */
 .summary {
     background-color: #f8f9fa;
     padding: 20px;
@@ -108,21 +105,43 @@ h2 {
     color: #555;
     font-size: 16px;
 }
-
-.graph-placeholder {
-    height: 300px;
-    background: linear-gradient(135deg, var(--aILightBlue) 0%, var(--aIBlue) 100%);
+#graphPlaceHolder {
+    height: 550px;
+    width:100%;
+    background: linear-gradient(135deg, var(--sand) 0%, var(--aIBlue) 100%);
     border-radius: 15px;
     margin: 20px 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-size: 18px;
-    font-weight: 500;
+    display: block; /* Change from flex to block */
+    position: relative;
+    overflow: hidden; /* Prevent overflow */
 }
 
-/* Tracked Habits Section */
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    margin: 0;
+}
+
+.review-link {
+    color: var(--aIBlue);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.review-link:hover {
+    text-decoration: underline;
+}
+
+
+
+
 .habits-table {
     width: 100%;
     border-collapse: collapse;
@@ -164,6 +183,7 @@ h2 {
 .progress-fill {
     height: 100%;
     border-radius: 5px;
+    display: block;
 }
 
 .sleep-progress {

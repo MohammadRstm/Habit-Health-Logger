@@ -92,7 +92,7 @@ class UpdateHabitsAiService{
         EOD;
 
         $response = requestOpenAi($instruction);
-        $valid = UpdateHabits::validateHabitOutput($response , $habits);
+        $valid = UpdateHabitsAiService::validateHabitOutput($response , $habits);
         if(!$valid["valid"]){
             logMessage("ERROR UPDATING HABITS | " . $valid["error"]);
             throw new Exception("Failed to update habits : " . $valid["error"]);

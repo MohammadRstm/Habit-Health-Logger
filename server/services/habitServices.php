@@ -4,12 +4,13 @@ require_once __DIR__ ."/../models/UserHabit.php";
 require_once __DIR__ ."/../database/db_connection.php";
 require_once __DIR__ ."/openAiServices/updateHabitsAiService.php";
 require_once __DIR__ ."/../models/Habit.php";
+require_once __DIR__ ."/../logs/logMessage.php";
 
 class HabitServices{
 
     public static function updateHabits($userId , $entryDetails){
         global $conn;
-        // fetch all activated habits of this user
+        // fetch all habits of this user
         $activated_habits = UserHabit::findAllByUserId($conn , $userId);
 
         // update those habits according to entryDetails -- call open ai
@@ -30,12 +31,48 @@ class HabitServices{
         return true;// everything went fine
     }
 
+    // get all habits added by a user
     public static function getUserHabits($userId){
         global $conn;
 
         $userHabits = UserHabit::findAllByUserId($conn , $userId);
-        if(!$userHabits) throw new Exception("MySQL error");
+        if(count($userHabits) === 0) return [];
 
         return $userHabits;
     }
+
+    // get ones that are not added 
+    public static function getUnaddedHabits($userId){
+        global $conn;
+
+        $habits = UserHabit::findAllUnadded($conn , $userId);
+        if(count($habits) === 0) return [];
+        return $habits;
+    }
+
+    public static function addHabits($userId , $habitIds){
+        global $conn;
+
+        foreach($habitIds as $habitId){
+            UserHabit::create($conn , ["user_id" => $userId , "habit_id" => $habitId , "points" => 0, "activated" => 1]);
+        }
+        return true;
+    }
+
+    public static function activateHabit($userId , $habitId){
+        global $conn;
+        UserHabit::toggleHabit($conn , $userId , $habitId , 1);
+    }
+
+    public static function deactivateHabits($userId , $habitId){
+        global $conn;
+        UserHabit::toggleHabit($conn , $userId , $habitId , 0);
+    }
+
+    public static function deleteHabit($userId , $habitId){
+        global $conn;
+        UserHabit::deleteUserHabit($conn , $userId , $habitId);
+    }
+
+
 }

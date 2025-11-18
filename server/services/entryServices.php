@@ -11,6 +11,7 @@ class EntryServices{
         global $conn;
 
         $entryResponse = getEntryResposne($freeTextEntry);// from openAi services
+        logMessage("What we send to update habbits ".($entryResponse));
         if($entryResponse !== null){
             // insert entry details record
 
@@ -58,7 +59,9 @@ class EntryServices{
 
         // get all user logs from the current day till last monday (current week logs)
         $curretnWeekLogs = Entry::getWeeklyLogs($conn , $userId);
-
+        if(count($curretnWeekLogs) === 0 ){
+            return [];
+        } 
         // pass logs to ai for a summary
         $weeklySummary = getWeeklySummary($curretnWeekLogs);// from open ai services
 

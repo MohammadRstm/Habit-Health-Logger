@@ -19,7 +19,7 @@ class User extends Model {
         $this->firstName = $data["firstName"] ?? "";
         $this->lastName = $data["lastName"] ?? "";
         $this->role_id = $data["role_id"] ?? 2;// user
-        $this->birthDate = new DateTime($data["birthDate"]) ?? new DateTime();
+        $this->birthDate = new DateTime($data["birth_date"]) ?? new DateTime();
         $this->email = $data["email"] ?? "";
         $this->password = $data["password"] ?? "";
     }

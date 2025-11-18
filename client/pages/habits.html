@@ -8,7 +8,50 @@
     <title>Habits</title>
 </head>
 <body>
-    
-    <script src="./../scripts/habits.js"></script>
+
+    <header class="navbar">
+        <div class="logo-area">
+            <div class="logo"></div>
+            <div class="logo-text">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a id="loginLink" href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+       <section class="section">
+    <div class="section-header">
+        <h2>Select Habits to Add</h2>
+    </div>
+
+    <div id="allHabits" class="all-habits-container"></div>
+
+    <button id="addHabitsBtn" class="primary-btn">
+        Add Selected Habits
+    </button>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Your Active Habits</h2>
+        </div>
+
+    <div id="yourHabits"></div>
+</section>
+
+
+    </main>
+
+    <script src="./../config.js"></script>
+    <script src="./../scripts/axios.min.js"></script>
+    <script src="./../scripts/habits.js" type="module"></script>
 </body>
 </html>

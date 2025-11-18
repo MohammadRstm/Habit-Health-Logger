@@ -12,7 +12,12 @@ $apis = [
         "deleteLog" => "deleteLog"
     ]],
     "habit" => ["controller" => "habitController" , "reqMethod" =>[
-        "getUserHabits" => "getUserHabits"
+        "getAddedHabits" => "getUserHabits",
+        "getUnaddedHabits" => "getUnaddedHabits",
+        "addHabits" => "addUserHabits",
+        "toggleDeactivate" => "deactivateHabit",
+        "toggleActivate" => "activateHabit",
+        "deleteHabit" => "deleteHabit"
     ]]
 ];
 

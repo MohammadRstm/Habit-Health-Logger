@@ -1,0 +1,206 @@
+/* ROOT COLORS */
+:root {
+    --brown-dark: #755B35;
+    --brown-soft: #756A58;
+    --sand: #F7DEB9;
+    --amber: #F5BF6E;
+    --gold: #C29857;
+    --aIBlue: #2F7AB7;
+    --aIDarkBlue: #1C4C6C;
+    --aILightBlue: #9CBCDC;
+    --aILightOrange: #F39200;
+    --aIPink: #E60083;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--sand);
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background: var(--brown-dark);
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    margin-bottom: 100px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    background-color: var(--amber);
+    border-radius: 50%;
+}
+
+.logo-text h2, .logo-text p {
+    margin: 0;
+    color: white;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: var(--amber);
+}
+
+/* Sections match profile page */
+.section {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Section headers like profile page */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    margin: 0;
+    color: var(--aIBlue);
+    border-bottom: none;
+}
+
+/* Review link consistency */
+.review-link {
+    color: var(--aIBlue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.review-link:hover {
+    text-decoration: underline;
+}
+
+/* Habits Grid */
+.all-habits-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Habit item card */
+.habit-container {
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.habit-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.habit-container.selected {
+    border-color: var(--aIBlue);
+    background: var(--aILightBlue);
+    color: white;
+}
+
+/* Button */
+.primary-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: var(--brown-dark);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--amber);
+    color: black;
+}
+
+/* Active Habits Table Styling */
+#yourHabits table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#yourHabits th {
+    background: var(--brown-dark);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+#yourHabits td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#yourHabits tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#yourHabits tr:hover {
+    background-color: #f0f0f0;
+}
+
+.toggleBtn {
+    padding: 8px 14px;
+    background: var(--aILightOrange);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+.deleteBtn{
+    background: var(red);
+}
+
+.toggleBtn:hover {
+    background: #b30066;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .all-habits-container {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    }
+}

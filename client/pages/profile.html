@@ -11,8 +11,10 @@
         <div class="logo-area">
             <div class="logo"></div>
             <div class="logo-text">
-                <h2>Habits & Health</h2>
-                <p>Logger</p>
+                <a href="../index.html">
+                    <h2>Habits & Health</h2>
+                    <p>Logger</p>
+                </a>
             </div>
         </div>
 
@@ -28,16 +30,17 @@
             <h1>Weekly Review</h1>
             
             <div id="weeklyOverallSummary" class="summary">
-                <p>This week you showed consistent improvement in your sleep patterns, with an average of 7.2 hours per night. Your running activity increased by 15% compared to last week, and you maintained a steady step count throughout the week.</p>
             </div>
             
             <h2>Weekly Progress</h2>
-            <svg class="graph-placeholder"></svg>
+            <svg id="graphPlaceHolder" class="graph-placeholder"></svg>
         </section>
         
         <section class="section">
+          <div class="section-header">
             <h2>Tracked Habits</h2>
-            
+            <a class="review-link" href="./habits.html">Review Habits</a>
+        </div>
             <table id="habitsTable" class="habits-table">
             </table>
         </section>

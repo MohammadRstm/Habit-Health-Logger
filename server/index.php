@@ -5,17 +5,17 @@ require_once __DIR__ . "/services/responseService.php";
 
 // code's state = ["bugs" => 90%];
 
-// create user login / signup -- done -- not debugged
-// users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged
-// create weekly & monthly ai summeries -- weekly is done - not debugged
+// create user login / signup -- done -- not debugged -- done
+// users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged -- done
+// create weekly & monthly ai summeries -- weekly is done - not debugged -- done
 // create nutirtion coach -- need to implement the fe to understand how this'll work
 
 // users should have the ability to review previous entries and edit/delete it
 // users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us -- we need to implement the fe to finish this 
 // habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them
-// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well
+// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well -- maybe done
 
-// admin pannel integration -- fe to finish this
+// admin pannel integration -- fe to finish this -- not done
 // admins manage other users , users manage thier habits & own profiles
 // admins can deactivate/activate user accounts or delete their data all together
 

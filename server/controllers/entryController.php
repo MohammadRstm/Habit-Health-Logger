@@ -1,27 +1,27 @@
 <?php
 require_once __DIR__ ."/../services/entryServices.php";
 require_once __DIR__ ."/../services/responseService.php";
+require_once __DIR__ ."/../logs/logMessage.php";
+require_once __DIR__ ."/../services/habitServices.php";
 class EntryController{
     public static function registerEntry($userId){
         $data = json_decode(file_get_contents("php://input") , true);
         if($data){
             if(isset($data["freeText"]) && $userId){
                 $freeTextEntry = trim($data["freeText"]);
-                try{
-                    // get feedback & send it to user first
-                    $immediateFeeBack = EntryServices::getFeedBack($freeTextEntry);
-                    $response = ResponseService::okResponse( $immediateFeeBack);
+                    try{
+                        // get feedback & send it to user first
+                        $immediateFeeBack = EntryServices::getFeedBack($freeTextEntry);
+                        $response = ResponseService::okResponse( $immediateFeeBack);
 
-                    self::sendImmediateResponse($response);
+                        self::sendImmediateResponse($response);
+                        // save entry & entry details
+                        $entryResponse = EntryServices::registerEntry($userId , $freeTextEntry);
+                        // update tracked habit
+                        $updated_habits = HabitServices::updateHabits($userId , $entryResponse["entryDetails"]);
+                        if($updated_habits) echo ResponseService::okResponse("habits updated successfully");
+                        else echo ResponseService::errorResponse(["message" => "failed to upgrade habits"]);
 
-                    // save entry & entry details
-                    $entryResponse = EntryServices::registerEntry($userId , $freeTextEntry);
-
-                    // update tracked habit
-                    $updated_habits = HabitServices::updateHabits($userId , $entryResponse["entryDetials"]);
-                    if($updated_habits) echo ResponseService::okResponse("habits updated successfully");
-                    else echo ResponseService::errorResponse(["message" => "failed to upgrade habits"]);
-                    
                 }catch(Exception $ex){
                     echo ResponseService::errorResponse(["message" => "Failed to register entry" . $ex->getMessage()]);
                 }

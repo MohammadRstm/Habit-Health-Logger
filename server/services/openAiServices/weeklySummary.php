@@ -97,7 +97,7 @@ function validateWeeklySummary($response){
 }
 
 
-function getWeeklySummary($currentWeekLogs , $retry = 0){
+function getWeeklySummary($currentWeekLogs){
     $formatedCurrentWeekLogs = json_encode($currentWeekLogs);
     if(!$formatedCurrentWeekLogs) throw new Exception("Current week logs can't be encoded into JSON");
     $instruction =<<<EOD
@@ -153,10 +153,6 @@ function getWeeklySummary($currentWeekLogs , $retry = 0){
     if($decodedContent !== null){
         return $decodedContent;
     }else{
-        if($retry < 4){
-            return getWeeklySummary($currentWeekLogs , $retry + 1);
-        }else{
-            throw new Exception("Failed to get AI summary for weekly logs");
-        }
+        throw new Exception("Failed to get AI summary for weekly logs");
     }
 }

@@ -2432,3 +2432,321 @@
     [cigarettes_count] => 
 )
 
+[2025-11-18 03:46:53] RAW RESPONSE: {
+  "id": "chatcmpl-Cd61ucjpaV0BoXMiavxbXbZkx4JpU",
+  "object": "chat.completion",
+  "created": 1763434006,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.\",\n    \"sleep_duration_minutes\": 500.0,\n    \"exercise_duration_minutes\": 120.0,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633.33,\n    \"coffee_count\": 3.33,\n    \"energy_drinks_count\": 1.0,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660.0,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 235,
+    "total_tokens": 1918,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 03:46:53] RAW CONTENT | {
+    "overallSummary": "The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.",
+    "sleep_duration_minutes": 500.0,
+    "exercise_duration_minutes": 120.0,
+    "exercise_types": "cardio and weight lifting, run",
+    "steps": null,
+    "meals_count": 3.67,
+    "water_ml": null,
+    "estimated_calories": 2633.33,
+    "coffee_count": 3.33,
+    "energy_drinks_count": 1.0,
+    "caffeine_mg_estimate": 296.67,
+    "mood": null,
+    "stress_level": null,
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": null,
+    "custom_habits": [],
+    "alcohol_ml": 660.0,
+    "cigarettes_count": null
+}
+[2025-11-18 03:46:53] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The individual exhibits a significant variation in sleep patterns and a high intake of both calories and caffeine, which may lead to health concerns. There is a healthy level of physical activity, however, the nutritional choices and consumption of alcohol and caffeine need to be moderated to maintain a balanced lifestyle.
+    [sleep_duration_minutes] => 500
+    [exercise_duration_minutes] => 120
+    [exercise_types] => cardio and weight lifting, run
+    [steps] => 
+    [meals_count] => 3.67
+    [water_ml] => 
+    [estimated_calories] => 2633.33
+    [coffee_count] => 3.33
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 296.67
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 660
+    [cigarettes_count] => 
+)
+
+[2025-11-18 03:48:18] RAW RESPONSE: {
+  "id": "chatcmpl-Cd63EEUoMtvADnemTkhCjp4dONsBG",
+  "object": "chat.completion",
+  "created": 1763434088,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 3.5,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 220,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 260,
+    "total_tokens": 1943,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 03:48:18] RAW CONTENT | {
+    "overallSummary": "Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.",
+    "sleep_duration_minutes": 500,
+    "exercise_duration_minutes": 120,
+    "exercise_types": "cardio and weight lifting, run",
+    "steps": null,
+    "meals_count": 3.67,
+    "water_ml": null,
+    "estimated_calories": 2633,
+    "coffee_count": 3.5,
+    "energy_drinks_count": 1,
+    "caffeine_mg_estimate": 220,
+    "mood": null,
+    "stress_level": null,
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": null,
+    "custom_habits": [],
+    "alcohol_ml": 660,
+    "cigarettes_count": null
+}
+[2025-11-18 03:48:18] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => Mohammad has had varied sleep patterns with some days reporting sufficient rest and others significantly lacking, potentially impacting overall health. Exercise was consistent but varied in type, primarily focusing on cardiovascular activities. Diet is a concern with high caloric intake primarily from fast foods, which may impact long term health. There is also a notably high intake of caffeine and alcohol, which are areas for potential health concern. Adequate hydration was not reported, which is critical for overall health maintenance.
+    [sleep_duration_minutes] => 500
+    [exercise_duration_minutes] => 120
+    [exercise_types] => cardio and weight lifting, run
+    [steps] => 
+    [meals_count] => 3.67
+    [water_ml] => 
+    [estimated_calories] => 2633
+    [coffee_count] => 3.5
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 220
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 660
+    [cigarettes_count] => 
+)
+
+[2025-11-18 03:49:23] RAW RESPONSE: {
+  "id": "chatcmpl-Cd64JQ4FCePoqY4G2LxeAXrakz27J",
+  "object": "chat.completion",
+  "created": 1763434155,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.\",\n    \"sleep_duration_minutes\": 500,\n    \"exercise_duration_minutes\": 120,\n    \"exercise_types\": \"cardio and weight lifting, run\",\n    \"steps\": null,\n    \"meals_count\": 3.67,\n    \"water_ml\": null,\n    \"estimated_calories\": 2633,\n    \"coffee_count\": 1.67,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 296.67,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": null,\n    \"custom_habits\": [],\n    \"alcohol_ml\": 660,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 238,
+    "total_tokens": 1921,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-18 03:49:23] RAW CONTENT | {
+    "overallSummary": "The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.",
+    "sleep_duration_minutes": 500,
+    "exercise_duration_minutes": 120,
+    "exercise_types": "cardio and weight lifting, run",
+    "steps": null,
+    "meals_count": 3.67,
+    "water_ml": null,
+    "estimated_calories": 2633,
+    "coffee_count": 1.67,
+    "energy_drinks_count": 1,
+    "caffeine_mg_estimate": 296.67,
+    "mood": null,
+    "stress_level": null,
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": null,
+    "custom_habits": [],
+    "alcohol_ml": 660,
+    "cigarettes_count": null
+}
+[2025-11-18 03:49:23] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The individual has engaged in some physical activities with varied exercise types including cardio, weight lifting, and running. Nutritionally, high calorie intake is noted, primarily from meals high in fats and sugars, with frequent consumption of caffeinated beverages. Sleep patterns are inconsistent and overall insufficient. Recommendations would include regularizing sleep, balancing diet, and maintaining hydration.
+    [sleep_duration_minutes] => 500
+    [exercise_duration_minutes] => 120
+    [exercise_types] => cardio and weight lifting, run
+    [steps] => 
+    [meals_count] => 3.67
+    [water_ml] => 
+    [estimated_calories] => 2633
+    [coffee_count] => 1.67
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 296.67
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 660
+    [cigarettes_count] => 
+)
+
+[2025-11-18 14:10:11] RAW RESPONSE: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:10:11] INVALID API RESPONSE FORMAT | {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:34:29] RAW RESPONSE: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:34:29] INVALID API RESPONSE FORMAT | {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:36:12] RAW RESPONSE: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:36:12] INVALID API RESPONSE FORMAT | {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  }
+}
+[2025-11-18 14:49:27] RAW RESPONSE: {
+    "error": {
+        "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+        "type": "invalid_request_error",
+        "param": null,
+        "code": "invalid_api_key"
+    }
+}
+
+[2025-11-18 14:49:27] INVALID API RESPONSE FORMAT | {
+    "error": {
+        "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************S3oA. You can find your API key at https://platform.openai.com/account/api-keys.",
+        "type": "invalid_request_error",
+        "param": null,
+        "code": "invalid_api_key"
+    }
+}
+

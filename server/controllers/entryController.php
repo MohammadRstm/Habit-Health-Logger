@@ -71,8 +71,55 @@ class EntryController{
             ignore_user_abort(true);
         }
     }
- 
 
+    public static function getUserLogs($userId){
+        if(!$userId) {
+            echo ResponseService::errorResponse(["message" => "User id must be provided"] , 402);
+            return;
+        }
+        try{
+            $userLogs = EntryServices::getUserLogs($userId);
+            echo ResponseService::okResponse($userLogs);
+        }catch(Exception $ex){
+            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+        }
+    }
 
+    public static function deleteUserEntry($entryId){
+        if(!$entryId) {
+            echo ResponseService::errorResponse(["message" => "Entry id must be provided"] , 402);
+            return;
+        }
+        try{
+            EntryServices::delteUserLog($entryId);
+            echo ResponseService::okResponse("entry successfuly deleted");
+        }catch(Exception $ex){
+            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+        }
+    }
 
+    public static function updateUserEntry($entryId){
+        if(!$entryId) {
+            echo ResponseService::errorResponse(["message" => "Entry id must be provided"] , 402);
+            return;
+        }
+
+        $data = json_decode(file_get_contents("php://input") , true);
+        if(!$data){
+            echo ResponseService::errorResponse(["message" => "Failed to get request data"]);
+            return;
+        }
+        if(isset($data["newRawText"])){
+            $rawText = $data["newRawText"];
+        }else{
+            echo ResponseService::errorResponse(["message" => "Raw text not provided"]);
+            return;
+        }
+        try{
+            EntryServices::updateUserLog($entryId , $rawText);
+            echo ResponseService::okResponse("entry successfuly deleted");
+        }catch(Exception $ex){
+            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+        }
+    }
 }

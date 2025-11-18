@@ -11,7 +11,6 @@ class EntryServices{
         global $conn;
 
         $entryResponse = getEntryResposne($freeTextEntry);// from openAi services
-        logMessage("What we send to update habbits ".($entryResponse));
         if($entryResponse !== null){
             // insert entry details record
 
@@ -68,5 +67,27 @@ class EntryServices{
         return $weeklySummary;
     }
 
+    public static function getUserLogs($userId){
+        global $conn;
+        $userLogs = Entry::getAllLogsByUserId($conn , $userId);
+        return $userLogs;
+    }
 
+    public static function delteUserLog($entryId){
+        global $conn;
+        // EntryDetails::deleteByEntryId($entryId); if  i habe on delete cascade i don't need this
+        Entry::delete($conn , $entryId);
+    }
+
+    public static function updateUserLog($entryId , $rawText){
+        global $conn;
+
+        // delete previous entry details
+        EntryDetails::deleteByEntryId($conn , $entryId);
+        // update current entry
+        Entry::update($conn , ["raw_text" => $rawText] , $entryId);
+
+        // we need to call the ai again to create a new entry detail for the new raw text
+
+    }
 }

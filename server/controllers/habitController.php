@@ -1,79 +1,100 @@
 <?php
 
+// SERVICES
 require_once __DIR__ ."/../services/responseService.php";
 require_once __DIR__ ."/../services/habitServices.php";
+
+// LOGGER
+require_once __DIR__ ."/../logs/logMessage.php";
+
+// UTILS
+require_once __DIR__ ."/../utils/getBodyData.php";
 
 class HabitController{
 
     public static function getUserHabits($userId){
-        if(!$userId) echo ResponseService::errorResponse(["message" => "user id not provided"]);
+        if(!$userId){
+            ResponseService::errorResponse( "User id not provided" , 400);
+        } 
         try{
             $userHabits = HabitServices::getUserHabits($userId);
-            echo ResponseService::okResponse($userHabits);
+            ResponseService::okResponse($userHabits);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Server error , failed to get user habits ". $ex->getMessage()]);
+            logMessage("HABIT CONTROLLER | GET USER HABITS | ". $ex->getMessage());
+            echo ResponseService::errorResponse( "Failed to get user habits ");
         }
     }
 
     public static function getUnaddedHabits($userId){
+        if(!$userId){
+            ResponseService::errorResponse( "user id not provided" , 400);
+        }
         try{
             $habits = HabitServices::getUnaddedHabits($userId);
-            echo ResponseService::okResponse($habits);
+            ResponseService::okResponse($habits);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Server error , failed to get all habits ". $ex->getMessage()]);
+            logMessage("HABIT CONTROLLER | GET UNADDED HABITS | ". $ex->getMessage());
+            ResponseService::errorResponse("Failed to get all habits ");
         }
     }
 
     public static function addUserHabits($userId){
-        if(!$userId) echo ResponseService::errorResponse(["message" => "user id not provided"]);
-        $data = json_decode(file_get_contents("php://input") , true);
-        if($data){
-            if(isset($data["habitIds"])){
-                $habitIds = $data["habitIds"];
-                try{
-                    $are_added = HabitServices::addHabits($userId , $habitIds);
-                    echo ResponseService::okResponse($are_added);
-                }catch(Exception $ex){
-                    echo ResponseService::errorResponse(["message" => "Server error , failed to add all habits ". $ex->getMessage()]);
-                }
-            }else{
-                echo ResponseService::errorResponse(["message" => "Habit ids not provided"]);
-            }
-        }else{
-            echo ResponseService::errorResponse(["message" => "data not provided"]);
+        if(!$userId){
+            ResponseService::errorResponse( "user id not provided" , 400);
         }
+
+        $data = getBodyData();
+
+        if(!isset($data["habitIds"])){
+            ResponseService::errorResponse( "Habit ids not provided");
+        }
+
+        $habitIds = $data["habitIds"];
+        try{
+            HabitServices::addHabits($userId , $habitIds);
+            echo ResponseService::okResponse();
+        }catch(Exception $ex){
+            logMessage("HABIT CONTROLLER | ADD USER HABITS | ". $ex->getMessage());
+            ResponseService::errorResponse("Failed to add all habits ");
+        }   
     }
 
     public static function deactivateHabit($userId , $habitId){
-        if(!$userId || !$habitId) echo ResponseService::errorResponse(["message" => "missing arguments"]);
+        if(!$userId || !$habitId){
+            ResponseService::errorResponse("Missing arguments");
+        } 
         try{
             HabitServices::deactivateHabits($userId , $habitId);
-            echo ResponseService::okResponse(true);
+            ResponseService::okResponse();
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Server error , failed to deactivate all habits ". $ex->getMessage()]);
+            logMessage("HABIT CONTROLLER | DEACTIVATE HABITS | ". $ex->getMessage());
+            ResponseService::errorResponse("Failed to deactivate all habits ");
         }
     }
 
     public static function activateHabit($userId , $habitId){
-        if(!$userId || !$habitId) echo ResponseService::errorResponse(["message" => "missing arguments"]);
+        if(!$userId || !$habitId){
+            ResponseService::errorResponse("Missing arguments");
+        } 
         try{
             HabitServices::activateHabit($userId , $habitId);
-            echo ResponseService::okResponse(true);
+            ResponseService::okResponse();
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Server error , failed to deactivate all habits ". $ex->getMessage()]);
+            logMessage("HABIT CONTROLLER | ACTIVATE HABIT | ". $ex->getMessage());
+            ResponseService::errorResponse("Failed to deactivate all habits ");
         }
     }
 
     public static function deleteHabit($userId , $habitId){
-        if(!$userId || !$habitId) echo ResponseService::errorResponse(["message" => "missing arguments"]);
+        if(!$userId || !$habitId){
+            ResponseService::errorResponse("Missing arguments");
+        } 
         try{
             HabitServices::deleteHabit($userId , $habitId);
-            echo ResponseService::okResponse(true);
-            
+            ResponseService::okResponse();
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Server error , failed to delete habits ". $ex->getMessage()]);
+            logMessage("HABIT CONTROLLER | DELETE HABIT | ". $ex->getMessage());
+            ResponseService::errorResponse( "Failed to delete habits ");
         }
-
     }
-
 }

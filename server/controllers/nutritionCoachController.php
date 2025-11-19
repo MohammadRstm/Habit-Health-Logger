@@ -1,28 +1,34 @@
 <?php
 require_once __DIR__ ."/../services/responseService.php";
 require_once __DIR__ ."/../services/nutritionService.php";
+require_once __DIR__."/../utils/getBodyData.php";
+require_once __DIR__."/../logs/logMessage.php";
 
 class NutritionCoachController{
 
     public static function getNutritionistAdvice($userId){
         if(!$userId){
-            echo ResponseService::errorResponse(["message" => "user id not provided"]);
-            return;
+            ResponseService::errorResponse("User id not provided");
         }
-        $data = json_decode(file_get_contents("php://input") , true);
-        if(!$data){
-            echo ResponseService::errorResponse(["message" => "data not provided"]);
-            return;
-        }
+
+        $data = getBodyData();
+
         if(!isset($data["nutritionistData"])){
-            echo ResponseService::errorResponse(["message" => "required fields not provided"]);
-            return;
+            ResponseService::errorResponse("Nutritionist Data field not provided");
         }
+
+        $nutritionistData = $data["nutritionistData"];
+
+        if(!isset($nutritionistData["mode"]) || !isset($nutritionistData["goal"])){
+            throw new Exception("Missing required fields (mode & goal");
+        }
+            
         try{
-            $advice = NutritionService::getNutritionAdvice( $data["nutritionistData"] , $userId);
-            echo ResponseService::okResponse($advice);
+            $advice = NutritionService::getNutritionAdvice( $nutritionistData , $userId);
+            ResponseService::okResponse($advice);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Unable to get nutritionist advice". $ex->getMessage()]);
+            logMessage("NUTRITIONIST CONTROLLER | GET NUTRITIONIST ADVICE | ". $ex->getMessage());
+            ResponseService::errorResponse("Failed to get nutritionist advice");
         }
     }
 }

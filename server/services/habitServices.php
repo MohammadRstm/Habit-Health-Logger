@@ -1,10 +1,20 @@
 <?php
 
+// Models
 require_once __DIR__ ."/../models/UserHabit.php";
-require_once __DIR__ ."/../database/db_connection.php";
-require_once __DIR__ ."/openAiServices/updateHabitsAiService.php";
 require_once __DIR__ ."/../models/Habit.php";
+
+// DB CONNECTION
+require_once __DIR__ ."/../database/db_connection.php";
+
+// OPENAI SERVICES
+require_once __DIR__ ."/openAiServices/updateHabitsAiService.php";
+
+// LOGGER
 require_once __DIR__ ."/../logs/logMessage.php";
+
+// UTILS
+require_once __DIR__ ."/../utils/userExists.php";
 
 class HabitServices{
 
@@ -36,9 +46,9 @@ class HabitServices{
     public static function getUserHabits($userId){
         global $conn;
 
-        $userHabits = UserHabit::findAllByUserId($conn , $userId);
-        if(count($userHabits) === 0) return [];
+        checkIfUserExists($userId);
 
+        $userHabits = UserHabit::findAllByUserId($conn , $userId);
         return $userHabits;
     }
 
@@ -46,32 +56,37 @@ class HabitServices{
     public static function getUnaddedHabits($userId){
         global $conn;
 
+        checkIfUserExists($userId);
+
         $habits = UserHabit::findAllUnadded($conn , $userId);
-        if(count($habits) === 0) return [];
         return $habits;
     }
 
     public static function addHabits($userId , $habitIds){
         global $conn;
 
+        checkIfUserExists($userId);
+
         foreach($habitIds as $habitId){
             UserHabit::create($conn , ["user_id" => $userId , "habit_id" => $habitId , "points" => 0, "activated" => 1]);
         }
-        return true;
     }
 
     public static function activateHabit($userId , $habitId){
         global $conn;
+        checkIfUserExists($userId);
         UserHabit::toggleHabit($conn , $userId , $habitId , 1);
     }
 
     public static function deactivateHabits($userId , $habitId){
         global $conn;
+        checkIfUserExists($userId);
         UserHabit::toggleHabit($conn , $userId , $habitId , 0);
     }
 
     public static function deleteHabit($userId , $habitId){
         global $conn;
+        checkIfUserExists($userId);
         UserHabit::deleteUserHabit($conn , $userId , $habitId);
     }
 

@@ -1,31 +1,37 @@
 <?php
+// MODELS
 require_once __DIR__."/../models/Entry.php";
+
+// DB CONNECTION
 require_once __DIR__."/../database/db_connection.php";
+
+// OPENAI SERVICES
 require_once __DIR__."/../services/openAiServices/nutritionAiService.php";
+
+// UTILS
+require_once __DIR__."/../utils/userExists.php";
 
 class NutritionService{
 
     public static function getNutritionAdvice($nutritionistData , $userId){
         global $conn;
 
-        if(!is_array($nutritionistData))
-             throw new Exception("Wrong data structure");
-        if(!isset($nutritionistData["mode"]) || !isset($nutritionistData["goal"]))
-            throw new Exception("Missing required fields");
-        
-        $mode = $nutritionistData["mode"];
-        $goal = $nutritionistData["goal"];
-        
+        checkIfUserExists($userId);
+    
         // get log details 
         $lastWeeksDetails = Entry::getWeeklyLogs($conn,$userId);
-        if(count($lastWeeksDetails) === 0 ){
-            return [];
-        } 
 
-        $nutritionAdvice = NutritionAiService::getNutritionAdvice($lastWeeksDetails,$mode , $goal);// from open ai services
-        if($nutritionAdvice)
-            return $nutritionAdvice;
-        else 
-            return null;        
+        $nutritionAdvice = static::processWeeklyLogs($lastWeeksDetails , $nutritionistData);
+        if(!$nutritionAdvice) throw new Exception("Failed to process weekly logs");
+
+        return $nutritionAdvice;        
+    }
+
+    private static function processWeeklyLogs($weeklyLogs , $nutritionistData){
+
+        $nutritionAdvice = NutritionAiService::getNutritionAdvice($weeklyLogs,$nutritionistData["mode"] , $nutritionistData["goal"]);
+        if(!$nutritionAdvice) throw new Exception("Failed to get Ai's nutrition advice");
+        
+        return $nutritionAdvice;
     }
 }

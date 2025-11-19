@@ -4,6 +4,6 @@ export function handleError(err){
         console.error(err.response.data.error.message);
     }else{
         alert("Network error, please try again later");
-        console.log(err);
+        console.error(err);
     }
 }

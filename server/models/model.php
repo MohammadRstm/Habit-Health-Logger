@@ -126,9 +126,8 @@ abstract class Model{
         $query = $connection->prepare($sql);
         $query->bind_param("i" , $id);
         if(!$query->execute()){
-            return false;
+            throw new Exception("Failed to execute deletion of entry record");
         }
-        return true;
     }
 
 }

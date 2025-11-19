@@ -59,7 +59,7 @@ const REVIEW_FIELDS = {
 const getUserLogs = async () =>{
     try{
         const results = await axios.get(`${BASE_URL}/entry/userLogs/${user.id}`);
-        const data = results.data.data;
+        const data = results.data;
         if(data){
             userLogs = data;
         }
@@ -173,7 +173,7 @@ const populateLogsTable = () =>{
                         // get review details
                         try{
                             const results = await axios.get(`${BASE_URL}/user/getReviewDetails/${logId}`);
-                            const data = results.data.data;
+                            const data = results.data;
                             console.log(results);
                             if(data){
                                 reviewDetails = data;

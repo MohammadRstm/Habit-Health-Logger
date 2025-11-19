@@ -77,7 +77,7 @@ const loadUnAddeddHabits = async () => {
 
     try {
         const results = await axios.get(`${BASE_URL}/habit/getUnaddedHabits/${user.id}`);
-        unAddedHabits = results.data.data || [];
+        unAddedHabits = results.data || [];
     } catch (err) {
         handleError(err);
     }
@@ -88,7 +88,7 @@ const loadAddedHabits = async () => {
 
     try {
         const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${user.id}`);
-        addedHabits = results.data.data || [];
+        addedHabits = results.data || [];
     } catch (err) {
         handleError(err);
     }

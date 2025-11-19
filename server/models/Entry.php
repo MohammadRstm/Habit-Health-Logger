@@ -62,6 +62,7 @@ class Entry extends Model {
         $this->entryDate = $entryDate;
     }
 
+    // finds all logs related to a specific user
     public static function findAllByUserId($connection , $userId){
         $sql = "SELECT * FROM entries WHERE user_id = ?";
         $query = $connection->prepare($sql);
@@ -119,6 +120,9 @@ class Entry extends Model {
         $userLogs = [];
         while($row = $results->fetch_assoc()){
             $userLogs[] = $row;
+        }
+        if(empty($userLogs)){
+            return [];
         }
         return $userLogs;
     }

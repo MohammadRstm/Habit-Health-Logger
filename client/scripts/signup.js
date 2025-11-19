@@ -49,7 +49,7 @@ submitSignupBtnElem.addEventListener('click' , async (e) =>{
         const data = results.data;
 
         // redirect to login page
-        setTimeout(() =>{// wait 2 seconds for drama effect
+        setTimeout(() =>{// wait 2 seconds for dramatic effect
         } , 2000);
         window.location.href = "./login.html";
     }catch(err){

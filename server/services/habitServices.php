@@ -17,8 +17,9 @@ class HabitServices{
         // returns a list of habit ids and how much points to add to each of them
         $to_be_updated_habits = UpdateHabitsAiService::updateHabits($activated_habits , $entryDetails);
 
-        if(count($to_be_updated_habits) === 0) return null;
+        if(count($to_be_updated_habits) === 0) return [];
         
+        // update every habit record of this user if the AI decided to award points
         foreach($to_be_updated_habits as $updates){
             $habitId = $updates["id"];
             $points = $updates["points"];
@@ -28,7 +29,7 @@ class HabitServices{
             }
         }
 
-        return true;// everything went fine
+        return $to_be_updated_habits;
     }
 
     // get all habits added by a user

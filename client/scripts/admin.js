@@ -16,14 +16,14 @@ const user = JSON.parse(localStorage.getItem('token'));
 checkIfLoggedIn(user , aLoginElem);
 
 if(!user){
-    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+    window.location.href = LOGIN_PAGE;
 }
 
 checkIfAdmin(navLinks , user);
 
 // here we must make sure only admins can access
 if(user.role !== ADMIN){
-    window.location.herf = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+    window.location.herf = LOGIN_PAGE;
 }
 
 // states 
@@ -33,8 +33,7 @@ let users = [];
 const loadUsers = async () =>{
     try{
         const results = await axios.get(`${BASE_URL}/user/getAllUsers/${user.id}`);
-        const data = results.data.data;
-        console.log(results);
+        const data = results.data;
         if(data){
             users = data;
             populateUsersTable();

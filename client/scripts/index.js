@@ -57,18 +57,9 @@ submitLogBtnElem.addEventListener('click', async () => {
         const results = await axios.post(`${BASE_URL}/entry/create/${user.id}`, {
             freeText: logTxt
         });
-        const feedbackObj = results.data.data.immediateFeedBack;
-        if(feedbackObj){
-            const feedbackText = feedbackObj.feedBack;    
-            const feedbackRate = feedbackObj.rate;  
-        
-            populateResponseText(feedbackText);
-            submitLogBtnElem.disabled = false;
-            
-        } else {
-            console.error('Feedback object is undefined');
-            submitLogBtnElem.disabled = false;
-        }            
+        if(results.data){
+            populateResponseText(results.data);
+        }          
     } catch (err) {
         handleError(err);
         submitLogBtnElem.disabled = false;
@@ -77,15 +68,39 @@ submitLogBtnElem.addEventListener('click', async () => {
 });
 
 // displaying ai response
-const populateResponseText = (responseFeedBack) => {
+const populateResponseText = (responseObj) => {
+    const { immediateFeedBack, savedData } = responseObj;
+    const entryDetails = savedData.entryDetails || {};
+    const habits = savedData.habits || [];
+
+    // render entry details
     logResponseCardElem.innerHTML = `
         <div class="typing-text" id="typingText"></div>
+        <div class="entry-details">
+            <h3>Entry Summary</h3>
+            <ul>
+                <li><strong>Sleep Duration:</strong> ${entryDetails.sleep_duration_minutes ?? "N/A"} mins</li>
+                <li><strong>Exercise:</strong> ${entryDetails.exercise_type ?? "N/A"} for ${entryDetails.exercise_duration_minutes ?? "N/A"} mins</li>
+                <li><strong>Meals Count:</strong> ${entryDetails.meals_count ?? "N/A"}</li>
+                <li><strong>Water Intake:</strong> ${entryDetails.water_ml + "ml" ?? "N/A"}</li>
+                <li><strong>Coffee:</strong> ${entryDetails.coffee_count ?? 0}</li>
+                <li><strong>Energy Drinks:</strong> ${entryDetails.energy_drinks_count ?? 0}</li>
+                <li><strong>Caffeine Estimate:</strong> ${entryDetails.caffeine_mg_estimate ?? 0} mg</li>
+                <li><strong>Steps:</strong> ${entryDetails.steps ?? "N/A"}</li>
+                <li><strong>Custom Habits:</strong> ${entryDetails.custom_habits?.join(", ") || "None"}</li>
+                <li><strong>Food Items:</strong> ${entryDetails.food_items?.join(", ") || "None"}</li>
+            </ul>
+            <h3>Habits Updated</h3>
+            <ul>
+                ${habits.map(h => `<li>${h.name ?? "Unknown"} (+${h.points ?? 0} pts)</li>`).join('')}
+            </ul>
+        </div>
     `;
-    
+
+    // type AI feedback text
     const typingTextElem = document.getElementById("typingText");
-    typeText(typingTextElem, responseFeedBack, 30);
+    typeText(typingTextElem, immediateFeedBack?.feedBack || "No feedback available", 10);
 
     const responseReviewElem = document.getElementById("responseReview");
     responseReviewElem.innerHTML = "We did something wrong? Please review/edit our response <a href=\"./pages/userLogs.html\">here.</a>";
-
-}
+};

@@ -14,27 +14,23 @@ class ResponseService{
 
 
     private static function prepareResponse($code , $payload, $status){
-
         static::sendHeaders();
 
         http_response_code($code);
-        $parsedPayload = json_encode($payload);
-
-        if(!$parsedPayload){
-            return ["error" => ["message" => "Payload not not JSON encodable"]];
-        }
 
         if($status === "error"){
             return ["error" => $payload];
         }
 
-        return ["data" => $payload];
+        return $payload;
     }
     public static function errorResponse($payload = ["message" => "Server error"], $code = 500){
-        return json_encode(static::prepareResponse($code , $payload, "error"));
+        echo json_encode(static::prepareResponse($code , $payload, "error"));
+        exit;
     }
     public static function okResponse($payload = ["message" => "Operation successful"] ,$code = 200){
-        return json_encode(static::prepareResponse($code , $payload, "success"));
+        echo json_encode(static::prepareResponse($code , $payload, "success"));
+        exit;
     }
 }
 

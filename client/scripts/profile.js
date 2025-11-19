@@ -35,7 +35,7 @@ async function loadWeeklySummary(){
         const results = await axios.post(`${BASE_URL}/entry/weeklySummary/${user.id}`);
         const data = results.data;
         if(data){
-            weeklySummary = data.data;// set state
+            weeklySummary = data;// set state
             if(weeklySummary && weeklySummary.length === 0){
                 weeklyOverallSummary.innerHTML = "No logs yet for this week";   
             }
@@ -156,7 +156,7 @@ async function loadHabits(){
     const userId = user.id;
     try{
         const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${userId}`);
-        const data = results.data.data;
+        const data = results.data;
         if(data){
             userHabits = data;
         }

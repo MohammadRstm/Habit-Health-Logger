@@ -4,7 +4,9 @@ require_once __DIR__ ."/../../logs/logMessage.php";
 require_once __DIR__ ."/../../utils/validateResponseStructure.php";
 require_once __DIR__ ."/../../utils/validateEntryResponse.php";
 
-function validEntryResponse($response){
+class EntryAiResponse{
+
+private static function validEntryResponse($response){
     $decodedContent = validateResponseStructure($response);
     if($decodedContent == null) return null;
     $schema = [
@@ -47,7 +49,7 @@ function validEntryResponse($response){
     return $decodedContent;
 }
 
-function getEntryResposne($freeTextEntry){
+public static function getEntryResponse($freeTextEntry){
 
     $instruction = <<<EOD
     You are a strict health data parser. Your ONLY task is to extract health and habit metrics from the user's text and return a JSON object that matches the following schema exactly.
@@ -100,7 +102,7 @@ function getEntryResposne($freeTextEntry){
 
 
     $response = requestOpenAi($instruction);
-    $decodedContent = validEntryResponse($response);
+    $decodedContent = static::validEntryResponse($response);
     if($decodedContent !== null){
         return $decodedContent;
     }else{
@@ -116,7 +118,7 @@ function getEntryResposne($freeTextEntry){
 
 
 // get immediate feedback
-function validateImmediateResponse($response) {
+private static function validateImmediateResponse($response) {
     $decodedContent = validateResponseStructure($response);
     if ($decodedContent === null) {
         logMessage("INVALID CONTENT | RESPONSE NOT VALID JSON");
@@ -166,7 +168,7 @@ function validateImmediateResponse($response) {
 }
 
 
-function getImmediateFeedback($freeTextEntry ){
+public static function getAiFeedback($freeTextEntry ){
     $instruction =<<<EOD
     You are a STRICT and RULE-BOUND health reviewer. 
     You MUST analyze the user's text and return feedback ONLY in the EXACT JSON schema below.
@@ -202,7 +204,7 @@ function getImmediateFeedback($freeTextEntry ){
     EOD;
 
     $response = requestOpenAi($instruction);
-    $decodedContent = validateImmediateResponse($response);
+    $decodedContent = static::validateImmediateResponse($response);
     if($decodedContent !== null){
         return $decodedContent;
     }else{
@@ -210,3 +212,4 @@ function getImmediateFeedback($freeTextEntry ){
     }
 }
 
+}

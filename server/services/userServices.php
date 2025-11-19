@@ -1,15 +1,21 @@
 <?php
 
+// MODELS
 require_once __DIR__ ."/../models/User.php";
 require_once __DIR__."/../models/Entry_Details.php";
+
+// LOGGER
 require_once __DIR__ ."/../logs/logMessage.php";
+
+// DB CONNECTION
 require_once __DIR__ ."/../database/db_connection.php";
-// require_once __DIR__ ."/../hashing/hashPassword.php";
+
+// UTILS
+require_once __DIR__ ."/../utils/userExists.php";
 
 class UserServices{
 
     public static function login($loginInfo){
-
         global $conn;
 
         $email = $loginInfo["email"];
@@ -17,8 +23,9 @@ class UserServices{
 
         // check if user exists
         $user = User::findByEmail($conn , $email);
-        if(!$user)
+        if(!$user){
             throw new Exception("User not found");
+        }
         
         // check password
         $hashedPassword = hash("sha256" , $password);
@@ -87,9 +94,9 @@ class UserServices{
 
     public static function getLogs($userId){
         global $conn;
+
         // check if user exists
-        $user = User::findById($conn, $userId);
-        if(!$user) throw new Exception("User not found");
+        checkIfUserExists($userId);
 
         $logs = Entry::findAllByUserId($conn , $userId);
         if(!$logs || count($logs) == 0){
@@ -100,9 +107,7 @@ class UserServices{
 
     public static function deleteLog($logId){
         global $conn;
-
-        $is_deleted = Entry::delete($conn , $logId);
-        if(!$is_deleted) throw new Exception("failed to delete log");
+        Entry::delete($conn , $logId);
     }
 
     public static function editLog($logId , $editData){
@@ -125,7 +130,7 @@ class UserServices{
     public static function getLogDetails( $logId){
         global $conn;
         $logDetails = User::getLogDetails($conn, $logId);
-        return $logDetails ? $logDetails : [];
+        return $logDetails ?? [];
     }
 
     public static function getAllUsers($userId){

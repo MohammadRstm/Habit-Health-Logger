@@ -97,7 +97,7 @@ function validateWeeklySummary($response){
 }
 
 
-function getWeeklySummary($currentWeekLogs , $retry = 0){
+function getWeeklySummary($currentWeekLogs){
     $formatedCurrentWeekLogs = json_encode($currentWeekLogs);
     if(!$formatedCurrentWeekLogs) throw new Exception("Current week logs can't be encoded into JSON");
     $instruction =<<<EOD
@@ -120,7 +120,7 @@ function getWeeklySummary($currentWeekLogs , $retry = 0){
 
         "meals_count": number or null,
         "water_ml": number or null,
-        "estimated_calories": number or null,
+        "estimated_calories": number or null,  
 
         "coffee_count": number or null,
         "energy_drinks_count": number or null,
@@ -138,6 +138,8 @@ function getWeeklySummary($currentWeekLogs , $retry = 0){
         "cigarettes_count": number or null
     }
 
+    estimated_calories MUST be the average of all given days
+
     STRICT RULES YOU MUST FOLLOW:
     - **Return ONLY the JSON object**. No explanations, no prefix text, no suffix text.
     - **Use the exact field names**. Do NOT add or remove fields.
@@ -153,10 +155,6 @@ function getWeeklySummary($currentWeekLogs , $retry = 0){
     if($decodedContent !== null){
         return $decodedContent;
     }else{
-        if($retry < 4){
-            return getWeeklySummary($currentWeekLogs , $retry + 1);
-        }else{
-            throw new Exception("Failed to get AI summary for weekly logs");
-        }
+        throw new Exception("Failed to get AI summary for weekly logs");
     }
 }

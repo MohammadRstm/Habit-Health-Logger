@@ -1,6 +1,8 @@
 <?php
 
 require_once __DIR__ ."/../models/User.php";
+require_once __DIR__."/../models/Entry_Details.php";
+require_once __DIR__ ."/../logs/logMessage.php";
 require_once __DIR__ ."/../database/db_connection.php";
 // require_once __DIR__ ."/../hashing/hashPassword.php";
 
@@ -19,10 +21,9 @@ class UserServices{
             throw new Exception("User not found");
         
         // check password
-        $foundUser = $user->toArray();
         $hashedPassword = hash("sha256" , $password);
-        if($hashedPassword === $foundUser["password"]){
-            return $foundUser;
+        if($hashedPassword === $user["password"]){
+            return $user;
         }else{
             throw new Exception("Wrong credentials");
         }
@@ -73,8 +74,10 @@ class UserServices{
             "email" => $email,
             "firstName" => $firstName,
             "lastName" => $lastName,
-            "birthDate" => $birthDate
+            "birthdate" => $birthDate,
+            "role_id" => 2 // user
         ];
+
 
         // register user
         $newUser = new User($newUserData);
@@ -107,6 +110,43 @@ class UserServices{
 
         $is_edited = Entry::update($conn , $editData , $logId);
         if(!$is_edited) throw new Exception("failed to edit log");
+    }
+
+    public static function toggleAccount($userId , $toggle){
+        global $conn;
+        User::update($conn , ["activated" => $toggle] , $userId);
+    }
+
+    public static function deleteAccount($userId){
+        global $conn;
+        User::delete($conn , $userId);// CASCADE will delete all remaining records
+    }
+    
+    public static function getLogDetails( $logId){
+        global $conn;
+        $logDetails = User::getLogDetails($conn, $logId);
+        return $logDetails ? $logDetails : [];
+    }
+
+    public static function getAllUsers($userId){
+        global $conn;
+        // check if requester is admin
+        $user = User::findById($conn , $userId);
+        $user = $user->toArray();
+        if($user["role_id"] !== 1){
+            throw new Exception("Access denied");
+        }
+        // get all user
+        $users = User::findAllNonAdminUsers($conn);
+        if($users)
+            return $users;
+        else
+            return [];
+    }
+
+    public static function updateLogDetails($entry_details_id , $updatedDetails){
+        global $conn;
+        EntryDetails::update($conn , $updatedDetails , $entry_details_id);
     }
 
 }

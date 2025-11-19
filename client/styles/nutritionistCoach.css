@@ -1,0 +1,108 @@
+.container {
+    padding: 60px 40px;
+}
+
+.goal-section h3,
+.advice-mode h3,
+.summary-section h3 {
+    color: var(--brown-dark);
+    margin-bottom: 20px;
+}
+
+.goal-section,
+.advice-mode {
+    padding: 30px 40px;
+    background: white;
+    border-radius: 15px;
+    border: 3px solid transparent;
+    background-image: linear-gradient(white, white),
+    linear-gradient(90deg, var(--gold), var(--amber), var(--brown-soft));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    margin-bottom: 30px;
+    font-size: 18px;
+    line-height: 2.4;
+    color: var(--brown-dark);
+}
+
+.goal-section input,
+.advice-mode input {
+    margin-right: 10px;
+    transform: scale(1.2);
+    accent-color: var(--amber);
+}
+
+.goal-section label,
+.advice-mode label {
+    margin-right: 20px;
+}
+
+#submitBtn {
+    margin-top: 20px;
+    background: var(--amber);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 14px 35px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#submitBtn:hover {
+    background: var(--gold);
+    transform: scale(1.05);
+}
+
+.summary-section {
+    margin-top: 50px;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    border: 3px solid transparent;
+    background-image: linear-gradient(white, white),
+    linear-gradient(90deg, var(--aIBlue), var(--aIPink), var(--aILightOrange));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    min-height: 120px;
+    display: none;
+}
+
+.summary-section.visible {
+    display: block;
+}
+
+.summary-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: var(--brown-dark);
+}
+
+#ai-advice,
+#ai-plan {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--brown-dark);
+    white-space: pre-line;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .goal-section,
+    .advice-mode,
+    .summary-section {
+        padding: 25px;
+    }
+
+    #submitBtn {
+        width: 100%;
+        margin-top: 20px;
+    }
+}

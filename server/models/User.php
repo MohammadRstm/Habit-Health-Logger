@@ -15,17 +15,17 @@ class User extends Model {
     protected static string $table = "users";
 
     public function __construct(array $data) {
-        $this->id = $data["id"] ?? 0;
+        $this->id = $data["id"] ?? null;
         $this->firstName = $data["firstName"] ?? "";
         $this->lastName = $data["lastName"] ?? "";
-        $this->role_id = $data["role_id"] ?? "user";
-        $this->birthDate = $data["birthDate"] ?? new DateTime();
+        $this->role_id = $data["role_id"] ?? 2;// user
+        $this->birthDate = new DateTime($data["birth_date"]) ?? new DateTime();
         $this->email = $data["email"] ?? "";
         $this->password = $data["password"] ?? "";
     }
 
     // Getters
-    public function getId(): int {
+    public function getId(): ?int {
         return $this->id;
     }
 
@@ -88,12 +88,61 @@ class User extends Model {
         $query = $connection->prepare($sql);
         $query->bind_param("s" , $email);
 
+        $query->execute();
+
         $result = $query->get_result();
         if($result->num_rows === 1){
             return $result->fetch_assoc();
         }else{
             return null;// not found or multiple records of same email (should be impossible)
         }
+    }
+
+    public function save(mysqli $connection){
+        $objectData = [
+            "first_name" => $this->getFirstName(),
+            "last_name"  => $this->getLastName(),
+            "email"     => $this->getEmail(),
+            "password"  => $this->getPassword(),
+            "birth_date" => $this->getBirthDate()->format('Y-m-d'), // convert DateTime to string
+            "role_id"   => $this->getRoleId()
+        ];
+            $updatedAttr = [];
+            foreach($objectData as $key => $value){
+                if($key === 'id') continue;// skip id
+                $updatedAttr[$key] = $value;
+            }
+            if($this->getId() !== null || !empty($this->getId())){// update (already in db)
+                echo $this->getId();
+                return static::update($connection , $updatedAttr ,$this->getId());
+            }else{// Insert
+                $this->setId(static::create($connection , $updatedAttr));
+                return $this->getId();
+            }
+    }
+
+    public static function findAllNonAdminUsers($conn){
+        $sql = "SELECT * FROM users WHERE role_id = 2";// only get normal users
+        $query = $conn->prepare($sql);
+        $query->execute();
+
+        $users = [];
+        $result = $query->get_result();
+        while($row = $result->fetch_assoc()){
+            $users[] = $row;
+        }
+        return $users;
+    }
+
+    public static function getLogDetails($conn , $logId){
+        $sql = "SELECT * FROM entries e JOIN entry_details ed on e.entry_details_id = ed.id WHERE e.id = ?";
+        $query = $conn->prepare($sql);
+        $query->bind_param("i" , $logId);
+        $query->execute();
+
+        $result = $query->get_result();
+        if($result -> num_rows > 1) throw new Exception("Something went wrong");
+        return $result->fetch_assoc();
     }
 
 

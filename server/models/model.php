@@ -22,11 +22,11 @@ abstract class Model{
         $query = $connection->prepare($sql);
         $query->execute();
         $result = $query->get_result();
-        $cars = [];
+        $records = [];
         while($row = $result->fetch_assoc()){
-            $cars[] = new static($row);
+            $records[] = $row;
         }
-        return $cars;
+        return $records;
     }
 
     public static function create(mysqli $connection , $data){
@@ -129,21 +129,6 @@ abstract class Model{
             return false;
         }
         return true;
-    }
-
-    public function save(mysqli $connection){
-        $objectData = get_object_vars($this);
-        $updatedAttr = [];
-        foreach($objectData as $key => $value){
-            if($key === 'id') continue;// skip id
-            $updatedAttr[$key] = $value;
-        }
-        if($this->id !== null || !empty($this->id)){// update (already in db)
-            return static::update($connection , $updatedAttr ,$this->id);
-        }else{// Insert
-            $this->id = static::create($connection , $updatedAttr);
-            return $this->id;
-        }
     }
 
 }

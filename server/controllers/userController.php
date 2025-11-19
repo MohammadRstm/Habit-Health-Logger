@@ -1,174 +1,181 @@
 <?php
-require_once __DIR__ ."/../services/openAiServices/entryResponse.php";
+// SERVICES :
+
+// OPEN AI SERVICES
+require_once __DIR__ ."/../services/openAiServices/entryAiResponse.php";
+
+// OTHER SERVICES
 require_once __DIR__ ."/../services/userServices.php";
 require_once __DIR__ ."/../services/responseService.php";
 
+// UTILS
+require_once __DIR__ ."/../utils/getBodyData.php";
+require_once __DIR__ ."/../logs/logMessage.php";
+
+
 class UserController{
 
-
 public static function login(){
-    $data = json_decode(file_get_contents("php://input") , true);
-    if($data){
-        if(isset($data["loginInfo"])){
-            $loginInfo = $data["loginInfo"];
-            if(isset($loginInfo["email"]) && isset($loginInfo["password"])){
-                try{
-                    $userInfo = UserServices::login($loginInfo);
-                    echo ResponseService::okResponse($userInfo);// used as a token
-                }catch(Exception $ex){
-                    echo ResponseService::errorResponse(["message" => "Server error ". $ex->getMessage()]);
-                }
-            }else{
-                echo ResponseService::errorResponse(["message" => "Missing email or password"]);
-            }
-        }else{
-            echo ResponseService::errorResponse(["message" => "Missing login info"]);
-        }
-    }else{
-        echo ResponseService::errorResponse(["message" => "No data was provided"]);
+    $data = getBodyData();
+
+    if(!isset($data["loginInfo"])){
+        ResponseService::errorResponse("Missing login info" , 400);
     }
+    $loginInfo = $data["loginInfo"];
+
+    if(!isset($logindnfo["email"]) && !isset($loginInfo["password"])){
+        ResponseService::errorResponse("Missing email or password" , 400);
+    }
+    
+    try{
+        $userInfo = UserServices::login($loginInfo);
+        ResponseService::okResponse($userInfo);
+    }catch(Exception $ex){
+        logMessage("USER CONTROLLER | LOGIN | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to login user, " .$ex->getMessage());
+    }
+         
 }
 
 public static function registerUser(){
-    $data = json_decode(file_get_contents("php://input") , true);
-    if($data){
-        if(isset($data["signupInfo"])){   
-            $signupInfo = $data["signupInfo"];
-            if(isset($signupInfo["email"]) && isset($signupInfo["password"]) &&
-                isset($signupInfo["firstName"]) && isset($signupInfo["lastName"]) &&
-                isset($signupInfo["birthDate"])
-                ){
-                try{
-                    $inserted_id = UserServices::signup($signupInfo);
-                    echo ResponseService::okResponse($inserted_id);
-                }catch(Exception $ex){
-                    echo ResponseService::errorResponse(["message" => "Server error ". $ex->getMessage()]);
-                }
-            }else{
-                echo ResponseService::errorResponse(["message" => "Missing required feilds"]);
-            }
-        }else{
-            echo ResponseService::errorResponse(["message" => "Missing signup info"]);
-        }
-    }else{
-        echo ResponseService::errorResponse(["message" => "No data was provided"]);
+    $data = getBodyData();
+
+    if(!isset($data["signupInfo"])){
+        ResponseService::errorResponse("Missing signup info" , 400);
     }
+    $signupInfo = $data["signupInfo"];
+
+    if(!isset($signupInfo["email"]) || !isset($signupInfo["password"]) ||
+       !isset($signupInfo["firstName"]) || !isset($signupInfo["lastName"]) ||
+       !isset($signupInfo["birthDate"])){
+        ResponseService::errorResponse("Missing required feilds" , 400);
+    }
+     
+    try{
+        $inserted_id = UserServices::signup($signupInfo);
+        ResponseService::okResponse($inserted_id);
+    }catch(Exception $ex){
+        logMessage("USER CONTROLLER | REGISTER USER | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to signup user");
+    }        
 }
+
 
 public static function getLogs($userId){
     if(!$userId){
-        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
-        return;
+        ResponseService::errorResponse("Missing arguments : user id not provided", 400);
     }
     try{
         $logs = UserServices::getLogs($userId);
-        echo ResponseService::okResponse($logs);
+        ResponseService::okResponse($logs);
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" =>"Server error ". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | GET USER LOGS | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to get user logs");
     }
 }
 
 public static function deleteLog($logId){
     if(!$logId){
-        echo ResponseService::errorResponse(["message" => "Missing arguments : log id not provided"]);
-        return;
+        ResponseService::errorResponse("Missing arguments : log id not provided" , 400);
     }
     try{
         UserServices::deleteLog($logId);
-        echo ResponseService::okResponse(["message" => "Log deleted successfuly"]);
+        ResponseService::okResponse();
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message"=>"Server error ". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | DELETE USER LOG | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to delete user log ");
     }
 }
 
 public static function editLog($logId){
-    $data = json_decode(file_get_contents("php://input") , true);
-    if(!$logId || !$data){
-        echo ResponseService::errorResponse(["message" => "Missing arguments"]);
-        return;
+
+    if(!$logId){
+        ResponseService::errorResponse("Missing logid argument" , 400);
     }
+
+    $data = getBodyData();
     if(!isset($data["editData"])){
-        echo ResponseService::errorResponse(["message" => "Edit data not provided"]);
-        return;
+        ResponseService::errorResponse("Edit data not provided" , 400);
     }
     $editData = $data["editData"];
+
     try{
         UserServices::editLog($logId , $editData);
-        echo ResponseService::okResponse(["message" => "Log edited successfuly"]);
+        ResponseService::okResponse();
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | EDIT USER LOGS | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to edit user log");
     }
 }
 
 public static function toggleUserAccount($userId , $toggle){
     if(!isset($userId) || !isset($toggle)){
-        echo ResponseService::errorResponse(["message" => "Missing arguments"] , 402);
-        return;
+        ResponseService::errorResponse("Missing arguments" , 400);
     }
     try{
         UserServices::toggleAccount($userId , $toggle);
-        echo ResponseService::okResponse(["message" => "activated Account"]);
+        ResponseService::okResponse();
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | TOGGLE USER ACCOUNT | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to toggle user's account");
     }
 }
 
 public static function deleteUserAccount($userId){
     if(!$userId){
-        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
-        return;
+        ResponseService::errorResponse("Missing arguments : user id not provided" , 400);
     }
     try{
         UserServices::deleteAccount($userId);
-        echo ResponseService::okResponse(["message" => "deleted Account"]);
+        ResponseService::okResponse();
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | DELETE USER ACCOUNT | ". $ex->getMessage());        
+        ResponseService::errorResponse("Failed to delete user's account");
     }
 }
 
 public static function getAllUsers($userId){
     if(!$userId){
-        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
-        return;
+        ResponseService::errorResponse("Missing arguments : user id not provided" , 400);
     }
     try{
         $users = UserServices::getAllUsers($userId);
-        echo ResponseService::okResponse($users);
+        ResponseService::okResponse($users);
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | GET ALL USERS | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to get all users");
     }
 }
 
 public static function getReviewDetails($logId){
     if(!$logId){
-        echo ResponseService::errorResponse(["message" => "Missing arguments : user id or log id provided"] , 402);
-        return;
+        ResponseService::errorResponse("Missing arguments : user id or log id provided" , 400);
     }
     try{
         $logDetails = UserServices::getLogDetails( $logId);
-        echo ResponseService::okResponse($logDetails);
+        ResponseService::okResponse($logDetails);
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | GET REVIEW DETAILS | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to get review details");
     }
 }
 
 public static function updateLogDetails($entry_details){
-    $data = json_decode(file_get_contents("php://input") , true);
-    if(!$entry_details || !$data){
-        echo ResponseService::errorResponse(["message" => "Missing arguments"]);
-        return;
+    
+    if(!$entry_details){
+        ResponseService::errorResponse("Missing arguments : entry details not provided" , 400);
     }
+
+    $data = getBodyData();
     if(!isset($data["updatedReview"])){
-        echo ResponseService::errorResponse(payload: ["message" => "Missing reuired fields"]);
-        return;
+        ResponseService::errorResponse("Missing updared Review field" , 400);
     }
     try{
         UserServices::updateLogDetails( $entry_details , $data["updatedReview"]); 
-        echo ResponseService::okResponse(["message" => "Entry Details updated"]);
+        ResponseService::okResponse();
     }catch(Exception $ex){
-        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+        logMessage("USER CONTROLLER | UPDATE LOG DETAILS | ". $ex->getMessage());
+        ResponseService::errorResponse("Failed to update user's log ");
     }
 }
-
-
 }

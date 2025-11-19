@@ -115,9 +115,7 @@ abstract class Model{
         $query->bind_param($types, ...$values);
 
         if(!$query->execute()){
-            return false;
-        }else{
-            return true;
+            throw new Exception("Failed to execute update statement");
         }
     }
 

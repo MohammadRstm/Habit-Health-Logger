@@ -1,7 +1,6 @@
 <?php
 
 class ResponseService{
-
     private static function sendHeaders() {
         // CORS 
         header("Access-Control-Allow-Origin: *"); 
@@ -11,7 +10,6 @@ class ResponseService{
         // JSON
         header("Content-Type: application/json; charset=UTF-8");
     }
-
 
     private static function prepareResponse($code , $payload, $status){
         static::sendHeaders();
@@ -24,6 +22,7 @@ class ResponseService{
 
         return $payload;
     }
+    
     public static function errorResponse($payload = ["message" => "Server error"], $code = 500){
         echo json_encode(static::prepareResponse($code , $payload, "error"));
         exit;

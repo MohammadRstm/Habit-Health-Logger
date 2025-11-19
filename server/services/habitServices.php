@@ -22,6 +22,7 @@ class HabitServices{
         global $conn;
         // fetch all habits of this user
         $activated_habits = UserHabit::findAllByUserId($conn , $userId);
+        if(empty($activated_habits)) return [];
 
         // update those habits according to entryDetails -- call open ai
         // returns a list of habit ids and how much points to add to each of them

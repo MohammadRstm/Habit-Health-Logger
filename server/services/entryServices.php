@@ -53,6 +53,7 @@ class EntryServices{
     }
 
     private static function updateHabit($userId , $entryDetails , $conn){
+        
         $toBeUpdatedHabits = HabitServices::updateHabits($userId , $entryDetails);
         if($toBeUpdatedHabits === false) throw new Exception("Failed to update habits");
 

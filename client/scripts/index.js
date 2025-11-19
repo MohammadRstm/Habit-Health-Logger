@@ -91,9 +91,17 @@ const populateResponseText = (responseObj) => {
                 <li><strong>Food Items:</strong> ${entryDetails.food_items?.join(", ") || "None"}</li>
             </ul>
             <h3>Habits Updated</h3>
-            <ul>
-                ${habits.map(h => `<li>${h.name ?? "Unknown"} (+${h.points ?? 0} pts)</li>`).join('')}
-            </ul>
+            ${habits.length > 0 ? 
+                `   
+                <ul>
+                    ${habits.map(h => `<li>${h.name ?? "Unknown"} (+${h.points ?? 0} pts)</li>`).join('')}
+                </ul>
+            `:
+            `
+                <ul>You don't have any habits added - <a href="./pages/habits.html">Add Habits</a></ul>
+            `
+            }
+         
         </div>
     `;
 
@@ -102,5 +110,5 @@ const populateResponseText = (responseObj) => {
     typeText(typingTextElem, immediateFeedBack?.feedBack || "No feedback available", 10);
 
     const responseReviewElem = document.getElementById("responseReview");
-    responseReviewElem.innerHTML = "We did something wrong? Please review/edit our response <a href=\"./pages/userLogs.html\">here.</a>";
+    responseReviewElem.innerHTML = "Did we get something wrong? Please review/edit our response <a href=\"./pages/userLogs.html\">here.</a>";
 };

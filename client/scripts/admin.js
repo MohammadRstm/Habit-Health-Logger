@@ -34,6 +34,7 @@ const loadUsers = async () =>{
     try{
         const results = await axios.get(`${BASE_URL}/user/getAllUsers/${user.id}`);
         const data = results.data;
+        console.log(results);
         if(data){
             users = data;
             populateUsersTable();
@@ -71,7 +72,7 @@ const populateUsersTable = () => {
                 <td>${u.id}</td>
                 <td>${u.first_name}</td>
                 <td>${u.last_name}</td>
-                <td>${u.date_of_birth}</td>
+                <td>${u.birth_date}</td>
                 <td>${u.activated ? "Activated" : "Deactivated"}</td>
                 
                 <td>

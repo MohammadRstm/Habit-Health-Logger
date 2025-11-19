@@ -22,6 +22,7 @@ submitLoginBtnElem.addEventListener('click' , async (e) =>{
             }
         });
         const data = results.data;
+        console.log(data);
         if(data){
             const token = {
                 id : data.id,
@@ -30,10 +31,7 @@ submitLoginBtnElem.addEventListener('click' , async (e) =>{
                 activated : data.activated
             }
             localStorage.setItem("token" , JSON.stringify(token));
-            setTimeout(()=>{} , 2000);// dramatic effect
             window.location.href="./../index.html";
-        }else{
-            console.log("fdisfj")
         }
     }catch(err){
         handleError(err);

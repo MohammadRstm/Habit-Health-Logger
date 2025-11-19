@@ -1,152 +1,108 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-body {
-    background-color: #f5f7fa;
-    color: #333;
-    line-height: 1.6;
-    padding: 20px;
-}
-
 .container {
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    padding: 30px;
+    padding: 60px 40px;
 }
 
-header {
-    margin-bottom: 25px;
+.goal-section h3,
+.advice-mode h3,
+.summary-section h3 {
+    color: var(--brown-dark);
+    margin-bottom: 20px;
 }
 
-h1 {
-    color: #2c3e50;
-    font-size: 28px;
-    margin-bottom: 8px;
-    font-weight: 600;
-}
-
-h2 {
-    color: #3498db;
-    font-size: 22px;
-    margin-bottom: 15px;
-    font-weight: 500;
-}
-
-.profile-nav {
-    margin-top: 15px;
-}
-
-.profile-link {
-    display: inline-block;
-    color: #3498db;
-    text-decoration: none;
-    font-weight: 500;
-    padding: 6px 12px;
-    border-radius: 4px;
-    transition: background-color 0.2s;
-}
-
-.profile-link:hover {
-    background-color: #f0f7ff;
-}
-
-h3 {
-    color: #2c3e50;
+.goal-section,
+.advice-mode {
+    padding: 30px 40px;
+    background: white;
+    border-radius: 15px;
+    border: 3px solid transparent;
+    background-image: linear-gradient(white, white),
+    linear-gradient(90deg, var(--gold), var(--amber), var(--brown-soft));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    margin-bottom: 30px;
     font-size: 18px;
-    margin-bottom: 15px;
-    font-weight: 500;
+    line-height: 2.4;
+    color: var(--brown-dark);
 }
 
-.goal-section {
-    margin-bottom: 25px;
-    padding: 15px;
-    background-color: #f8f9fa;
-    border-radius: 8px;
+.goal-section input,
+.advice-mode input {
+    margin-right: 10px;
+    transform: scale(1.2);
+    accent-color: var(--amber);
+}
+
+.goal-section label,
+.advice-mode label {
+    margin-right: 20px;
+}
+
+#submitBtn {
+    margin-top: 20px;
+    background: var(--amber);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 14px 35px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#submitBtn:hover {
+    background: var(--gold);
+    transform: scale(1.05);
 }
 
 .summary-section {
-    margin-bottom: 25px;
-    padding: 15px;
-    background-color: #f8f9fa;
-    border-radius: 8px;
+    margin-top: 50px;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    border: 3px solid transparent;
+    background-image: linear-gradient(white, white),
+    linear-gradient(90deg, var(--aIBlue), var(--aIPink), var(--aILightOrange));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    min-height: 120px;
+    display: none;
 }
 
-.summary-section p {
-    color: #555;
-    margin-top: 8px;
+.summary-section.visible {
+    display: block;
 }
 
-.divider {
-    height: 1px;
-    background-color: #e0e0e0;
-    margin: 25px 0;
+.summary-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: var(--brown-dark);
 }
 
-.stats-section {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.stat-category {
-    padding: 15px;
-    background-color: #f8f9fa;
-    border-radius: 8px;
-    border-left: 4px solid #3498db;
-}
-
-.stat-subcategory {
-    margin-left: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.stat-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 0;
-}
-
-.stat-label {
-    color: #555;
-    font-size: 16px;
-}
-
-.stat-value {
-    font-weight: 600;
-    color: #2c3e50;
-    font-size: 16px;
-}
-
-.stat-category .stat-item .stat-value {
+#ai-advice,
+#ai-plan {
     font-size: 18px;
-    color: #3498db;
+    line-height: 1.7;
+    color: var(--brown-dark);
+    white-space: pre-line;
 }
 
-/* Responsive design */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .container {
-        padding: 20px;
+        padding: 30px 20px;
     }
-    
-    h1 {
-        font-size: 24px;
+
+    .goal-section,
+    .advice-mode,
+    .summary-section {
+        padding: 25px;
     }
-    
-    h2 {
-        font-size: 20px;
-    }
-    
-    .stat-subcategory {
-        margin-left: 10px;
+
+    #submitBtn {
+        width: 100%;
+        margin-top: 20px;
     }
 }

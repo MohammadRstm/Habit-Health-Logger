@@ -76,7 +76,7 @@
     color: black;
 }
 
-#yourHabits table , #logsTable{
+#yourHabits table , #logsTable , #usersTable table{
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
@@ -85,19 +85,20 @@
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-#yourHabits th , #logsTable th{
+
+#yourHabits th , #logsTable th , #usersTable th{
     background: var(--brown-dark);
     color: white;
     padding: 15px;
     text-align: left;
 }
 
-#yourHabits td , #logsTable td{
+#yourHabits td , #logsTable td , #usersTable td{
     padding: 15px;
     border-bottom: 1px solid #eee;
 }
 
-#yourHabits tr:nth-child(even) , #logsTable tr:nth-child(even){
+#yourHabits tr:nth-child(even) , #logsTable tr:nth-child(even) , #usersTable tr:nth-child(even){
     background-color: #f9f9f9;
 }
 
@@ -105,7 +106,7 @@
     background-color: #f0f0f0;
 }
 
-.toggleBtn , .deleteEntryBtn , .editModeBtn , #submitEntryBtn{
+.toggleBtn , .deleteEntryBtn , .editModeBtn , #submitEntryBtn , .activate-btn , .deactivate-btn , .delete-btn {
     padding: 8px 14px;
     background: var(--aILightOrange);
     border: none;
@@ -115,11 +116,11 @@
     transition: 0.3s;
     font-weight: 600;
 }
-.deleteBtn , .deleteEntryBtn{
+.deleteBtn , .deleteEntryBtn , .delete-btn:hover{
     background: var(red);
 }
 
-.toggleBtn:hover  ,.deleteEntryBtn:hover , .editModeBtn:hover , #submitEntryBtn:hover {
+.toggleBtn:hover  ,.deleteEntryBtn:hover , .editModeBtn:hover , #submitEntryBtn:hover ,.activate-btn:hover, .deactivate-btn:hover  {
     background: #b30066;
 }
 

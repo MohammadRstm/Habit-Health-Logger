@@ -12,7 +12,11 @@ $apis = [
         "register" => "registerUser",
         "login" => "login",
         "editLog" => "editLog",
-        "deleteLog" => "deleteLog"
+        "deleteLog" => "deleteLog",
+        "activate" => "activateUserAccount",
+        "toggle" => "toggleUserAccount",
+        "getAllUsers" => "getAllUsers",
+        "delete" => "deleteUserAccount"
     ]],
     "habit" => ["controller" => "habitController" , "reqMethod" =>[
         "getAddedHabits" => "getUserHabits",

@@ -1,20 +1,32 @@
 import { handleError } from "../utils/handleError.js";
 import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
-
+import { checkIfAdmin } from "../utils/checkIfAdmin.js";
 
 // DOM elements
 const allHabitsElem = document.getElementById("allHabits");
 const addHabitsBtn = document.getElementById("addHabitsBtn");
 const addedHabitsElem = document.getElementById("yourHabits");
 const aLoginElem = document.getElementById("loginLink");
+const navLinks = document.getElementById("navbarLinks");
+
 
 // get user
 let user = JSON.parse(localStorage.getItem('token'));
 checkIfLoggedIn(user , aLoginElem);
 
 if(!user){
-    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+    window.location.href = LOGIN_PAGE;
 }
+
+// check if account activated?
+if(user.activated === 0){// => true 
+    alert("Your account has been deactivated");
+    localStorage.clear();
+    window.location.href = LOGIN_PAGE;
+}
+
+checkIfAdmin(navLinks , user);
+
 
 // states
 let unAddedHabits = [];

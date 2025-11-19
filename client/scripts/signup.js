@@ -47,12 +47,11 @@ submitSignupBtnElem.addEventListener('click' , async (e) =>{
             signupInfo
         });
         const data = results.data;
-        console.log(data.inserted_id);
 
         // redirect to login page
         setTimeout(() =>{// wait 2 seconds for drama effect
         } , 2000);
-        // window.location.href = "./login.html";
+        window.location.href = "./login.html";
     }catch(err){
         handleError(err);
     }

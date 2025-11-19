@@ -1,10 +1,13 @@
 import { handleError } from "../utils/handleError.js";
 import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
+import { checkIfAdmin } from "../utils/checkIfAdmin.js";
 
 // dom elements
 const weeklyOverallSummary = document.getElementById("weeklyOverallSummary");
 const habitsTableElem = document.getElementById("habitsTable");
 const aLoginElem = document.getElementById("loginLink");
+const navLinks = document.getElementById("navbarLinks");
+
 
 let weeklySummary = null;// weekly sumary state
 let userHabits = [];// user habits state
@@ -14,8 +17,17 @@ let user = JSON.parse(localStorage.getItem('token'));
 checkIfLoggedIn(user , aLoginElem);
 
 if(!user){
-    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+    window.location.href = LOGIN_PAGE;
 }
+
+// check if account activated?
+if(user.activated === 0){// => true 
+    alert("Your account has been deactivated");
+    localStorage.clear();
+    window.location.href = LOGIN_PAGE;
+}
+
+checkIfAdmin(navLinks , user);
 
 
 async function loadWeeklySummary(){

@@ -1,17 +1,29 @@
 import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
 import { handleError } from "../utils/handleError.js";
+import { checkIfAdmin } from "../utils/checkIfAdmin.js";
 
 // DOM elements
 const logsTabelElem = document.getElementById("logsTable");
 const aLoginElem = document.getElementById("loginLink");
+const navLinks = document.getElementById("navbarLinks");
 
-// get token
-const token = JSON.parse(localStorage.getItem('token'));
-checkIfLoggedIn(token , aLoginElem);
 
-if(!token){
-    window.location.href = "http://localhost/Habit-Health-Logger/client/pages/login.html";
+// get user
+const user = JSON.parse(localStorage.getItem('token'));
+checkIfLoggedIn(user , aLoginElem);
+
+if(!user){
+    window.location.href = LOGIN_PAGE;
 }
+
+// check if account activated?
+if(user.activated === 0){// => true 
+    alert("Your account has been deactivated");
+    localStorage.clear();
+    window.location.href = LOGIN_PAGE;
+}
+
+checkIfAdmin(navLinks , user);
 
 // states
 let userLogs = [];// used to manage user logs
@@ -20,7 +32,7 @@ let toBeEdited = 0;// used to manage if a log is currently being edited or not
 
 const getUserLogs = async () =>{
     try{
-        const results = await axios.get(`${BASE_URL}/entry/userLogs/${token.id}`);
+        const results = await axios.get(`${BASE_URL}/entry/userLogs/${user.id}`);
         const data = results.data.data;
         if(data){
             userLogs = data;

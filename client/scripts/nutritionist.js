@@ -44,16 +44,13 @@ submitBtnElem.addEventListener('click' , async() =>{
         const mode = document.querySelector('input[name="goal-mode"]:checked').value;
         document.querySelector(".summary-section").classList.add("visible");
 
-
-
-
         const nutritionistData = {
             goal,
             mode
         };
 
         const results = await axios.post(`${BASE_URL}/nutrition/getAdvice/${user.id}` , {nutritionistData});
-        const data = results.data.data;
+        const data = results.data;
 
         if (!data || !data.analysis || !data.plan) {
             console.log("isf")

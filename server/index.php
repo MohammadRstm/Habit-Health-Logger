@@ -3,38 +3,20 @@ require_once __DIR__ . "/routes/apis.php";
 require_once __DIR__ . "/logs/logMessage.php";
 require_once __DIR__ . "/services/responseService.php";
 
-// code's state = ["bugs" => 90%];
+/* to be cleaned
+ENTRY CONTROLLER -> REGISTER ENTRY -> CLEAN -> SERVICES -> CLEAN
+                 -> GET WEEKLY SUMMARY -> CLEAN -> SERVICES -> CLEAN
+                 -> GET USER LOGS -> CLEAN -> SERVICES -> CLEAN
+                 -> DELETE USER ENTRY -> CLEAN -> SERVICES -> CLEAN
 
-// create user login / signup -- done -- not debugged -- done
-// users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged -- done
-// create weekly & monthly ai summeries -- weekly is done - not debugged -- done
-// create nutirtion coach -- need to implement the fe to understand how this'll work -- done
-// users should be able to edit the ai's response -- done
+TESTING AFTER CLEAN -> REGISTER ENTRY -> PASSED
+                    -> GET WEEKLY SUMMARY -> PASSED
+                    -> GET USER LOGS -> PASSED
+                    -> DELETE USER ENTRY -> PASSED
+ENTRY CONTROLLER ----------- CLEAN & RUNNNING
 
-// users should have the ability to review previous entries and edit/delete it -- done
-// users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us -- we need to implement the fe to finish this -- no done
-// habits are waht the user choses to track : sleep , fitness , water. we check user's prevoius logs and advice them based on them -- done
-// habits can be activated/deactivated//added/removed/renamed/ & user can set targets which we need to track as well -- done
-
-// admin pannel integration -- fe to finish this -- not done
-// admins manage other users , users manage thier habits & own profiles
-// admins can deactivate/activate user accounts or delete their data all together
-
-// we need to rethink the way we deliver weekly summaries
-// everytime a user registers a log, we add the log and its details then update the habits
-// now we must also update the weekly summary, add an update weekly summary, based on the current date we know
-// what weekly summary to update, this opens the door to weekly comparisons
-
-// Testing :
-// signup -- working
-// login -- working 
-// index -- working
-// profile -- almost -- add statystical analysis
-// habits -- working
-// userLogs -- almost
-// nutritionistCouch -- working
-// adminPanel -- working
-
+HABIT CONTROLLER -> 
+*/
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
 $request = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);

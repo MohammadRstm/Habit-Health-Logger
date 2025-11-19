@@ -104,7 +104,9 @@ class EntryDetails extends Model {
         $sql = "DELETE FROM entry_details WHERE id IN ( SELECT entry_details_id FROM entries WHERE id = ?)";
         $query = $conn->prepare($sql);
         $query->bind_param("i" , $entryId);
-        $query->execute();
+        if(!$query->execute()){
+            throw new Exception("Failed to execute delete entry details");
+        }
     }
 
     public function toArray(): array {

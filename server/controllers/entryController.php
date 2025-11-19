@@ -1,125 +1,93 @@
 <?php
+// Services
 require_once __DIR__ ."/../services/entryServices.php";
 require_once __DIR__ ."/../services/responseService.php";
-require_once __DIR__ ."/../logs/logMessage.php";
 require_once __DIR__ ."/../services/habitServices.php";
+
+// logger
+require_once __DIR__ ."/../logs/logMessage.php";
+
+// utils
+require_once __DIR__."/../utils/validateBodyData.php";
+
 class EntryController{
     public static function registerEntry($userId){
-        $data = json_decode(file_get_contents("php://input") , true);
-        if($data){
-            if(isset($data["freeText"]) && $userId){
-                $freeTextEntry = trim($data["freeText"]);
-                    try{
-                        // get feedback & send it to user first
-                        $immediateFeeBack = EntryServices::getFeedBack($freeTextEntry);
-                        $response = ResponseService::okResponse( $immediateFeeBack);
+        // validate rout params
+        if(!$userId){
+            ResponseService::errorResponse("User Id field is missing");
+        }
 
-                        self::sendImmediateResponse($response);
-                        // save entry & entry details
-                        $entryResponse = EntryServices::registerEntry($userId , $freeTextEntry);
-                        // update tracked habit
-                        $updated_habits = HabitServices::updateHabits($userId , $entryResponse["entryDetails"]);
-                        if($updated_habits) echo ResponseService::okResponse("habits updated successfully");
-                        else echo ResponseService::errorResponse(["message" => "failed to upgrade habits"]);
+        $data = validateBody();
+        if(!isset($data["freeText"])){
+            ResponseService::errorResponse("Missing free text argument");
+        }
 
-                }catch(Exception $ex){
-                    echo ResponseService::errorResponse(["message" => "Failed to register entry" . $ex->getMessage()]);
-                }
-            }else{
-                echo ResponseService::errorResponse(["message" => "Data fields are missing"]);
-            }
-        }else{
-            echo ResponseService::errorResponse(["message" => "Data has not been provided"]);
+        try{
+            // get feedback & send it to user first
+            $immediateFeeBack = EntryServices::processEntry($data["freeText"] , $userId);
+            ResponseService::okResponse( $immediateFeeBack);
+
+        }catch(Exception $ex){
+            logMessage("ENTRY CONTROLLER | REGISTER ENTRY |". $ex->getMessage());
+            ResponseService::errorResponse("Failed to register entry");
         }
     }
 
     public static function getWeeklySummary($userId){
         if(!$userId){
-            echo ResponseService::errorResponse(["message" => "User id must be provided"] , 402);
-            return;
+            ResponseService::errorResponse("User id not provided" , 400);
         }
         try{
             $weeklySummary = EntryServices::getWeeklySummary($userId);
-            echo ResponseService::okResponse($weeklySummary);
+            ResponseService::okResponse($weeklySummary);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Failed to get weekly summary ". $ex->getMessage()]);
-        }
-    }
-
-    // close the http request and send data
-    private static function sendImmediateResponse($response) {
-        // turn off output buffering
-        while (ob_get_level() > 0) {
-            ob_end_clean();
-        }
-
-
-        // tell browser we're done sending data
-        header("Content-Type: application/json");
-        header("Connection: close");
-        header("Content-Length: " . strlen($response));
-
-        // send response
-        echo $response;
-
-        // flush it
-        flush();
-        // just took it off of someone in overflaw don't know what it does
-        if (function_exists('fastcgi_finish_request')) {
-            fastcgi_finish_request(); 
-        }else{
-            ignore_user_abort(true);
+            logMessage("ENTRY CONTROLLER | GET WEEKLY SUMMARY |". $ex->getMessage());
+            ResponseService::errorResponse( "Failed to get weekly summary");
         }
     }
 
     public static function getUserLogs($userId){
         if(!$userId) {
-            echo ResponseService::errorResponse(["message" => "User id must be provided"] , 402);
-            return;
+            ResponseService::errorResponse( "User id not provided" , 400);
         }
         try{
             $userLogs = EntryServices::getUserLogs($userId);
-            echo ResponseService::okResponse($userLogs);
+            ResponseService::okResponse($userLogs);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+            logMessage("ENTRY CONTROLLER | GET USER LOGS |". $ex->getMessage());
+            ResponseService::errorResponse( "Failed to get user logs");
         }
     }
 
     public static function deleteUserEntry($entryId){
         if(!$entryId) {
-            echo ResponseService::errorResponse(["message" => "Entry id must be provided"] , 402);
-            return;
+            ResponseService::errorResponse( "Entry id not provided" , 400);
         }
         try{
-            EntryServices::delteUserLog($entryId);
-            echo ResponseService::okResponse("entry successfuly deleted");
+            EntryServices::deleteUserLog($entryId);
+            ResponseService::okResponse("entry successfuly deleted");
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+            logMessage("ENTRY CONTROLLER |  DELETE USER ENTRY |". $ex->getMessage());
+            ResponseService::errorResponse("Failed to get user logs");
         }
     }
 
     public static function updateUserEntry($userId , $entryId){
-        if(!$entryId || !$entryId) {
-            echo ResponseService::errorResponse(["message" => "Missing arguments"] , 402);
-            return;
+        if(!$userId || !$entryId) {
+            ResponseService::errorResponse( "Missing arguments" , 400);
         }
 
-        $data = json_decode(file_get_contents("php://input") , true);
-        if(!$data){
-            echo ResponseService::errorResponse(["message" => "Failed to get request data"]);
-            return;
+        $data = validateBody();
+        if(!isset($data["newRawText"])){
+            ResponseService::errorResponse( "Raw text not provided");
         }
-        if(isset($data["newRawText"])){
-            $rawText = $data["newRawText"];
-        }else{
-            echo ResponseService::errorResponse(["message" => "Raw text not provided"]);
-            return;
-        }
+
         try{
-            EntryServices::updateUserLog($userId , $entryId , $rawText);
-            echo ResponseService::okResponse("entry successfuly updated");
+            EntryServices::updateUserLog($userId , $entryId , $data["newRawText"]);
+            ResponseService::okResponse(["message" => "entry successfuly updated"]);
         }catch(Exception $ex){
-            echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
+            logMessage("ENTRY CONTROLLER |  UPDATE USER ENTRY |". $ex->getMessage());
+            ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
         }
     }
 }

@@ -21,7 +21,7 @@ submitLoginBtnElem.addEventListener('click' , async (e) =>{
                 password
             }
         });
-        const data = results.data.data;
+        const data = results.data;
         if(data){
             const token = {
                 id : data.id,

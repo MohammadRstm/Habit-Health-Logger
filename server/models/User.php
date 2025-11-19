@@ -134,6 +134,17 @@ class User extends Model {
         return $users;
     }
 
+    public static function getLogDetails($conn , $logId){
+        $sql = "SELECT * FROM entries e JOIN entry_details ed on e.entry_details_id = ed.id WHERE e.id = ?";
+        $query = $conn->prepare($sql);
+        $query->bind_param("i" , $logId);
+        $query->execute();
+
+        $result = $query->get_result();
+        if($result -> num_rows > 1) throw new Exception("Something went wrong");
+        return $result->fetch_assoc();
+    }
+
 
 
     public function toArray(): array {

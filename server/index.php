@@ -9,6 +9,7 @@ require_once __DIR__ . "/services/responseService.php";
 // users should immediate feedback when they submit their entry (summary for the day) -- done -- not debugged -- done
 // create weekly & monthly ai summeries -- weekly is done - not debugged -- done
 // create nutirtion coach -- need to implement the fe to understand how this'll work -- done
+// users should be able to edit the ai's response -- done
 
 // users should have the ability to review previous entries and edit/delete it -- almost
 // users can tick fields instead or in addition to free text, better for our ai but adds more complexity for us -- we need to implement the fe to finish this 
@@ -31,7 +32,8 @@ require_once __DIR__ . "/services/responseService.php";
 // profile -- almost -- add statystical analysis
 // habits -- working
 // userLogs -- almost
-// nutritionistCouch -- done
+// nutritionistCouch -- working
+// adminPanel -- working
 
 
 $base_dir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');

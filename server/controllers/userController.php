@@ -139,5 +139,36 @@ public static function getAllUsers($userId){
     }
 }
 
+public static function getReviewDetails($logId){
+    if(!$logId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id or log id provided"] , 402);
+        return;
+    }
+    try{
+        $logDetails = UserServices::getLogDetails( $logId);
+        echo ResponseService::okResponse($logDetails);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function updateLogDetails($entry_details){
+    $data = json_decode(file_get_contents("php://input") , true);
+    if(!$entry_details || !$data){
+        echo ResponseService::errorResponse(["message" => "Missing arguments"]);
+        return;
+    }
+    if(!isset($data["updatedReview"])){
+        echo ResponseService::errorResponse(payload: ["message" => "Missing reuired fields"]);
+        return;
+    }
+    try{
+        UserServices::updateLogDetails( $entry_details , $data["updatedReview"]); 
+        echo ResponseService::okResponse(["message" => "Entry Details updated"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
 
 }

@@ -16,7 +16,9 @@ $apis = [
         "activate" => "activateUserAccount",
         "toggle" => "toggleUserAccount",
         "getAllUsers" => "getAllUsers",
-        "delete" => "deleteUserAccount"
+        "delete" => "deleteUserAccount",
+        "getReviewDetails" => "getReviewDetails",
+        "updateReview" => "updateLogDetails"
     ]],
     "habit" => ["controller" => "habitController" , "reqMethod" =>[
         "getAddedHabits" => "getUserHabits",

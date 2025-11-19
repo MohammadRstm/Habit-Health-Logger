@@ -1,0 +1,262 @@
+.main-content {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: var(--brown-dark);
+    font-size: 32px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+h2 {
+    color: var(--aIBlue);
+    font-size: 24px;
+    margin: 25px 0 15px;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.summary {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border-left: 4px solid var(--aIBlue);
+}
+
+.summary p {
+    color: #555;
+    font-size: 16px;
+}
+#graphPlaceHolder {
+    height: 550px;
+    width:100%;
+    background: linear-gradient(135deg, var(--sand) 0%, var(--aIBlue) 100%);
+    border-radius: 15px;
+    margin: 20px 0;
+    display: block; 
+    position: relative;
+    overflow: hidden; 
+}
+
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    margin: 0;
+}
+
+.review-link {
+    color: var(--aIBlue);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.review-link:hover {
+    text-decoration: underline;
+}
+
+
+
+
+.habits-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.habits-table th {
+    background-color: var(--brown-dark);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.habits-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.habits-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.habits-table tr:hover {
+    background-color: #f0f0f0;
+}
+
+.progress-bar {
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 5px;
+    display: block;
+}
+
+.sleep-progress {
+    background-color: var(--aIBlue);
+}
+
+.running-progress {
+    background-color: var(--aILightOrange);
+}
+
+.steps-progress {
+    background-color: var(--aIPink);
+}
+
+.categories-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.category {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.category-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--brown-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.percentage {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--brown-dark);
+}
+
+.sub-items {
+    margin-top: 15px;
+}
+
+.sub-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding: 5px 0;
+}
+
+.sub-item-name {
+    color: #555;
+}
+
+.sub-item-value {
+    font-weight: 600;
+    color: var(--brown-dark);
+}
+
+.highlight-section {
+    margin: 25px 0;
+}
+
+.highlight-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--brown-dark);
+}
+
+.highlight-items {
+    display: flex;
+    gap: 30px;
+}
+
+.highlight-item {
+    flex: 1;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--aILightOrange);
+}
+
+.highlight-item-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--aIBlue);
+}
+
+.nutrition-guide {
+    background-color: #e8f4fc;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 30px;
+    border: 1px solid var(--aILightBlue);
+}
+
+.nutrition-guide p {
+    color: var(--aIDarkBlue);
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+    }
+    
+    .section {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 28px;
+    }
+    
+    h2 {
+        font-size: 22px;
+    }
+    
+    .highlight-items {
+        flex-direction: column;
+        gap: 15px;
+    }
+        
+    .habits-table {
+        display: block;
+        overflow-x: auto;
+    }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../styles/styles.css" />
+    <link rel="stylesheet" href="./../styles/profile.css" />
+    <title>Profile - Habits & Health Logger</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-area">
+            <img src="../assets/logo.png" class="logo"></img>
+            <div class="logo-text">
+                <a class="logo-home-link" href="../index.html">
+                    <h2>Habits & Health</h2>
+                    <p>Logger</p>
+                </a>
+            </div>
+        </div>
+
+        <nav class="nav-links" id="navbarLinks">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a href="./habits.html">Habits</a>
+            <a id="loginLink" href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <section class="section">
+            <h1>Weekly Review</h1>
+            
+            <div id="weeklyOverallSummary" class="summary">
+            </div>
+            
+            <h2>Weekly Analytics</h2>
+            <svg id="graphPlaceHolder" class="graph-placeholder"></svg>
+        </section>
+        
+        <section class="section">
+          <div class="section-header">
+            <h2>Tracked Habits</h2>
+            <a class="review-link" href="./habits.html">Review Habits</a>
+        </div>
+            <table id="habitsTable" class="habits-table">
+            </table>
+        </section>
+        
+        <section class="section">
+            <!--<h2>Weekly Analysis</h2>
+            
+            <div class="categories-container">
+                <div class="category">
+                    <div class="category-title">
+                        <span>Conservative</span>
+                        <span class="percentage">31.8%</span>
+                    </div>
+                    <div class="sub-items">
+                        <div class="sub-item">
+                            <span class="sub-item-name">Blue</span>
+                            <span class="sub-item-value">17.5%</span>
+                        </div>
+                        <div class="sub-item">
+                            <span class="sub-item-name">NOP</span>
+                            <span class="sub-item-value">2.6%</span>
+                        </div>
+                        <div class="sub-item">
+                            <span class="sub-item-name">Milk</span>
+                            <span class="sub-item-value">1.0%</span>
+                        </div>
+                        <div class="sub-item">
+                            <span class="sub-item-name">Viscant</span>
+                            <span class="sub-item-value">0.3%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="category">
+                    <div class="category-title">
+                        <span>Likeral</span>
+                        <span class="percentage">43.7%</span>
+                    </div>
+                    
+                    <div class="highlight-section">
+                        <div class="highlight-title">Highlights</div>
+                        <div class="highlight-items">
+                            <div class="highlight-item">
+                                <div class="highlight-item-title">Highest</div>
+                                <div>Sleep quality improved by 12%</div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-item-title">Lowest</div>
+                                <div>Step count on Sunday</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>-->
+            
+            <div class="nutrition-guide">
+                <p>Check out your <a href = "./userLogs.html">logs</a></p>
+            </div>
+        </section> 
+    </div>
+    <script src="./../config.js"></script>
+    <script src="./../scripts/packages/d3.v4.min.js"></script>
+    <script src="./../scripts/packages/axios.min.js"></script>
+    <script src="./../scripts/profile.js" type="module"></script>
+</body>
+</html>

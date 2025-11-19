@@ -37,14 +37,17 @@ function validEntryResponse($response){
     ];
 
     $valid = validateEntryResponse($schema , $decodedContent);
-    if(!$valid) return null;
+    if(!$valid){
+        logMessage("Nu uh");
+        return null;
+    } 
 
     // passed all validations
     logMessage("VALID ENTRY RESPONSE | " . print_r($decodedContent, true));
     return $decodedContent;
 }
 
-function getEntryResposne($freeTextEntry , $retry = 0){
+function getEntryResposne($freeTextEntry){
 
     $instruction = <<<EOD
     You are a strict health data parser. Your ONLY task is to extract health and habit metrics from the user's text and return a JSON object that matches the following schema exactly.
@@ -86,6 +89,7 @@ function getEntryResposne($freeTextEntry , $retry = 0){
 
     Rules:
     - If a field is not mentioned in the text, return null (or empty array for lists).
+    - When to comes to estimates (calories, alcohol) try your best to estimate it, most of the time users won't give you this info it's up to you
     - Convert all durations to minutes.
     - Convert sleep start/end references into total sleep minutes if possible.
     - Convert units: 1 cup of coffee = 90mg caffeine (approx).
@@ -101,17 +105,17 @@ function getEntryResposne($freeTextEntry , $retry = 0){
         return $decodedContent;
     }else{
         // best effort
-        if($retry < 4){
-            return getEntryResposne($freeTextEntry , $retry + 1);
-        }else{
-            return null;
-        }
+        // if($retry < 4){
+        //     return getEntryResposne($freeTextEntry , $retry + 1);
+        // }else{
+        //     return null;
+        // }
+        return null;
     }  
 }
 
 
 // get immediate feedback
-
 function validateImmediateResponse($response) {
     $decodedContent = validateResponseStructure($response);
     if ($decodedContent === null) {
@@ -162,7 +166,7 @@ function validateImmediateResponse($response) {
 }
 
 
-function getImmediateFeedback($freeTextEntry , $retry = 0){
+function getImmediateFeedback($freeTextEntry ){
     $instruction =<<<EOD
     You are a STRICT and RULE-BOUND health reviewer. 
     You MUST analyze the user's text and return feedback ONLY in the EXACT JSON schema below.
@@ -187,6 +191,7 @@ function getImmediateFeedback($freeTextEntry , $retry = 0){
 
     VERY STRICT RULES:
     - "feedBack" MUST be a professional, medical-style summary based ONLY on the health habits mentioned.
+    - focus on giving the user advice on how to better their lifestyle if necessary 
     - "rate" MUST be a number from 0 to 10 (integers OR decimals allowed).
     - If user habits seem healthy → give higher ratings. Poor habits → lower ratings.
     - DO NOT invent health data. ONLY use what is present in the text.
@@ -201,11 +206,7 @@ function getImmediateFeedback($freeTextEntry , $retry = 0){
     if($decodedContent !== null){
         return $decodedContent;
     }else{
-        if($retry < 4){
-            return getImmediateFeedback($freeTextEntry , $retry + 1);
-        }else{
-            return null;
-        }
+        return null;
     }
 }
 

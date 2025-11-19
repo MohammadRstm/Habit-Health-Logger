@@ -10,6 +10,8 @@ class Entry extends Model {
     private int $entryDetailsId;
     private DateTime $entryDate;
 
+    protected static string $table = "entries";
+
     public function __construct(array $data) {
         $this->id = $data["id"] ?? null;
         $this->userId = $data["userId"] ?? null;
@@ -105,6 +107,20 @@ class Entry extends Model {
         }else{
             return $currentWeekLogs;
         }
+    }
+
+    public static function getAllLogsByUserId($conn , $userId){
+        $sql = "SELECT * FROM entries WHERE user_id = ? ORDER BY entry_date DESC";
+        $query = $conn->prepare($sql);
+        $query->bind_param("i" , $userId);
+        $query->execute();
+
+        $results = $query->get_result();
+        $userLogs = [];
+        while($row = $results->fetch_assoc()){
+            $userLogs[] = $row;
+        }
+        return $userLogs;
     }
 
     public function toArray(): array {

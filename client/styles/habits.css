@@ -1,0 +1,230 @@
+.section {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    margin: 0;
+    color: var(--aIBlue);
+    border-bottom: none;
+}
+
+.review-link {
+    color: var(--aIBlue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.review-link:hover {
+    text-decoration: underline;
+}
+
+.all-habits-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.habit-container {
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.habit-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.habit-container.selected {
+    border-color: var(--aIBlue);
+    background: var(--aILightBlue);
+    color: white;
+}
+.primary-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: var(--brown-dark);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--amber);
+    color: black;
+}
+
+#yourHabits table , #logsTable , #usersTable table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+#yourHabits th , #logsTable th , #usersTable th{
+    background: var(--brown-dark);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+#yourHabits td , #logsTable td , #usersTable td{
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#yourHabits tr:nth-child(even) , #logsTable tr:nth-child(even) , #usersTable tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+#yourHabits tr:hover , #logsTable tr:hover{
+    background-color: #f0f0f0;
+}
+
+.toggleBtn , .deleteEntryBtn , .editModeBtn , #submitEntryBtn , .activate-btn , .deactivate-btn , .delete-btn {
+    padding: 8px 14px;
+    background: var(--aILightOrange);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+.deleteBtn , .deleteEntryBtn , .delete-btn:hover{
+    background: var(red);
+}
+
+.toggleBtn:hover  ,.deleteEntryBtn:hover , .editModeBtn:hover , #submitEntryBtn:hover ,.activate-btn:hover, .deactivate-btn:hover  {
+    background: #b30066;
+}
+
+#rawTextInput {
+width: 100%;
+padding: 24px;
+background: white;
+border-radius: 15px;
+font-size: 16px;
+background-origin: border-box;
+resize: vertical;
+min-height: 120px;
+white-space: pre-wrap;
+overflow: auto;
+}
+
+.review-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.review-modal.hidden {
+    display: none;
+}
+
+.review-card {
+    width: 500px;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+
+.review-card h3 {
+    color: var(--aIBlue);
+    margin-bottom: 10px;
+}
+
+.review-row {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.review-row label {
+    font-weight: 600;
+    color: var(--brown-dark);
+}
+
+.review-row span {
+    margin-left: 6px;
+}
+
+.review-input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    margin-top: 4px;
+}
+
+.review-buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cancel-btn {
+    padding: 12px 20px;
+    background: #bbb;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-btn, .submit-btn {
+    padding: 12px 20px;
+    background: var(--brown-dark);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-btn:hover, .submit-btn:hover {
+    background: var(--amber);
+    color: black;
+}
+
+
+@media (max-width: 768px) {
+    .all-habits-container {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    }
+}

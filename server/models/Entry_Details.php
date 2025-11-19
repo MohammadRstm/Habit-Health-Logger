@@ -42,6 +42,8 @@ class EntryDetails extends Model {
     private ?DateTime $createdAt;
     private ?DateTime $updatedAt;
 
+    protected static string $table = "entry_details";   
+
     public function __construct(array $data) {
         $this->id = $data['id'] ?? null;
         $this->entryId = $data['entry_id'] ?? null;
@@ -98,6 +100,13 @@ class EntryDetails extends Model {
     public function setFoodItems(array $items): void { $this->foodItems = $items; }
     public function setCustomHabits(array $habits): void { $this->customHabits = $habits; }
 
+    public static function deleteByEntryId($conn , $entryId){
+        $sql = "DELETE FROM entry_details WHERE id IN ( SELECT entry_details_id FROM entries WHERE id = ?)";
+        $query = $conn->prepare($sql);
+        $query->bind_param("i" , $entryId);
+        $query->execute();
+    }
+
     public function toArray(): array {
         return [
             'id' => $this->id,
@@ -127,3 +136,6 @@ class EntryDetails extends Model {
         ];
     }
 }
+
+
+

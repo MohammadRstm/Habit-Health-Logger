@@ -40,4 +40,6 @@ function validateEntryResponse($schema , $decodedContent){
             break;
         }
     }
+
+    return true;
 }

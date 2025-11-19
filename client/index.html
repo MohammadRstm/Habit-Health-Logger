@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/index.css" />
+    <title>Health & Habit Logger</title>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo-area">
+        <img src="assets/logo.png" class="logo"></img>
+        <div class="logo-text">
+            <a class="logo-home-link" href="../index.html">
+                <h2>Habits & Health</h2>
+                <p>Logger</p>
+            </a>
+        </div>
+    </div>
+
+    <nav class="nav-links" id="navbarLinks">
+        <a href="./pages/nutritionistCoach.html">Nutrition Coach</a>
+        <a href="./pages/profile.html">Profile</a>
+        <a href="./habits.html">Habits</a>
+        <a id="loginLink" href="./pages/login.html">Login</a>
+    </nav>
+</header>
+
+<section class="diary-section">
+    <div id="dayCircle" class="day-circle">Mon</div>
+    <textarea class="diary-box" id="logInput" placeholder="Tell us about your day…"></textarea>
+    <div class="submit-container">
+        <button class="submit-btn" id="submitBtn">Submit</button>
+    </div>
+    
+    <div class="response-card" id="logResponseCard"></div>
+    <p id="responseReview"></p>
+</section>
+
+<section class="help-section">
+    <h1>Help us help you</h1>
+    <p class="guide-intro">Describe your day in a natural way. The more details you share, the better the AI can understand your habits and guide you.</p>
+
+    <div class="guide-row">
+        <img class="guide-img" src="./assets/icon_sleep.jpg" />
+        <div class="guide-text">
+            <h3>Sleep Info</h3>
+            <ul>
+                <li>Hours slept</li>
+                <li>Sleep quality</li>
+                <li>Woke up refreshed?</li>
+            </ul>
+        </div>
+        <img class="right-img" src="./assets/doctor1.jpg">
+    </div>
+
+    <div class="guide-row">
+        <img class="guide-img" src="assets/icon_gym.jpg">
+        <div class="guide-text">
+            <h3>Exercise</h3>
+            <ul>
+                <li>Type & duration</li>
+                <li>Intensity</li>
+                <li>Steps count</li>
+            </ul>
+        </div>
+        <img class="right-img" src="assets/family1.jpg">
+    </div>
+
+    <div class="guide-row">
+        <img class="guide-img" src="assets/icon_food.webp">
+        <div class="guide-text">
+            <h3>Meals</h3>
+            <ul>
+                <li>Meal count</li>
+                <li>Quality</li>
+                <li>Snacks or late meals</li>
+            </ul>
+        </div>
+        <img class="right-img" src="assets/icon_heart.jpg">
+    </div>
+</section>
+
+<section class="offer-section">
+    <h2>What We Offer</h2>
+
+    <div class="offer-grid">
+        <div class="offer-card">Weekly/Monthly<br>professional reviews</div>
+        <div class="offer-card">Personalized AI<br>wellness insights</div>
+        <div class="offer-card">Nutrition tracking<br>with recommendations</div>
+        <div class="offer-card">Sleep pattern<br>analysis</div>
+        <div class="offer-card">Stress level<br>monitoring</div>
+        <div class="offer-card">Long-term habit<br>progress reports</div>
+    </div>
+</section>
+<script src="./scripts/packages/axios.min.js"></script>
+<script src="./config.js"></script>
+<script src="./scripts/index.js" type="module"></script>
+</body>
+</html>

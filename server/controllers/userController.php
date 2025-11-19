@@ -8,7 +8,7 @@ class UserController{
 
 public static function login(){
     $data = json_decode(file_get_contents("php://input") , true);
-    if(isset($data)){
+    if($data){
         if(isset($data["loginInfo"])){
             $loginInfo = $data["loginInfo"];
             if(isset($loginInfo["email"]) && isset($loginInfo["password"])){
@@ -31,8 +31,8 @@ public static function login(){
 
 public static function registerUser(){
     $data = json_decode(file_get_contents("php://input") , true);
-    if(isset($data)){
-        if(!$data["signupInfo"]){
+    if($data){
+        if(isset($data["signupInfo"])){   
             $signupInfo = $data["signupInfo"];
             if(isset($signupInfo["email"]) && isset($signupInfo["password"]) &&
                 isset($signupInfo["firstName"]) && isset($signupInfo["lastName"]) &&
@@ -99,4 +99,76 @@ public static function editLog($logId){
         echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
     }
 }
+
+public static function toggleUserAccount($userId , $toggle){
+    if(!isset($userId) || !isset($toggle)){
+        echo ResponseService::errorResponse(["message" => "Missing arguments"] , 402);
+        return;
+    }
+    try{
+        UserServices::toggleAccount($userId , $toggle);
+        echo ResponseService::okResponse(["message" => "activated Account"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function deleteUserAccount($userId){
+    if(!$userId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
+        return;
+    }
+    try{
+        UserServices::deleteAccount($userId);
+        echo ResponseService::okResponse(["message" => "deleted Account"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function getAllUsers($userId){
+    if(!$userId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
+        return;
+    }
+    try{
+        $users = UserServices::getAllUsers($userId);
+        echo ResponseService::okResponse($users);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function getReviewDetails($logId){
+    if(!$logId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id or log id provided"] , 402);
+        return;
+    }
+    try{
+        $logDetails = UserServices::getLogDetails( $logId);
+        echo ResponseService::okResponse($logDetails);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function updateLogDetails($entry_details){
+    $data = json_decode(file_get_contents("php://input") , true);
+    if(!$entry_details || !$data){
+        echo ResponseService::errorResponse(["message" => "Missing arguments"]);
+        return;
+    }
+    if(!isset($data["updatedReview"])){
+        echo ResponseService::errorResponse(payload: ["message" => "Missing reuired fields"]);
+        return;
+    }
+    try{
+        UserServices::updateLogDetails( $entry_details , $data["updatedReview"]); 
+        echo ResponseService::okResponse(["message" => "Entry Details updated"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+
 }

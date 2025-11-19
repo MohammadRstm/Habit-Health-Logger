@@ -78,6 +78,7 @@ const loadUnAddeddHabits = async () => {
     try {
         const results = await axios.get(`${BASE_URL}/habit/getUnaddedHabits/${user.id}`);
         unAddedHabits = results.data || [];
+        console.log(unAddedHabits);
     } catch (err) {
         handleError(err);
     }
@@ -89,6 +90,7 @@ const loadAddedHabits = async () => {
     try {
         const results = await axios.get(`${BASE_URL}/habit/getAddedHabits/${user.id}`);
         addedHabits = results.data || [];
+        
     } catch (err) {
         handleError(err);
     }
@@ -135,7 +137,7 @@ const populateAddedHabitsContainer = () => {
         .map(h => `
             <tr>
                 <td>${h.name}</td>
-                <td>${h.points}</td>
+                <td>${h.points ?? 0}</td>
                 <td>
                     <button data-id="${h.id}" data-activated = ${h.activated} class="toggleBtn">
                      ${h.activated === 1 ? "Deactivate" : "Activate"}

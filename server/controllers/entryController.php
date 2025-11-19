@@ -8,7 +8,7 @@ require_once __DIR__ ."/../services/habitServices.php";
 require_once __DIR__ ."/../logs/logMessage.php";
 
 // utils
-require_once __DIR__."/../utils/validateBodyData.php";
+require_once __DIR__."/../utils/getBodyData.php";
 
 class EntryController{
     public static function registerEntry($userId){
@@ -17,7 +17,7 @@ class EntryController{
             ResponseService::errorResponse("User Id field is missing");
         }
 
-        $data = validateBody();
+        $data = getBodyData();
         if(!isset($data["freeText"])){
             ResponseService::errorResponse("Missing free text argument");
         }
@@ -77,7 +77,7 @@ class EntryController{
             ResponseService::errorResponse( "Missing arguments" , 400);
         }
 
-        $data = validateBody();
+        $data = getBodyData();
         if(!isset($data["newRawText"])){
             ResponseService::errorResponse( "Raw text not provided");
         }

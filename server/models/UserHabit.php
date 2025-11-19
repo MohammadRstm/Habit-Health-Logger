@@ -63,6 +63,8 @@ class UserHabit extends Model{
             $user_habits[] = $row;
         }
 
+        if(empty($user_habits)) return [];
+
         return $user_habits;
     }
 
@@ -118,6 +120,8 @@ class UserHabit extends Model{
         while($row = $results->fetch_assoc()){
             $unAddedHabits[] = $row;
         }
+
+        if(empty($unAddedHabits)) return [];
 
         return $unAddedHabits;
 

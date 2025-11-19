@@ -5,9 +5,11 @@ require_once __DIR__ ."/../models/User.php";
 require_once __DIR__ ."/openAiServices/entryResponse.php";
 require_once __DIR__ ."/openAiServices/weeklySummary.php";
 require_once __DIR__ ."/../models/Entry_Details.php";
+require_once __DIR__ ."/../services/entryServices.php";
+require_once __DIR__."/../services/habitServices.php";
 
 class EntryServices{
-    public static function registerEntry($userId, $freeTextEntry){
+    public static function registerEntry($userId, $freeTextEntry , $fromUpdate = null){
         global $conn;
 
         $entryResponse = getEntryResposne($freeTextEntry);// from openAi services
@@ -26,9 +28,10 @@ class EntryServices{
                 "entry_details_id" => $inserted_entry_details_id,
                 "entry_date"=>(new DateTime())->format('Y-m-d')
             ];
-
-            $inserted_entry_id = Entry::create($conn , $newEntry);
-            if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");
+            if(!$fromUpdate){
+                $inserted_entry_id = Entry::create($conn , $newEntry);
+                if(!$inserted_entry_id) throw new Exception("Failed to insert entry record");
+            }
 
             return [
                 "insertedEntryDetailsId" => $inserted_entry_details_id,
@@ -75,19 +78,23 @@ class EntryServices{
 
     public static function delteUserLog($entryId){
         global $conn;
-        // EntryDetails::deleteByEntryId($entryId); if  i habe on delete cascade i don't need this
+        EntryDetails::deleteByEntryId($conn , $entryId);
         Entry::delete($conn , $entryId);
     }
 
-    public static function updateUserLog($entryId , $rawText){
+    public static function updateUserLog($userId , $entryId , $rawText){
         global $conn;
 
         // delete previous entry details
         EntryDetails::deleteByEntryId($conn , $entryId);
-        // update current entry
-        Entry::update($conn , ["raw_text" => $rawText] , $entryId);
 
         // we need to call the ai again to create a new entry detail for the new raw text
+        $entryResponse = self::registerEntry($userId , $rawText , true);
 
+        // update current entry
+        Entry::update($conn , ["raw_text" => $rawText , "entry_details_id" => $entryResponse["insertedEntryDetailsId"]] , $entryId);
+
+        // update tracked habit
+        HabitServices::updateHabits($userId , $entryResponse["entryDetails"]);
     }
 }

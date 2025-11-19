@@ -3,12 +3,12 @@ export const typeText = (element, text, speed) => {
     element.innerHTML = '';
     
     const timer = setInterval(() => {
-        if (i < text.length) {
-            element.innerHTML += text.charAt(i);
+        if (i <= text.length) {
+            element.innerHTML = text.slice(0, i); // write the whole substring (write <br> immediatly)
             i++;
         } else {
             clearInterval(timer);
-            element.innerHTML = text;
         }
     }, speed);
 }
+

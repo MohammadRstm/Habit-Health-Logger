@@ -62,15 +62,14 @@ submitLogBtnElem.addEventListener('click', async () => {
             const feedbackText = feedbackObj.feedBack;    
             const feedbackRate = feedbackObj.rate;  
         
-                populateResponseText(feedbackText);
-                submitLogBtnElem.disabled = false;
+            populateResponseText(feedbackText);
+            submitLogBtnElem.disabled = false;
             
         } else {
             console.error('Feedback object is undefined');
             submitLogBtnElem.disabled = false;
         }            
     } catch (err) {
-        console.log(err)
         handleError(err);
         submitLogBtnElem.disabled = false;
         logResponseCardElem.classList.remove("visible");
@@ -85,4 +84,8 @@ const populateResponseText = (responseFeedBack) => {
     
     const typingTextElem = document.getElementById("typingText");
     typeText(typingTextElem, responseFeedBack, 30);
+
+    const responseReviewElem = document.getElementById("responseReview");
+    responseReviewElem.innerHTML = "We did something wrong? Please review/edit our response <a href=\"./pages/userLogs.html\">here.</a>";
+
 }

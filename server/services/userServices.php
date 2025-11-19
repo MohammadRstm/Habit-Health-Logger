@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ ."/../models/User.php";
+require_once __DIR__."/../models/Entry_Details.php";
 require_once __DIR__ ."/../logs/logMessage.php";
 require_once __DIR__ ."/../database/db_connection.php";
 // require_once __DIR__ ."/../hashing/hashPassword.php";
@@ -120,6 +121,12 @@ class UserServices{
         global $conn;
         User::delete($conn , $userId);// CASCADE will delete all remaining records
     }
+    
+    public static function getLogDetails( $logId){
+        global $conn;
+        $logDetails = User::getLogDetails($conn, $logId);
+        return $logDetails ? $logDetails : [];
+    }
 
     public static function getAllUsers($userId){
         global $conn;
@@ -135,6 +142,11 @@ class UserServices{
             return $users;
         else
             return [];
+    }
+
+    public static function updateLogDetails($entry_details_id , $updatedDetails){
+        global $conn;
+        EntryDetails::update($conn , $updatedDetails , $entry_details_id);
     }
 
 }

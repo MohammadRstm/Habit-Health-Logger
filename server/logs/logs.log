@@ -154,3 +154,4226 @@
 "analysis": "Reviewing your past week's data, there are a few noteworthy points relative to your goal of losing weight. The data highlights a mix of good physical activity including a 2-hour gym session and swimming, which are excellent for burning calories and improving cardiovascular health. However, your nutritional choices and sleep patterns could be majorly improved. The consumption of high-calorie meals like pizza and multiple fast food meals in one day, coupled with a high intake of caffeine, particularly from energy drinks and coffee, may be counterproductive to your weight loss goals. A day with 4,000 calories and minimal water intake is significantly detrimental. Moreover, the inconsistency in your sleep pattern (from 11 hours to just 2 hours on successive days) can negatively affect your metabolism and overall health.",
 "plan": "For the coming week, let’s focus on initiating soft yet effective changes tailored to an easy difficulty mode to facilitate sustainable weight loss. 1. Aim for a daily intake of approximately 1800-2000 calories. Try to include more nutrient-dense foods and reduce high-calorie, low-nutrient items. 2. Standardize your meals to three times a day with healthy snacks if necessary. Incorporate plenty of vegetables, lean proteins, and whole grains. 3. Continue with your gym sessions focusing on a mix of cardio and weights, but aim for at least 3 sessions per week of about 60-90 minutes each. 4. Aim for consistent hydration; try to drink at least 2 liters of water daily. This aids digestion and helps with appetite control. 5. Attempt to regularize your sleep pattern to get at least 7-8 hours per night. This regularity helps significantly with weight management. 6. Gradually reduce caffeine intake, setting a limit of up to 2 cups of coffee per day and eliminating energy drinks, which will improve your sleep quality and reduce calorie intake. These adjustments should set a foundation for a healthier routine that aligns more closely with your weight loss goal."
 }
+[2025-11-19 04:31:20] RAW RESPONSE: {
+  "id": "chatcmpl-CdTCX4O7klsMvWCVtcNHPZMOs2hIK",
+  "object": "chat.completion",
+  "created": 1763523077,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"The two-hour gym session including cardio and weight lifting is beneficial for cardiovascular health and muscle strength. However, consuming six boiled eggs in a single meal may provide excessive protein and fat. A balanced diet including fruits and vegetables is recommended for adequate nutrient intake. While the pizza for lunch indicates a high-calorie, potentially less nutritious meal, hydration with an energy drink like Red Bull should be moderated due to high caffeine and sugar content. Swimming is a great low-impact exercise for overall fitness. Dinner consisting of mainly ice suggests insufficient calorie and nutrient intake for dinner. Opting for a nutritious meal is advised. Regular sleep and moderate screen time before bed are recommended for better sleep quality.\",\n    \"rate\": 5.5\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 410,
+    "completion_tokens": 152,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:31:20] RAW CONTENT | {
+    "feedBack": "The two-hour gym session including cardio and weight lifting is beneficial for cardiovascular health and muscle strength. However, consuming six boiled eggs in a single meal may provide excessive protein and fat. A balanced diet including fruits and vegetables is recommended for adequate nutrient intake. While the pizza for lunch indicates a high-calorie, potentially less nutritious meal, hydration with an energy drink like Red Bull should be moderated due to high caffeine and sugar content. Swimming is a great low-impact exercise for overall fitness. Dinner consisting of mainly ice suggests insufficient calorie and nutrient intake for dinner. Opting for a nutritious meal is advised. Regular sleep and moderate screen time before bed are recommended for better sleep quality.",
+    "rate": 5.5
+}
+[2025-11-19 04:31:25] RAW RESPONSE: {
+  "id": "chatcmpl-CdTCcVmjsLOqm67LBnGyUAOdF3nKt",
+  "object": "chat.completion",
+  "created": 1763523082,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 660,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"cardio and weight lifting\",\n  \"steps\": null,\n  \"meals_count\": 3,\n  \"water_ml\": null,\n  \"estimated_calories\": 1500,\n  \"food_items\": [\"boiled eggs\", \"cord bread\", \"pizza\", \"ice\"],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": 1,\n  \"caffeine_mg_estimate\": 80,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": 0,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 180,
+    "total_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:31:25] RAW CONTENT | {
+  "sleep_duration_minutes": 660,
+  "exercise_duration_minutes": 120,
+  "exercise_type": "cardio and weight lifting",
+  "steps": null,
+  "meals_count": 3,
+  "water_ml": null,
+  "estimated_calories": 1500,
+  "food_items": ["boiled eggs", "cord bread", "pizza", "ice"],
+  "coffee_count": null,
+  "energy_drinks_count": 1,
+  "caffeine_mg_estimate": 80,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": 0,
+  "cigarettes_count": null
+}
+[2025-11-19 04:31:25] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 660
+    [exercise_duration_minutes] => 120
+    [exercise_type] => cardio and weight lifting
+    [steps] => 
+    [meals_count] => 3
+    [water_ml] => 
+    [estimated_calories] => 1500
+    [food_items] => Array
+        (
+            [0] => boiled eggs
+            [1] => cord bread
+            [2] => pizza
+            [3] => ice
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 80
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 
+)
+
+[2025-11-19 04:31:27] RAW RESPONSE: {
+  "id": "chatcmpl-CdTChZSTceIHVGKXrvFJ3oG9568qE",
+  "object": "chat.completion",
+  "created": 1763523087,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 632,
+    "completion_tokens": 1,
+    "total_tokens": 633,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:31:27] RAW CONTENT | []
+[2025-11-19 04:31:27] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 04:32:53] RAW RESPONSE: {
+  "id": "chatcmpl-CdTE2QTPXj01Nh5tuGXlsY7RGobLF",
+  "object": "chat.completion",
+  "created": 1763523170,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Consuming five fast food meals, excessive caffeine from six cups of coffee and two energy drinks, minimal water intake, and only two hours of sleep is detrimental to your health. It's crucial to incorporate balanced, nutritious meals and reduce fast food consumption. Reducing caffeine intake and eliminating energy drinks will benefit your sleep quality and overall health. Aim for at least 7-9 hours of sleep per night and increase hydration by drinking more water throughout the day.\",\n    \"rate\": 2\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 341,
+    "completion_tokens": 106,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:32:53] RAW CONTENT | {
+    "feedBack": "Consuming five fast food meals, excessive caffeine from six cups of coffee and two energy drinks, minimal water intake, and only two hours of sleep is detrimental to your health. It's crucial to incorporate balanced, nutritious meals and reduce fast food consumption. Reducing caffeine intake and eliminating energy drinks will benefit your sleep quality and overall health. Aim for at least 7-9 hours of sleep per night and increase hydration by drinking more water throughout the day.",
+    "rate": 2
+}
+[2025-11-19 04:32:57] RAW RESPONSE: {
+  "id": "chatcmpl-CdTE6nKmjirDSDEqxrbIqTG0zTujA",
+  "object": "chat.completion",
+  "created": 1763523174,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 161,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:32:57] RAW CONTENT | {
+  "sleep_duration_minutes": 120,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": 5,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": ["fast food"],
+  "coffee_count": 6,
+  "energy_drinks_count": 2,
+  "caffeine_mg_estimate": 720,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 04:32:57] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 120
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 5
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+            [0] => fast food
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 2
+    [caffeine_mg_estimate] => 720
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 04:32:58] RAW RESPONSE: {
+  "id": "chatcmpl-CdTEBUl1V9Nzl6jhzrAteXAO3K2Bl",
+  "object": "chat.completion",
+  "created": 1763523179,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 1,
+    "total_tokens": 620,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:32:58] RAW CONTENT | []
+[2025-11-19 04:32:58] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 04:33:45] RAW RESPONSE: {
+  "id": "chatcmpl-CdTEtlzSKyTNUIba4AtD9AU1I46h4",
+  "object": "chat.completion",
+  "created": 1763523223,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Consuming five fast food meals in a single day is excessive and may lead to health issues such as obesity, heart disease, and diabetes due to high caloric intake and poor nutrient quality. High caffeine intake from six cups of coffee and two energy drinks can cause restlessness, insomnia, and heart palpitations. It is recommended to limit caffeine consumption to 400 mg a day, equivalent roughly to four coffee cups. Only sleeping for 2 hours and inadequate water intake can compound health issues by affecting cognitive function and overall hydration. It is advisable to aim for 7-9 hours of sleep per night and maintain proper hydration.\",\n    \"rate\": 2\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 341,
+    "completion_tokens": 140,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:45] RAW CONTENT | {
+    "feedBack": "Consuming five fast food meals in a single day is excessive and may lead to health issues such as obesity, heart disease, and diabetes due to high caloric intake and poor nutrient quality. High caffeine intake from six cups of coffee and two energy drinks can cause restlessness, insomnia, and heart palpitations. It is recommended to limit caffeine consumption to 400 mg a day, equivalent roughly to four coffee cups. Only sleeping for 2 hours and inadequate water intake can compound health issues by affecting cognitive function and overall hydration. It is advisable to aim for 7-9 hours of sleep per night and maintain proper hydration.",
+    "rate": 2
+}
+[2025-11-19 04:33:50] RAW RESPONSE: {
+  "id": "chatcmpl-CdTExCgB31ZDUihOlnp5g2WGQ1kSg",
+  "object": "chat.completion",
+  "created": 1763523227,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 120,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": 5,\n  \"water_ml\": null,\n  \"estimated_calories\": 4000,\n  \"food_items\": [\"fast food\"],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": 2,\n  \"caffeine_mg_estimate\": 720,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 163,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:50] RAW CONTENT | {
+  "sleep_duration_minutes": 120,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": 5,
+  "water_ml": null,
+  "estimated_calories": 4000,
+  "food_items": ["fast food"],
+  "coffee_count": 6,
+  "energy_drinks_count": 2,
+  "caffeine_mg_estimate": 720,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 04:33:50] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 120
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 5
+    [water_ml] => 
+    [estimated_calories] => 4000
+    [food_items] => Array
+        (
+            [0] => fast food
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 2
+    [caffeine_mg_estimate] => 720
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 04:33:51] RAW RESPONSE: {
+  "id": "chatcmpl-CdTF1INw3lxJfB2A6CvV8r6mZGJIs",
+  "object": "chat.completion",
+  "created": 1763523231,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 1,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:51] RAW CONTENT | []
+[2025-11-19 04:33:51] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 04:33:54] RAW RESPONSE: {
+  "id": "chatcmpl-CdTF42nsNJD4kcLwuPjMoXAB2mnCp",
+  "object": "chat.completion",
+  "created": 1763523234,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"The text provides no information on health habits, thus no specific health advice can be provided.\",\n    \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 33,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:54] RAW CONTENT | {
+    "feedBack": "The text provides no information on health habits, thus no specific health advice can be provided.",
+    "rate": 0
+}
+[2025-11-19 04:33:58] RAW RESPONSE: {
+  "id": "chatcmpl-CdTF6eEpoA68AunjqckrLBlqmuEwY",
+  "object": "chat.completion",
+  "created": 1763523236,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 153,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:58] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 04:33:58] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 04:33:59] RAW RESPONSE: {
+  "id": "chatcmpl-CdTFAtZjFoBxEpKijJArm0MFlYhdp",
+  "object": "chat.completion",
+  "created": 1763523240,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 1,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 04:33:59] RAW CONTENT | []
+[2025-11-19 04:33:59] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:04:45] RAW RESPONSE: {
+  "id": "chatcmpl-CdUewZBUNpLPBJfKHikZfDmVHoX7r",
+  "object": "chat.completion",
+  "created": 1763528682,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 540,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 155,
+    "total_tokens": 532,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:04:45] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 6,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 540,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:04:45] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 540
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:04:46] RAW RESPONSE: {
+  "id": "chatcmpl-CdUf0tH0JnPgbL6O27GVKYk38sNN6",
+  "object": "chat.completion",
+  "created": 1763528686,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 1,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:04:46] RAW CONTENT | []
+[2025-11-19 06:04:46] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:08:15] RAW RESPONSE: {
+  "id": "chatcmpl-CdUiKnQnW9eNP6k1eYeuH0TXYWwEk",
+  "object": "chat.completion",
+  "created": 1763528892,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 6,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 540,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 155,
+    "total_tokens": 532,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:08:15] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 6,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 540,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:08:15] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 6
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 540
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:08:16] RAW RESPONSE: {
+  "id": "chatcmpl-CdUiPQefqyRlZtQUBJlsNBGqxd1gj",
+  "object": "chat.completion",
+  "created": 1763528897,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 1,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:08:16] RAW CONTENT | []
+[2025-11-19 06:08:16] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:11:17] RAW RESPONSE: {
+  "id": "chatcmpl-CdUlICvN2jcYn0Iqljixc8Dv8PZQG",
+  "object": "chat.completion",
+  "created": 1763529076,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Running is an excellent form of cardiovascular exercise that can improve endurance and cardiovascular health. Ensure you have proper running shoes and gradually increase your distance to prevent injury.\",\n    \"rate\": 8\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 46,
+    "total_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:11:17] RAW CONTENT | {
+    "feedBack": "Running is an excellent form of cardiovascular exercise that can improve endurance and cardiovascular health. Ensure you have proper running shoes and gradually increase your distance to prevent injury.",
+    "rate": 8
+}
+[2025-11-19 06:11:23] RAW RESPONSE: {
+  "id": "chatcmpl-CdUlL9ZedykgCsllGdwnlXX78DH5Z",
+  "object": "chat.completion",
+  "created": 1763529079,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 154,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:11:23] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": "running",
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:11:23] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => running
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:11:25] RAW RESPONSE: {
+  "id": "chatcmpl-CdUlS4iJXKNHrJ7mID0TR7RPGSOaO",
+  "object": "chat.completion",
+  "created": 1763529086,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":2,\"points\":3}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 10,
+    "total_tokens": 625,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:11:25] RAW CONTENT | [{"id":2,"points":3}]
+[2025-11-19 06:15:21] RAW RESPONSE: {
+  "id": "chatcmpl-CdUpBCzsDG8WOZXQkosYZB38ZHc1m",
+  "object": "chat.completion",
+  "created": 1763529317,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Your sleep duration is adequate as it aligns well with the recommended 7-9 hours for healthy adults. Incorporating regular exercise, such as jogging and gym sessions, positively contributes to your cardiovascular health and overall fitness. Your diet includes a balance of protein from eggs, probiotics from yogurt, and fiber from fruits and vegetables, which are beneficial. However, consider integrating a broader variety of fruits and vegetables to ensure sufficient intake of vitamins and minerals. Monitor the nutritional content and portion sizes of meals like veggie pizza to maintain a balanced diet.\",\n    \"rate\": 7.5\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 126,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:15:21] RAW CONTENT | {
+    "feedBack": "Your sleep duration is adequate as it aligns well with the recommended 7-9 hours for healthy adults. Incorporating regular exercise, such as jogging and gym sessions, positively contributes to your cardiovascular health and overall fitness. Your diet includes a balance of protein from eggs, probiotics from yogurt, and fiber from fruits and vegetables, which are beneficial. However, consider integrating a broader variety of fruits and vegetables to ensure sufficient intake of vitamins and minerals. Monitor the nutritional content and portion sizes of meals like veggie pizza to maintain a balanced diet.",
+    "rate": 7.5
+}
+[2025-11-19 06:15:27] RAW RESPONSE: {
+  "id": "chatcmpl-CdUpHA2dvqtttnGsKW8qbXuJQAHHI",
+  "object": "chat.completion",
+  "created": 1763529323,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 570,\n  \"exercise_duration_minutes\": 180,\n  \"exercise_type\": \"jog, gym\",\n  \"steps\": null,\n  \"meals_count\": 2,\n  \"water_ml\": null,\n  \"estimated_calories\": 950,\n  \"food_items\": [\"boiled eggs\", \"yogurt\", \"apple\", \"veggie pizza\"],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": 480,\n  \"custom_habits\": [\"playing ps5\"],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 184,
+    "total_tokens": 642,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:15:27] RAW CONTENT | {
+  "sleep_duration_minutes": 570,
+  "exercise_duration_minutes": 180,
+  "exercise_type": "jog, gym",
+  "steps": null,
+  "meals_count": 2,
+  "water_ml": null,
+  "estimated_calories": 950,
+  "food_items": ["boiled eggs", "yogurt", "apple", "veggie pizza"],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": 480,
+  "custom_habits": ["playing ps5"],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:15:27] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 570
+    [exercise_duration_minutes] => 180
+    [exercise_type] => jog, gym
+    [steps] => 
+    [meals_count] => 2
+    [water_ml] => 
+    [estimated_calories] => 950
+    [food_items] => Array
+        (
+            [0] => boiled eggs
+            [1] => yogurt
+            [2] => apple
+            [3] => veggie pizza
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 480
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:15:29] RAW RESPONSE: {
+  "id": "chatcmpl-CdUpNvOyqDRnnKP808kVTjz7pduxV",
+  "object": "chat.completion",
+  "created": 1763529329,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 639,
+    "completion_tokens": 1,
+    "total_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:15:29] RAW CONTENT | []
+[2025-11-19 06:15:29] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:16:27] RAW RESPONSE: {
+  "id": "chatcmpl-CdUqFBhSREr5jZHgPSpNBaaQVXyGc",
+  "object": "chat.completion",
+  "created": 1763529383,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"It's positive that you included a balanced mix of cardiovascular and strength training exercises, as well as swimming. However, your dietary choices and sleep patterns need improvement. Consuming six boiled eggs in a single meal can lead to excessive cholesterol intake. Replacing high-calorie meals, such as pizza and excessive egg consumption, with more balanced meals containing vegetables and lean proteins is advisable. Additionally, consuming energy drinks and staying up late might adversely affect your sleep quality and overall health. Aiming for consistent and adequate nightly sleep and reducing high caffeine beverages will contribute positively to your overall well-being.\",\n    \"rate\": 4.5\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 410,
+    "completion_tokens": 133,
+    "total_tokens": 543,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:16:27] RAW CONTENT | {
+    "feedBack": "It's positive that you included a balanced mix of cardiovascular and strength training exercises, as well as swimming. However, your dietary choices and sleep patterns need improvement. Consuming six boiled eggs in a single meal can lead to excessive cholesterol intake. Replacing high-calorie meals, such as pizza and excessive egg consumption, with more balanced meals containing vegetables and lean proteins is advisable. Additionally, consuming energy drinks and staying up late might adversely affect your sleep quality and overall health. Aiming for consistent and adequate nightly sleep and reducing high caffeine beverages will contribute positively to your overall well-being.",
+    "rate": 4.5
+}
+[2025-11-19 06:16:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdUqLm9ZzSq1QFMMA3tTb8E77u386",
+  "object": "chat.completion",
+  "created": 1763529389,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 660,\n  \"exercise_duration_minutes\": 120,\n  \"exercise_type\": \"cardio and weight lifting\",\n  \"steps\": null,\n  \"meals_count\": 3,\n  \"water_ml\": null,\n  \"estimated_calories\": 1500,\n  \"food_items\": [\n    \"boiled eggs\",\n    \"cord bread\",\n    \"pizza\",\n    \"ice\"\n  ],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": 1,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": 0,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 186,
+    "total_tokens": 655,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:16:33] RAW CONTENT | {
+  "sleep_duration_minutes": 660,
+  "exercise_duration_minutes": 120,
+  "exercise_type": "cardio and weight lifting",
+  "steps": null,
+  "meals_count": 3,
+  "water_ml": null,
+  "estimated_calories": 1500,
+  "food_items": [
+    "boiled eggs",
+    "cord bread",
+    "pizza",
+    "ice"
+  ],
+  "coffee_count": null,
+  "energy_drinks_count": 1,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": 0,
+  "cigarettes_count": null
+}
+[2025-11-19 06:16:33] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 660
+    [exercise_duration_minutes] => 120
+    [exercise_type] => cardio and weight lifting
+    [steps] => 
+    [meals_count] => 3
+    [water_ml] => 
+    [estimated_calories] => 1500
+    [food_items] => Array
+        (
+            [0] => boiled eggs
+            [1] => cord bread
+            [2] => pizza
+            [3] => ice
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:16:34] RAW RESPONSE: {
+  "id": "chatcmpl-CdUqR7wvtYynwiE8j9v34ZT1UvgFe",
+  "object": "chat.completion",
+  "created": 1763529395,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 632,
+    "completion_tokens": 1,
+    "total_tokens": 633,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:16:34] RAW CONTENT | []
+[2025-11-19 06:16:34] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:18:32] RAW RESPONSE: {
+  "id": "chatcmpl-CdUsE8y9Ew8DakeHldmttDVDt70Ni",
+  "object": "chat.completion",
+  "created": 1763529506,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The subject has maintained a regular and quite extensive exercise routine, indicating a proactive approach to physical health. Sleep duration appears adequate, though consistent monitoring to maintain a regular sleep schedule is recommended. The diet includes a reasonable number of meals and shows a mix of health food choices, though care should be taken with the frequent consumption of high-protein meals which might affect renal functions if unbalanced. Consumption of energy drinks needs monitoring due to potential negative health impacts. Also, there are recreational activities noted which suggests a balanced lifestyle approach. Further details on hydration and regular meal contents would help in making a more comprehensive health assessment.\",\n\n    \"sleep_duration_minutes\": 615,\n    \"exercise_duration_minutes\": 150,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting\",\n    \"steps\": null,\n\n    \"meals_count\": 2.5,\n    \"water_ml\": null,\n    \"estimated_calories\": 1225,\n\n    \"coffee_count\": null,\n    \"energy_drinks_count\": 0.5,\n    \"caffeine_mg_estimate\": null,\n\n    \"mood\": null,\n    \"stress_level\": null,\n\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": 480,\n    \"custom_habits\": [\"playing ps5\"],\n\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1178,
+    "completion_tokens": 296,
+    "total_tokens": 1474,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:18:32] RAW CONTENT | {
+    "overallSummary": "The subject has maintained a regular and quite extensive exercise routine, indicating a proactive approach to physical health. Sleep duration appears adequate, though consistent monitoring to maintain a regular sleep schedule is recommended. The diet includes a reasonable number of meals and shows a mix of health food choices, though care should be taken with the frequent consumption of high-protein meals which might affect renal functions if unbalanced. Consumption of energy drinks needs monitoring due to potential negative health impacts. Also, there are recreational activities noted which suggests a balanced lifestyle approach. Further details on hydration and regular meal contents would help in making a more comprehensive health assessment.",
+
+    "sleep_duration_minutes": 615,
+    "exercise_duration_minutes": 150,
+    "exercise_types": "jog, gym, cardio and weight lifting",
+    "steps": null,
+
+    "meals_count": 2.5,
+    "water_ml": null,
+    "estimated_calories": 1225,
+
+    "coffee_count": null,
+    "energy_drinks_count": 0.5,
+    "caffeine_mg_estimate": null,
+
+    "mood": null,
+    "stress_level": null,
+
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": 480,
+    "custom_habits": ["playing ps5"],
+
+    "alcohol_ml": 0,
+    "cigarettes_count": null
+}
+[2025-11-19 06:18:32] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The subject has maintained a regular and quite extensive exercise routine, indicating a proactive approach to physical health. Sleep duration appears adequate, though consistent monitoring to maintain a regular sleep schedule is recommended. The diet includes a reasonable number of meals and shows a mix of health food choices, though care should be taken with the frequent consumption of high-protein meals which might affect renal functions if unbalanced. Consumption of energy drinks needs monitoring due to potential negative health impacts. Also, there are recreational activities noted which suggests a balanced lifestyle approach. Further details on hydration and regular meal contents would help in making a more comprehensive health assessment.
+    [sleep_duration_minutes] => 615
+    [exercise_duration_minutes] => 150
+    [exercise_types] => jog, gym, cardio and weight lifting
+    [steps] => 
+    [meals_count] => 2.5
+    [water_ml] => 
+    [estimated_calories] => 1225
+    [coffee_count] => 
+    [energy_drinks_count] => 0.5
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 480
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:19:27] RAW RESPONSE: {
+  "id": "chatcmpl-CdUt9e24EBAswlnPhtnb7UERFJIsa",
+  "object": "chat.completion",
+  "created": 1763529563,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The individual demonstrates a healthy mix of sleep, exercise, and work, though improvements can be made in hydration and dietary diversity. Attention should also be given to reducing energy drink consumption.\",\n    \"sleep_duration_minutes\": 615,\n    \"exercise_duration_minutes\": 150,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting\",\n    \"steps\": null,\n    \"meals_count\": 2.5,\n    \"water_ml\": null,\n    \"estimated_calories\": 1225,\n    \"coffee_count\": null,\n    \"energy_drinks_count\": 0.5,\n    \"caffeine_mg_estimate\": null,\n    \"mood\": null,\n    \"stress_level\": null,\n    \"screen_time_minutes\": null,\n    \"study_minutes\": null,\n    \"work_minutes\": 480,\n    \"custom_habits\": [\"playing ps5\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1178,
+    "completion_tokens": 208,
+    "total_tokens": 1386,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:19:27] RAW CONTENT | {
+    "overallSummary": "The individual demonstrates a healthy mix of sleep, exercise, and work, though improvements can be made in hydration and dietary diversity. Attention should also be given to reducing energy drink consumption.",
+    "sleep_duration_minutes": 615,
+    "exercise_duration_minutes": 150,
+    "exercise_types": "jog, gym, cardio and weight lifting",
+    "steps": null,
+    "meals_count": 2.5,
+    "water_ml": null,
+    "estimated_calories": 1225,
+    "coffee_count": null,
+    "energy_drinks_count": 0.5,
+    "caffeine_mg_estimate": null,
+    "mood": null,
+    "stress_level": null,
+    "screen_time_minutes": null,
+    "study_minutes": null,
+    "work_minutes": 480,
+    "custom_habits": ["playing ps5"],
+    "alcohol_ml": 0,
+    "cigarettes_count": null
+}
+[2025-11-19 06:19:27] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The individual demonstrates a healthy mix of sleep, exercise, and work, though improvements can be made in hydration and dietary diversity. Attention should also be given to reducing energy drink consumption.
+    [sleep_duration_minutes] => 615
+    [exercise_duration_minutes] => 150
+    [exercise_types] => jog, gym, cardio and weight lifting
+    [steps] => 
+    [meals_count] => 2.5
+    [water_ml] => 
+    [estimated_calories] => 1225
+    [coffee_count] => 
+    [energy_drinks_count] => 0.5
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 480
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:20:23] RAW RESPONSE: {
+  "id": "chatcmpl-CdUu1o9fe083qiqH4aSI9UZsCHu3F",
+  "object": "chat.completion",
+  "created": 1763529617,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Your sleep schedule, although short, consists of 7 hours which is near the lower end of the recommended 7-9 hours for adults. However, it's good that this is consistent. Your diet includes a balanced intake involving oatmeal, bananas, chicken, rice, and adequate water consumption of 1.5L, which is beneficial for hydration yet slightly below the typical adult recommendation of around 2L per day depending on physical activity and environmental conditions. Engaging in both resistance training (push-ups, planks, dumbbell curls) and aerobic activity (6,000 steps) is excellent for cardiovascular health and muscle tone. Managing stress with a 3/10 rating and including meditation are positive health behaviors. Enhance your routine by slightly increasing your water intake and possibly extending your sleep by one more hour to fully meet sleep recommendations. Considering screen time before bed may affect sleep quality, monitoring its impact could be beneficial.\",\n    \"rate\": 8.5\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 204,
+    "total_tokens": 679,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:20:23] RAW CONTENT | {
+    "feedBack": "Your sleep schedule, although short, consists of 7 hours which is near the lower end of the recommended 7-9 hours for adults. However, it's good that this is consistent. Your diet includes a balanced intake involving oatmeal, bananas, chicken, rice, and adequate water consumption of 1.5L, which is beneficial for hydration yet slightly below the typical adult recommendation of around 2L per day depending on physical activity and environmental conditions. Engaging in both resistance training (push-ups, planks, dumbbell curls) and aerobic activity (6,000 steps) is excellent for cardiovascular health and muscle tone. Managing stress with a 3/10 rating and including meditation are positive health behaviors. Enhance your routine by slightly increasing your water intake and possibly extending your sleep by one more hour to fully meet sleep recommendations. Considering screen time before bed may affect sleep quality, monitoring its impact could be beneficial.",
+    "rate": 8.5
+}
+[2025-11-19 06:20:30] RAW RESPONSE: {
+  "id": "chatcmpl-CdUu9sSfUtoqBF9F1ZUIsrAFyUhyW",
+  "object": "chat.completion",
+  "created": 1763529625,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 495,\n  \"exercise_duration_minutes\": 55,\n  \"exercise_type\": \"home workout including push-ups, planks, and dumbbell curls\",\n  \"steps\": 6000,\n  \"meals_count\": 3,\n  \"water_ml\": 1500,\n  \"estimated_calories\": null,\n  \"food_items\": [\"oatmeal with bananas\", \"grilled chicken with rice\", \"soup\", \"small sandwich\"],\n  \"coffee_count\": 1,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 90,\n  \"mood\": \"calm\",\n  \"stress_level\": 3,\n  \"notes\": null,\n  \"screen_time_minutes\": 60,\n  \"study_minutes\": 180,\n  \"work_minutes\": 300,\n  \"custom_habits\": [\"meditation\"],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 204,
+    "total_tokens": 739,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:20:30] RAW CONTENT | {
+  "sleep_duration_minutes": 495,
+  "exercise_duration_minutes": 55,
+  "exercise_type": "home workout including push-ups, planks, and dumbbell curls",
+  "steps": 6000,
+  "meals_count": 3,
+  "water_ml": 1500,
+  "estimated_calories": null,
+  "food_items": ["oatmeal with bananas", "grilled chicken with rice", "soup", "small sandwich"],
+  "coffee_count": 1,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 90,
+  "mood": "calm",
+  "stress_level": 3,
+  "notes": null,
+  "screen_time_minutes": 60,
+  "study_minutes": 180,
+  "work_minutes": 300,
+  "custom_habits": ["meditation"],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:20:30] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 495
+    [exercise_duration_minutes] => 55
+    [exercise_type] => home workout including push-ups, planks, and dumbbell curls
+    [steps] => 6000
+    [meals_count] => 3
+    [water_ml] => 1500
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+            [0] => oatmeal with bananas
+            [1] => grilled chicken with rice
+            [2] => soup
+            [3] => small sandwich
+        )
+
+    [coffee_count] => 1
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 90
+    [mood] => calm
+    [stress_level] => 3
+    [notes] => 
+    [screen_time_minutes] => 60
+    [study_minutes] => 180
+    [work_minutes] => 300
+    [custom_habits] => Array
+        (
+            [0] => meditation
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:20:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdUuFNFjmHZcISPsXjZfA1HRjHQ6q",
+  "object": "chat.completion",
+  "created": 1763529631,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n    {\n        \"id\": 3,\n        \"points\": 3\n    },\n    {\n        \"id\": 4,\n        \"points\": 4\n    },\n    {\n        \"id\": 8,\n        \"points\": 5\n    },\n    {\n        \"id\": 9,\n        \"points\": 4\n    }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1054,
+    "completion_tokens": 74,
+    "total_tokens": 1128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:20:33] RAW CONTENT | [
+    {
+        "id": 3,
+        "points": 3
+    },
+    {
+        "id": 4,
+        "points": 4
+    },
+    {
+        "id": 8,
+        "points": 5
+    },
+    {
+        "id": 9,
+        "points": 4
+    }
+]
+[2025-11-19 06:21:03] RAW RESPONSE: {
+  "id": "chatcmpl-CdUujBnbk5VC6b8fFGLAsykKDiqtU",
+  "object": "chat.completion",
+  "created": 1763529661,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"It's important to address sleep deficiency from staying up late, which can contribute to stress and mood issues. Lack of sleep and poor diet—skipping breakfast and consuming high-fat and sugary foods—can contribute to feeling tired and unwell. Consider adopting a more balanced diet and reducing caffeine and sugar intake. Regular, moderate exercise could also boost mood and overall health. Moreover, reducing cigarette smoking and monitoring screen time can improve both physical and mental health. Increasing water intake is crucial for maintaining hydration and supporting bodily functions.\",\n    \"rate\": 2\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 119,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:03] RAW CONTENT | {
+    "feedBack": "It's important to address sleep deficiency from staying up late, which can contribute to stress and mood issues. Lack of sleep and poor diet—skipping breakfast and consuming high-fat and sugary foods—can contribute to feeling tired and unwell. Consider adopting a more balanced diet and reducing caffeine and sugar intake. Regular, moderate exercise could also boost mood and overall health. Moreover, reducing cigarette smoking and monitoring screen time can improve both physical and mental health. Increasing water intake is crucial for maintaining hydration and supporting bodily functions.",
+    "rate": 2
+}
+[2025-11-19 06:21:08] RAW RESPONSE: {
+  "id": "chatcmpl-CdUunp3xa336Wy094KYD3I6fRPfRJ",
+  "object": "chat.completion",
+  "created": 1763529665,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 270,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": 2000,\n  \"meals_count\": 3,\n  \"water_ml\": 300,\n  \"estimated_calories\": 1500,\n  \"food_items\": [\"sweetened coffee\", \"cheeseburger\", \"fries\", \"cola\", \"energy drink\", \"shawarma\"],\n  \"coffee_count\": 1,\n  \"energy_drinks_count\": 1,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": \"low\",\n  \"stress_level\": 8,\n  \"notes\": null,\n  \"screen_time_minutes\": 180,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": 4\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 191,
+    "total_tokens": 726,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:08] RAW CONTENT | {
+  "sleep_duration_minutes": 270,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": 2000,
+  "meals_count": 3,
+  "water_ml": 300,
+  "estimated_calories": 1500,
+  "food_items": ["sweetened coffee", "cheeseburger", "fries", "cola", "energy drink", "shawarma"],
+  "coffee_count": 1,
+  "energy_drinks_count": 1,
+  "caffeine_mg_estimate": 180,
+  "mood": "low",
+  "stress_level": 8,
+  "notes": null,
+  "screen_time_minutes": 180,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": 4
+}
+[2025-11-19 06:21:08] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 270
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 2000
+    [meals_count] => 3
+    [water_ml] => 300
+    [estimated_calories] => 1500
+    [food_items] => Array
+        (
+            [0] => sweetened coffee
+            [1] => cheeseburger
+            [2] => fries
+            [3] => cola
+            [4] => energy drink
+            [5] => shawarma
+        )
+
+    [coffee_count] => 1
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 180
+    [mood] => low
+    [stress_level] => 8
+    [notes] => 
+    [screen_time_minutes] => 180
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 4
+)
+
+[2025-11-19 06:21:11] RAW RESPONSE: {
+  "id": "chatcmpl-CdUuug3qNKYSubatIkXrZP27klICs",
+  "object": "chat.completion",
+  "created": 1763529672,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":3,\"points\":1},{\"id\":4,\"points\":1}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1039,
+    "completion_tokens": 18,
+    "total_tokens": 1057,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:11] RAW CONTENT | [{"id":3,"points":1},{"id":4,"points":1}]
+[2025-11-19 06:21:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvDlLpiHpRlnWyKXfVECrZ6OXD8",
+  "object": "chat.completion",
+  "created": 1763529691,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Maintaining a regular sleep schedule with 8 hours of sleep, engaging in diverse physical activities such as running, swimming, and walking, and consuming a balanced diet with adequate hydration are positive health habits. Consider potentially diversifying protein sources beyond dairy and fish and monitoring caffeine intake through sources like espresso.\",\n    \"rate\": 9\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 74,
+    "total_tokens": 536,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:33] RAW CONTENT | {
+    "feedBack": "Maintaining a regular sleep schedule with 8 hours of sleep, engaging in diverse physical activities such as running, swimming, and walking, and consuming a balanced diet with adequate hydration are positive health habits. Consider potentially diversifying protein sources beyond dairy and fish and monitoring caffeine intake through sources like espresso.",
+    "rate": 9
+}
+[2025-11-19 06:21:39] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvHUDArHxMzSD2lJoHKEbvwLgU5",
+  "object": "chat.completion",
+  "created": 1763529695,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 510,\n  \"exercise_duration_minutes\": 157,\n  \"exercise_type\": \"running, swimming, plank\",\n  \"steps\": 5000,\n  \"meals_count\": 3,\n  \"water_ml\": 2000,\n  \"estimated_calories\": 1200,\n  \"food_items\": [\"Greek yogurt\", \"honey\", \"nuts\", \"quinoa salad\", \"vegetables\", \"salmon\"],\n  \"coffee_count\": 1,\n  \"energy_drinks_count\": 0,\n  \"caffeine_mg_estimate\": 90,\n  \"mood\": \"great\",\n  \"stress_level\": 4,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": 360,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 196,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:39] RAW CONTENT | {
+  "sleep_duration_minutes": 510,
+  "exercise_duration_minutes": 157,
+  "exercise_type": "running, swimming, plank",
+  "steps": 5000,
+  "meals_count": 3,
+  "water_ml": 2000,
+  "estimated_calories": 1200,
+  "food_items": ["Greek yogurt", "honey", "nuts", "quinoa salad", "vegetables", "salmon"],
+  "coffee_count": 1,
+  "energy_drinks_count": 0,
+  "caffeine_mg_estimate": 90,
+  "mood": "great",
+  "stress_level": 4,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": 360,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:21:39] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 510
+    [exercise_duration_minutes] => 157
+    [exercise_type] => running, swimming, plank
+    [steps] => 5000
+    [meals_count] => 3
+    [water_ml] => 2000
+    [estimated_calories] => 1200
+    [food_items] => Array
+        (
+            [0] => Greek yogurt
+            [1] => honey
+            [2] => nuts
+            [3] => quinoa salad
+            [4] => vegetables
+            [5] => salmon
+        )
+
+    [coffee_count] => 1
+    [energy_drinks_count] => 0
+    [caffeine_mg_estimate] => 90
+    [mood] => great
+    [stress_level] => 4
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 360
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:21:42] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvN2nT1Tco2QkIwskca4YoHFXzv",
+  "object": "chat.completion",
+  "created": 1763529701,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n    {\n        \"id\": 2,\n        \"points\": 5\n    },\n    {\n        \"id\": 3,\n        \"points\": 2\n    },\n    {\n        \"id\": 4,\n        \"points\": 5\n    },\n    {\n        \"id\": 8,\n        \"points\": 5\n    }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 74,
+    "total_tokens": 1117,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:21:42] RAW CONTENT | [
+    {
+        "id": 2,
+        "points": 5
+    },
+    {
+        "id": 3,
+        "points": 2
+    },
+    {
+        "id": 4,
+        "points": 5
+    },
+    {
+        "id": 8,
+        "points": 5
+    }
+]
+[2025-11-19 06:22:07] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvk3dS0kVTdFtgA4zGH21mgbVWV",
+  "object": "chat.completion",
+  "created": 1763529724,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Maintaining an 8-hour sleep cycle and starting the day with a nutritious breakfast of green tea and boiled eggs is commendable. While working long hours, consider incorporating shorter, regular breaks to manage stress effectively. Your physical activity, including a lunchtime walk and a short workout, is beneficial. However, increasing the variety and duration of exercises might enhance health benefits. Adequate hydration is vital; aiming for around 2 liters of water daily could further improve hydration. Your dinner was light and healthy, but ensure you're meeting your nutritional needs with a balanced diet throughout the day. Engage in relaxing activities before bed to promote better sleep quality.\",\n    \"rate\": 7.5\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 146,
+    "total_tokens": 622,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:22:07] RAW CONTENT | {
+    "feedBack": "Maintaining an 8-hour sleep cycle and starting the day with a nutritious breakfast of green tea and boiled eggs is commendable. While working long hours, consider incorporating shorter, regular breaks to manage stress effectively. Your physical activity, including a lunchtime walk and a short workout, is beneficial. However, increasing the variety and duration of exercises might enhance health benefits. Adequate hydration is vital; aiming for around 2 liters of water daily could further improve hydration. Your dinner was light and healthy, but ensure you're meeting your nutritional needs with a balanced diet throughout the day. Engage in relaxing activities before bed to promote better sleep quality.",
+    "rate": 7.5
+}
+[2025-11-19 06:22:12] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvp12mCxb6HaT14sETVyZoJ2154",
+  "object": "chat.completion",
+  "created": 1763529729,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 480,\n  \"exercise_duration_minutes\": 35,\n  \"exercise_type\": \"planks, squats, walking\",\n  \"steps\": null,\n  \"meals_count\": 3,\n  \"water_ml\": 1200,\n  \"estimated_calories\": 850,\n  \"food_items\": [\n    \"green tea\",\n    \"boiled eggs\",\n    \"pasta\",\n    \"tuna\",\n    \"salad\",\n    \"yogurt\"\n  ],\n  \"coffee_count\": 0,\n  \"energy_drinks_count\": 0,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": \"neutral but slightly tired\",\n  \"stress_level\": 6,\n  \"notes\": null,\n  \"screen_time_minutes\": 40,\n  \"study_minutes\": null,\n  \"work_minutes\": 420,\n  \"custom_habits\": [\n    \"played guitar\"\n  ],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 216,
+    "total_tokens": 751,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:22:12] RAW CONTENT | {
+  "sleep_duration_minutes": 480,
+  "exercise_duration_minutes": 35,
+  "exercise_type": "planks, squats, walking",
+  "steps": null,
+  "meals_count": 3,
+  "water_ml": 1200,
+  "estimated_calories": 850,
+  "food_items": [
+    "green tea",
+    "boiled eggs",
+    "pasta",
+    "tuna",
+    "salad",
+    "yogurt"
+  ],
+  "coffee_count": 0,
+  "energy_drinks_count": 0,
+  "caffeine_mg_estimate": null,
+  "mood": "neutral but slightly tired",
+  "stress_level": 6,
+  "notes": null,
+  "screen_time_minutes": 40,
+  "study_minutes": null,
+  "work_minutes": 420,
+  "custom_habits": [
+    "played guitar"
+  ],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:22:12] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 480
+    [exercise_duration_minutes] => 35
+    [exercise_type] => planks, squats, walking
+    [steps] => 
+    [meals_count] => 3
+    [water_ml] => 1200
+    [estimated_calories] => 850
+    [food_items] => Array
+        (
+            [0] => green tea
+            [1] => boiled eggs
+            [2] => pasta
+            [3] => tuna
+            [4] => salad
+            [5] => yogurt
+        )
+
+    [coffee_count] => 0
+    [energy_drinks_count] => 0
+    [caffeine_mg_estimate] => 
+    [mood] => neutral but slightly tired
+    [stress_level] => 6
+    [notes] => 
+    [screen_time_minutes] => 40
+    [study_minutes] => 
+    [work_minutes] => 420
+    [custom_habits] => Array
+        (
+            [0] => played guitar
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:22:13] RAW RESPONSE: {
+  "id": "chatcmpl-CdUvuGXBjX5vEiTB9092ZwAwTwtVj",
+  "object": "chat.completion",
+  "created": 1763529734,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":4,\"points\":3},{\"id\":8,\"points\":4}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1052,
+    "completion_tokens": 18,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:22:14] RAW CONTENT | [{"id":4,"points":3},{"id":8,"points":4}]
+[2025-11-19 06:29:32] RAW RESPONSE: {
+  "id": "chatcmpl-CdV2riZaHlsmpg37WZqhm82S7BysB",
+  "object": "chat.completion",
+  "created": 1763530165,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The health evaluation reveals a generally balanced week with a fairly consistent approach to sleep, although some days showed significantly less rest. Exercise habits were diverse and consistent, showing engagement in varied physical activities. Nutritional intake was varied, with a reasonable caloric average though meals included both healthy and less healthy choices. Occasional consumption of energy drinks and caffeine was noted, which could affect stress and sleep quality. Mood fluctuations were evident, correlating with reported stress levels and physical activity. Minimal screen time and consistent work habits indicate good work-life balance. Recommendations include regularizing sleep patterns, maintaining hydration, and monitoring caffeine intake to reduce stress levels.\",\n    \"sleep_duration_minutes\": 497.5,\n    \"exercise_duration_minutes\": 89.5,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking\",\n    \"steps\": 2750,\n    \"meals_count\": 3,\n    \"water_ml\": 1600,\n    \"estimated_calories\": 1150,\n    \"coffee_count\": 0.67,\n    \"energy_drinks_count\": 0.67,\n    \"caffeine_mg_estimate\": 120,\n    \"mood\": \"generally positive with instances of stress\",\n    \"stress_level\": 5.25,\n    \"screen_time_minutes\": 70,\n    \"study_minutes\": 60,\n    \"work_minutes\": 392,\n    \"custom_habits\": [\"playing ps5\", \"meditation\", \"played guitar\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": 0.67\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3021,
+    "completion_tokens": 360,
+    "total_tokens": 3381,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:29:32] RAW CONTENT | {
+    "overallSummary": "The health evaluation reveals a generally balanced week with a fairly consistent approach to sleep, although some days showed significantly less rest. Exercise habits were diverse and consistent, showing engagement in varied physical activities. Nutritional intake was varied, with a reasonable caloric average though meals included both healthy and less healthy choices. Occasional consumption of energy drinks and caffeine was noted, which could affect stress and sleep quality. Mood fluctuations were evident, correlating with reported stress levels and physical activity. Minimal screen time and consistent work habits indicate good work-life balance. Recommendations include regularizing sleep patterns, maintaining hydration, and monitoring caffeine intake to reduce stress levels.",
+    "sleep_duration_minutes": 497.5,
+    "exercise_duration_minutes": 89.5,
+    "exercise_types": "jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking",
+    "steps": 2750,
+    "meals_count": 3,
+    "water_ml": 1600,
+    "estimated_calories": 1150,
+    "coffee_count": 0.67,
+    "energy_drinks_count": 0.67,
+    "caffeine_mg_estimate": 120,
+    "mood": "generally positive with instances of stress",
+    "stress_level": 5.25,
+    "screen_time_minutes": 70,
+    "study_minutes": 60,
+    "work_minutes": 392,
+    "custom_habits": ["playing ps5", "meditation", "played guitar"],
+    "alcohol_ml": 0,
+    "cigarettes_count": 0.67
+}
+[2025-11-19 06:29:32] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The health evaluation reveals a generally balanced week with a fairly consistent approach to sleep, although some days showed significantly less rest. Exercise habits were diverse and consistent, showing engagement in varied physical activities. Nutritional intake was varied, with a reasonable caloric average though meals included both healthy and less healthy choices. Occasional consumption of energy drinks and caffeine was noted, which could affect stress and sleep quality. Mood fluctuations were evident, correlating with reported stress levels and physical activity. Minimal screen time and consistent work habits indicate good work-life balance. Recommendations include regularizing sleep patterns, maintaining hydration, and monitoring caffeine intake to reduce stress levels.
+    [sleep_duration_minutes] => 497.5
+    [exercise_duration_minutes] => 89.5
+    [exercise_types] => jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking
+    [steps] => 2750
+    [meals_count] => 3
+    [water_ml] => 1600
+    [estimated_calories] => 1150
+    [coffee_count] => 0.67
+    [energy_drinks_count] => 0.67
+    [caffeine_mg_estimate] => 120
+    [mood] => generally positive with instances of stress
+    [stress_level] => 5.25
+    [screen_time_minutes] => 70
+    [study_minutes] => 60
+    [work_minutes] => 392
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+            [1] => meditation
+            [2] => played guitar
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 0.67
+)
+
+[2025-11-19 06:30:49] RAW RESPONSE: {
+  "id": "chatcmpl-CdV44lhNEWb7iAoBrjSh8skeGRSRX",
+  "object": "chat.completion",
+  "created": 1763530240,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"This week Mohammad has exhibited a mix of healthy habits and areas needing improvement. He maintained a reasonable average sleep duration but had one significantly poor sleep night. Exercise frequency and intensity were generally good, with diverse types including jogging, gym sessions, and swimming. Food intake was diverse but included some unhealthy choices like energy drinks and fast food. Notable is a lack of adequate hydration on most days and some stress-related indicators from high workload and lack of sleep.\",\n    \"sleep_duration_minutes\": 497.5,\n    \"exercise_duration_minutes\": 91,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking\",\n    \"steps\": 4400,\n    \"meals_count\": 3,\n    \"water_ml\": 1000,\n    \"estimated_calories\": 1150,\n    \"coffee_count\": 1,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 120,\n    \"mood\": \"calm, low, great, neutral but slightly tired\",\n    \"stress_level\": 4.25,\n    \"screen_time_minutes\": 80,\n    \"study_minutes\": 180,\n    \"work_minutes\": 390,\n    \"custom_habits\": [\"playing ps5\", \"meditation\", \"played guitar\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": 4\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3021,
+    "completion_tokens": 319,
+    "total_tokens": 3340,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:30:49] RAW CONTENT | {
+    "overallSummary": "This week Mohammad has exhibited a mix of healthy habits and areas needing improvement. He maintained a reasonable average sleep duration but had one significantly poor sleep night. Exercise frequency and intensity were generally good, with diverse types including jogging, gym sessions, and swimming. Food intake was diverse but included some unhealthy choices like energy drinks and fast food. Notable is a lack of adequate hydration on most days and some stress-related indicators from high workload and lack of sleep.",
+    "sleep_duration_minutes": 497.5,
+    "exercise_duration_minutes": 91,
+    "exercise_types": "jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking",
+    "steps": 4400,
+    "meals_count": 3,
+    "water_ml": 1000,
+    "estimated_calories": 1150,
+    "coffee_count": 1,
+    "energy_drinks_count": 1,
+    "caffeine_mg_estimate": 120,
+    "mood": "calm, low, great, neutral but slightly tired",
+    "stress_level": 4.25,
+    "screen_time_minutes": 80,
+    "study_minutes": 180,
+    "work_minutes": 390,
+    "custom_habits": ["playing ps5", "meditation", "played guitar"],
+    "alcohol_ml": 0,
+    "cigarettes_count": 4
+}
+[2025-11-19 06:30:49] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => This week Mohammad has exhibited a mix of healthy habits and areas needing improvement. He maintained a reasonable average sleep duration but had one significantly poor sleep night. Exercise frequency and intensity were generally good, with diverse types including jogging, gym sessions, and swimming. Food intake was diverse but included some unhealthy choices like energy drinks and fast food. Notable is a lack of adequate hydration on most days and some stress-related indicators from high workload and lack of sleep.
+    [sleep_duration_minutes] => 497.5
+    [exercise_duration_minutes] => 91
+    [exercise_types] => jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking
+    [steps] => 4400
+    [meals_count] => 3
+    [water_ml] => 1000
+    [estimated_calories] => 1150
+    [coffee_count] => 1
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 120
+    [mood] => calm, low, great, neutral but slightly tired
+    [stress_level] => 4.25
+    [screen_time_minutes] => 80
+    [study_minutes] => 180
+    [work_minutes] => 390
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+            [1] => meditation
+            [2] => played guitar
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 4
+)
+
+[2025-11-19 06:32:11] RAW RESPONSE: {
+  "id": "chatcmpl-CdV5OOwLYf7v37uamqCWak5xMLF5J",
+  "object": "chat.completion",
+  "created": 1763530322,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"Based on the analyzed data, the individual's health habits show variability in multiple dimensions such as sleep, exercise, dietary intake, and stress management. The sleep duration is mostly adequate, with an average of approximately 7 hours per night, though it fluctuates significantly. Exercise is a consistent part of the routine, but the quality and type of exercise vary. Dietary habits are generally focused on balanced meals but occasional unhealthy choices and inconsistent water intake are noted. Caffeine intake is moderate, and there is minimal consumption of alcohol and cigarettes. Stress levels show some days of higher stress. Overall, while there are good health practices, there is room for greater regularity and stress management improvement.\",\n    \"sleep_duration_minutes\": 497.5,\n    \"exercise_duration_minutes\": 89.6,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking\",\n    \"steps\": 4333.33,\n    \"meals_count\": 2.83,\n    \"water_ml\": 1000,\n    \"estimated_calories\": 1165,\n    \"coffee_count\": 0.67,\n    \"energy_drinks_count\": 0.67,\n    \"caffeine_mg_estimate\": 120,\n    \"mood\": \"calm\",\n    \"stress_level\": 5.2,\n    \"screen_time_minutes\": 70,\n    \"study_minutes\": 60,\n    \"work_minutes\": 343.33,\n    \"custom_habits\": [\"playing ps5\", \"meditation\", \"played guitar\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": 0.67\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3021,
+    "completion_tokens": 371,
+    "total_tokens": 3392,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:32:11] RAW CONTENT | {
+    "overallSummary": "Based on the analyzed data, the individual's health habits show variability in multiple dimensions such as sleep, exercise, dietary intake, and stress management. The sleep duration is mostly adequate, with an average of approximately 7 hours per night, though it fluctuates significantly. Exercise is a consistent part of the routine, but the quality and type of exercise vary. Dietary habits are generally focused on balanced meals but occasional unhealthy choices and inconsistent water intake are noted. Caffeine intake is moderate, and there is minimal consumption of alcohol and cigarettes. Stress levels show some days of higher stress. Overall, while there are good health practices, there is room for greater regularity and stress management improvement.",
+    "sleep_duration_minutes": 497.5,
+    "exercise_duration_minutes": 89.6,
+    "exercise_types": "jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking",
+    "steps": 4333.33,
+    "meals_count": 2.83,
+    "water_ml": 1000,
+    "estimated_calories": 1165,
+    "coffee_count": 0.67,
+    "energy_drinks_count": 0.67,
+    "caffeine_mg_estimate": 120,
+    "mood": "calm",
+    "stress_level": 5.2,
+    "screen_time_minutes": 70,
+    "study_minutes": 60,
+    "work_minutes": 343.33,
+    "custom_habits": ["playing ps5", "meditation", "played guitar"],
+    "alcohol_ml": 0,
+    "cigarettes_count": 0.67
+}
+[2025-11-19 06:32:11] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => Based on the analyzed data, the individual's health habits show variability in multiple dimensions such as sleep, exercise, dietary intake, and stress management. The sleep duration is mostly adequate, with an average of approximately 7 hours per night, though it fluctuates significantly. Exercise is a consistent part of the routine, but the quality and type of exercise vary. Dietary habits are generally focused on balanced meals but occasional unhealthy choices and inconsistent water intake are noted. Caffeine intake is moderate, and there is minimal consumption of alcohol and cigarettes. Stress levels show some days of higher stress. Overall, while there are good health practices, there is room for greater regularity and stress management improvement.
+    [sleep_duration_minutes] => 497.5
+    [exercise_duration_minutes] => 89.6
+    [exercise_types] => jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking
+    [steps] => 4333.33
+    [meals_count] => 2.83
+    [water_ml] => 1000
+    [estimated_calories] => 1165
+    [coffee_count] => 0.67
+    [energy_drinks_count] => 0.67
+    [caffeine_mg_estimate] => 120
+    [mood] => calm
+    [stress_level] => 5.2
+    [screen_time_minutes] => 70
+    [study_minutes] => 60
+    [work_minutes] => 343.33
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+            [1] => meditation
+            [2] => played guitar
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 0.67
+)
+
+[2025-11-19 06:32:33] RAW RESPONSE: {
+  "id": "chatcmpl-CdV5mnnORvV9CiRRLNnY2Uic1TDy5",
+  "object": "chat.completion",
+  "created": 1763530346,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"The individual exhibits varied patterns in sleep, diet, and exercise throughout the week. Sleep duration is generally sufficient, though inconsistent. Exercise is frequent and varied, contributing positively to health, though screen time and stress levels on some days may offset these benefits. Diet contains a balanced intake of protein and vegetables, but occasional consumption of high-calorie, low-nutrient foods and sugary drinks is noted. Monitoring and adjustments could enhance overall health outcomes.\",\n    \"sleep_duration_minutes\": 497,\n    \"exercise_duration_minutes\": 89,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking\",\n    \"steps\": 3750,\n    \"meals_count\": 3,\n    \"water_ml\": 1000,\n    \"estimated_calories\": 1150,\n    \"coffee_count\": 1,\n    \"energy_drinks_count\": 1,\n    \"caffeine_mg_estimate\": 120,\n    \"mood\": \"neutral but slightly tired\",\n    \"stress_level\": 5,\n    \"screen_time_minutes\": 55,\n    \"study_minutes\": 180,\n    \"work_minutes\": 312,\n    \"custom_habits\": [\"meditation\", \"played guitar\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": 4\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3021,
+    "completion_tokens": 302,
+    "total_tokens": 3323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:32:33] RAW CONTENT | {
+    "overallSummary": "The individual exhibits varied patterns in sleep, diet, and exercise throughout the week. Sleep duration is generally sufficient, though inconsistent. Exercise is frequent and varied, contributing positively to health, though screen time and stress levels on some days may offset these benefits. Diet contains a balanced intake of protein and vegetables, but occasional consumption of high-calorie, low-nutrient foods and sugary drinks is noted. Monitoring and adjustments could enhance overall health outcomes.",
+    "sleep_duration_minutes": 497,
+    "exercise_duration_minutes": 89,
+    "exercise_types": "jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking",
+    "steps": 3750,
+    "meals_count": 3,
+    "water_ml": 1000,
+    "estimated_calories": 1150,
+    "coffee_count": 1,
+    "energy_drinks_count": 1,
+    "caffeine_mg_estimate": 120,
+    "mood": "neutral but slightly tired",
+    "stress_level": 5,
+    "screen_time_minutes": 55,
+    "study_minutes": 180,
+    "work_minutes": 312,
+    "custom_habits": ["meditation", "played guitar"],
+    "alcohol_ml": 0,
+    "cigarettes_count": 4
+}
+[2025-11-19 06:32:33] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => The individual exhibits varied patterns in sleep, diet, and exercise throughout the week. Sleep duration is generally sufficient, though inconsistent. Exercise is frequent and varied, contributing positively to health, though screen time and stress levels on some days may offset these benefits. Diet contains a balanced intake of protein and vegetables, but occasional consumption of high-calorie, low-nutrient foods and sugary drinks is noted. Monitoring and adjustments could enhance overall health outcomes.
+    [sleep_duration_minutes] => 497
+    [exercise_duration_minutes] => 89
+    [exercise_types] => jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking
+    [steps] => 3750
+    [meals_count] => 3
+    [water_ml] => 1000
+    [estimated_calories] => 1150
+    [coffee_count] => 1
+    [energy_drinks_count] => 1
+    [caffeine_mg_estimate] => 120
+    [mood] => neutral but slightly tired
+    [stress_level] => 5
+    [screen_time_minutes] => 55
+    [study_minutes] => 180
+    [work_minutes] => 312
+    [custom_habits] => Array
+        (
+            [0] => meditation
+            [1] => played guitar
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 4
+)
+
+[2025-11-19 06:33:06] RAW RESPONSE: {
+  "id": "chatcmpl-CdV6Iav3NheaD2WonGi8IIUM7bIAs",
+  "object": "chat.completion",
+  "created": 1763530378,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"overallSummary\": \"Mohammad exhibits a variable daily routine with fluctuating sleep, exercise, and diet patterns. There is a noticeable imbalance in sleep averaging close to 7.5 hours nightly but varied significantly across the days assessed. Exercise participation is robust, averaging about 91 minutes daily across diverse activities. Nutrition is reasonably balanced though high variability in calorie intake is noted. Caffeine consumption is inconsistent and mainly sourced from coffee and energy drinks. Stress levels appear to vary with occasional high stress, whereas mood states also fluctuate significantly. Water intake is inconsistent and generally low. Mohammad engages in multiple habits including digital screen interactions and personal hobbies, which might influence his sleep quality and stress levels. He should aim to establish a more consistent sleep routine, reduce caffeine intake, and increase regular water consumption to enhance overall wellbeing.\",\n    \"sleep_duration_minutes\": 497.5,\n    \"exercise_duration_minutes\": 91,\n    \"exercise_types\": \"jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking\",\n    \"steps\": 3200,\n    \"meals_count\": 3,\n    \"water_ml\": 1000,\n    \"estimated_calories\": 1166.6666666666667,\n    \"coffee_count\": 0.75,\n    \"energy_drinks_count\": 0.6666666666666666,\n    \"caffeine_mg_estimate\": 120,\n    \"mood\": \"variable\",\n    \"stress_level\": 4.2,\n    \"screen_time_minutes\": 70,\n    \"study_minutes\": 45,\n    \"work_minutes\": 392,\n    \"custom_habits\": [\"playing ps5\", \"meditation\", \"played guitar\"],\n    \"alcohol_ml\": 0,\n    \"cigarettes_count\": 0.8\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3021,
+    "completion_tokens": 395,
+    "total_tokens": 3416,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:33:06] RAW CONTENT | {
+    "overallSummary": "Mohammad exhibits a variable daily routine with fluctuating sleep, exercise, and diet patterns. There is a noticeable imbalance in sleep averaging close to 7.5 hours nightly but varied significantly across the days assessed. Exercise participation is robust, averaging about 91 minutes daily across diverse activities. Nutrition is reasonably balanced though high variability in calorie intake is noted. Caffeine consumption is inconsistent and mainly sourced from coffee and energy drinks. Stress levels appear to vary with occasional high stress, whereas mood states also fluctuate significantly. Water intake is inconsistent and generally low. Mohammad engages in multiple habits including digital screen interactions and personal hobbies, which might influence his sleep quality and stress levels. He should aim to establish a more consistent sleep routine, reduce caffeine intake, and increase regular water consumption to enhance overall wellbeing.",
+    "sleep_duration_minutes": 497.5,
+    "exercise_duration_minutes": 91,
+    "exercise_types": "jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking",
+    "steps": 3200,
+    "meals_count": 3,
+    "water_ml": 1000,
+    "estimated_calories": 1166.6666666666667,
+    "coffee_count": 0.75,
+    "energy_drinks_count": 0.6666666666666666,
+    "caffeine_mg_estimate": 120,
+    "mood": "variable",
+    "stress_level": 4.2,
+    "screen_time_minutes": 70,
+    "study_minutes": 45,
+    "work_minutes": 392,
+    "custom_habits": ["playing ps5", "meditation", "played guitar"],
+    "alcohol_ml": 0,
+    "cigarettes_count": 0.8
+}
+[2025-11-19 06:33:06] VALID WEEKLY RESPONSE |Array
+(
+    [overallSummary] => Mohammad exhibits a variable daily routine with fluctuating sleep, exercise, and diet patterns. There is a noticeable imbalance in sleep averaging close to 7.5 hours nightly but varied significantly across the days assessed. Exercise participation is robust, averaging about 91 minutes daily across diverse activities. Nutrition is reasonably balanced though high variability in calorie intake is noted. Caffeine consumption is inconsistent and mainly sourced from coffee and energy drinks. Stress levels appear to vary with occasional high stress, whereas mood states also fluctuate significantly. Water intake is inconsistent and generally low. Mohammad engages in multiple habits including digital screen interactions and personal hobbies, which might influence his sleep quality and stress levels. He should aim to establish a more consistent sleep routine, reduce caffeine intake, and increase regular water consumption to enhance overall wellbeing.
+    [sleep_duration_minutes] => 497.5
+    [exercise_duration_minutes] => 91
+    [exercise_types] => jog, gym, cardio and weight lifting, home workout including push-ups, planks, and dumbbell curls, running, swimming, plank, planks, squats, walking
+    [steps] => 3200
+    [meals_count] => 3
+    [water_ml] => 1000
+    [estimated_calories] => 1166.6666666667
+    [coffee_count] => 0.75
+    [energy_drinks_count] => 0.66666666666667
+    [caffeine_mg_estimate] => 120
+    [mood] => variable
+    [stress_level] => 4.2
+    [screen_time_minutes] => 70
+    [study_minutes] => 45
+    [work_minutes] => 392
+    [custom_habits] => Array
+        (
+            [0] => playing ps5
+            [1] => meditation
+            [2] => played guitar
+        )
+
+    [alcohol_ml] => 0
+    [cigarettes_count] => 0.8
+)
+
+[2025-11-19 06:33:53] RAW RESPONSE: {
+  "id": "chatcmpl-CdV7Bpnbk8Ga4S9tfIgc1wFAySsz4",
+  "object": "chat.completion",
+  "created": 1763530433,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"Insufficient information provided to assess or provide health feedback.\",\n    \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 26,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:33:53] RAW CONTENT | {
+    "feedBack": "Insufficient information provided to assess or provide health feedback.",
+    "rate": 0
+}
+[2025-11-19 06:33:58] RAW RESPONSE: {
+  "id": "chatcmpl-CdV7DAGEq18XVvshtf4a7bUuIAcG8",
+  "object": "chat.completion",
+  "created": 1763530435,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 153,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:33:58] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:33:58] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:33:59] RAW RESPONSE: {
+  "id": "chatcmpl-CdV7HGelxh0PTkOZrZgv5PppxORNS",
+  "object": "chat.completion",
+  "created": 1763530439,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 1,
+    "total_tokens": 1018,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:33:59] RAW CONTENT | []
+[2025-11-19 06:33:59] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:37:30] RAW RESPONSE: {
+  "id": "chatcmpl-CdVAgnsh2JaznBtDVLlvJu65YJ2Lh",
+  "object": "chat.completion",
+  "created": 1763530650,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"The text provided does not contain any information regarding health habits. Therefore, no specific health-related feedback can be given.\",\n    \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 38,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:37:30] RAW CONTENT | {
+    "feedBack": "The text provided does not contain any information regarding health habits. Therefore, no specific health-related feedback can be given.",
+    "rate": 0
+}
+[2025-11-19 06:37:34] RAW RESPONSE: {
+  "id": "chatcmpl-CdVAiSR7PYf8RKscUehHrThfw9SVS",
+  "object": "chat.completion",
+  "created": 1763530652,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 153,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:37:34] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:37:34] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:37:36] RAW RESPONSE: {
+  "id": "chatcmpl-CdVAm9JBFPASqmrsOBR9iFDOt6M0Z",
+  "object": "chat.completion",
+  "created": 1763530656,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 1,
+    "total_tokens": 1018,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:37:36] RAW CONTENT | []
+[2025-11-19 06:37:36] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:38:16] RAW RESPONSE: {
+  "id": "chatcmpl-CdVBQViyMxWvLKBvZ9tactMZON8Lx",
+  "object": "chat.completion",
+  "created": 1763530696,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n    \"feedBack\": \"The provided text does not include any health-related information or habits to assess or provide feedback on.\",\n    \"rate\": 0\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 34,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:38:16] RAW CONTENT | {
+    "feedBack": "The provided text does not include any health-related information or habits to assess or provide feedback on.",
+    "rate": 0
+}
+[2025-11-19 06:38:21] RAW RESPONSE: {
+  "id": "chatcmpl-CdVBSTPWppUHeGQBzUgFvA3rwWdId",
+  "object": "chat.completion",
+  "created": 1763530698,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 153,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:38:21] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:38:21] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:38:22] RAW RESPONSE: {
+  "id": "chatcmpl-CdVBW1rOpP4aEkGzNFaTguTtkozJW",
+  "object": "chat.completion",
+  "created": 1763530702,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 1,
+    "total_tokens": 1018,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:38:22] RAW CONTENT | []
+[2025-11-19 06:38:22] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:39:13] RAW RESPONSE: {
+  "id": "chatcmpl-CdVCJJrZS2AVC9pXphWVOlHEy31gP",
+  "object": "chat.completion",
+  "created": 1763530751,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": null,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": null,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 154,
+    "total_tokens": 537,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:39:13] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": null,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": null,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:39:13] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:39:14] RAW RESPONSE: {
+  "id": "chatcmpl-CdVCNL4qQiy6TtnBeQYqCJJ8BKa3Y",
+  "object": "chat.completion",
+  "created": 1763530755,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n    {\n        \"id\": 9,\n        \"points\": 4\n    }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 20,
+    "total_tokens": 1037,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:39:14] RAW CONTENT | [
+    {
+        "id": 9,
+        "points": 4
+    }
+]
+[2025-11-19 06:40:05] RAW RESPONSE: {
+  "id": "chatcmpl-CdVD8pTkJyI6uqsovPaf7SAU3LMpM",
+  "object": "chat.completion",
+  "created": 1763530802,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 393,
+    "completion_tokens": 156,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:40:05] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:40:05] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:40:06] RAW RESPONSE: {
+  "id": "chatcmpl-CdVDCbeDhjQca1Ba6MAC1ZgY4kdbC",
+  "object": "chat.completion",
+  "created": 1763530806,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":9,\"points\":5}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 10,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:40:06] RAW CONTENT | [{"id":9,"points":5}]
+[2025-11-19 06:45:47] RAW RESPONSE: {
+  "id": "chatcmpl-CdVIeCNIRII3lsbu0cP8DaYBg1FLu",
+  "object": "chat.completion",
+  "created": 1763531144,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": 30,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 158,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:45:47] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": 30,
+  "exercise_type": "running",
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:45:47] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 30
+    [exercise_type] => running
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:45:49] RAW RESPONSE: {
+  "id": "chatcmpl-CdVIjHaiXwa4OjROVn9epr5KPrTfY",
+  "object": "chat.completion",
+  "created": 1763531149,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":2,\"points\":5},{\"id\":9,\"points\":5}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 18,
+    "total_tokens": 1035,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:45:49] RAW CONTENT | [{"id":2,"points":5},{"id":9,"points":5}]
+[2025-11-19 06:48:00] RAW RESPONSE: {
+  "id": "chatcmpl-CdVKnHSXjQigGt91kJ2uvv23DL0sW",
+  "object": "chat.completion",
+  "created": 1763531277,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": null,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 394,
+    "completion_tokens": 156,
+    "total_tokens": 550,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:48:00] RAW CONTENT | {
+  "sleep_duration_minutes": null,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:48:00] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:48:02] RAW RESPONSE: {
+  "id": "chatcmpl-CdVKsT2m3pD0SaSLyjaf53OhOLLoQ",
+  "object": "chat.completion",
+  "created": 1763531282,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[{\"id\":9,\"points\":5}]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 10,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:48:02] RAW CONTENT | [{"id":9,"points":5}]
+[2025-11-19 06:51:38] RAW RESPONSE: {
+  "id": "chatcmpl-CdVOK6v1zWynAcm3zDiNZK0boVZb8",
+  "object": "chat.completion",
+  "created": 1763531496,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 480,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": null,\n  \"work_minutes\": 420,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 157,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:51:38] RAW CONTENT | {
+  "sleep_duration_minutes": 480,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": null,
+  "work_minutes": 420,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:51:38] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 480
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 
+    [work_minutes] => 420
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:51:40] RAW RESPONSE: {
+  "id": "chatcmpl-CdVOOcnrSr40vx8HJ0gzrTKwpMaBl",
+  "object": "chat.completion",
+  "created": 1763531500,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 1,
+    "total_tokens": 1018,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:51:40] RAW CONTENT | []
+[2025-11-19 06:51:40] ERROR UPDATING HABITS | Response structure error
+[2025-11-19 06:54:41] RAW RESPONSE: {
+  "id": "chatcmpl-CdVRHnWWXrdjGm2ZwixWcLE3m0OJF",
+  "object": "chat.completion",
+  "created": 1763531679,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 480,\n  \"exercise_duration_minutes\": null,\n  \"exercise_type\": null,\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 403,
+    "completion_tokens": 157,
+    "total_tokens": 560,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:54:41] RAW CONTENT | {
+  "sleep_duration_minutes": 480,
+  "exercise_duration_minutes": null,
+  "exercise_type": null,
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:54:41] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 480
+    [exercise_duration_minutes] => 
+    [exercise_type] => 
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:54:43] RAW RESPONSE: {
+  "id": "chatcmpl-CdVRLZWFTCNGLeEZkESWd7Qzwt31V",
+  "object": "chat.completion",
+  "created": 1763531683,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n    {\n        \"id\": 9,\n        \"points\": 5\n    }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 20,
+    "total_tokens": 1037,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:54:43] RAW CONTENT | [
+    {
+        "id": 9,
+        "points": 5
+    }
+]
+[2025-11-19 06:55:05] RAW RESPONSE: {
+  "id": "chatcmpl-CdVReTEgO1d9A8FeNdGQoSIIFFy65",
+  "object": "chat.completion",
+  "created": 1763531702,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"sleep_duration_minutes\": 480,\n  \"exercise_duration_minutes\": 240,\n  \"exercise_type\": \"running\",\n  \"steps\": null,\n  \"meals_count\": null,\n  \"water_ml\": null,\n  \"estimated_calories\": null,\n  \"food_items\": [],\n  \"coffee_count\": 2,\n  \"energy_drinks_count\": null,\n  \"caffeine_mg_estimate\": 180,\n  \"mood\": null,\n  \"stress_level\": null,\n  \"notes\": null,\n  \"screen_time_minutes\": null,\n  \"study_minutes\": 420,\n  \"work_minutes\": null,\n  \"custom_habits\": [],\n  \"alcohol_ml\": null,\n  \"cigarettes_count\": null\n}",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 406,
+    "completion_tokens": 159,
+    "total_tokens": 565,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:55:05] RAW CONTENT | {
+  "sleep_duration_minutes": 480,
+  "exercise_duration_minutes": 240,
+  "exercise_type": "running",
+  "steps": null,
+  "meals_count": null,
+  "water_ml": null,
+  "estimated_calories": null,
+  "food_items": [],
+  "coffee_count": 2,
+  "energy_drinks_count": null,
+  "caffeine_mg_estimate": 180,
+  "mood": null,
+  "stress_level": null,
+  "notes": null,
+  "screen_time_minutes": null,
+  "study_minutes": 420,
+  "work_minutes": null,
+  "custom_habits": [],
+  "alcohol_ml": null,
+  "cigarettes_count": null
+}
+[2025-11-19 06:55:05] VALID ENTRY RESPONSE | Array
+(
+    [sleep_duration_minutes] => 480
+    [exercise_duration_minutes] => 240
+    [exercise_type] => running
+    [steps] => 
+    [meals_count] => 
+    [water_ml] => 
+    [estimated_calories] => 
+    [food_items] => Array
+        (
+        )
+
+    [coffee_count] => 2
+    [energy_drinks_count] => 
+    [caffeine_mg_estimate] => 180
+    [mood] => 
+    [stress_level] => 
+    [notes] => 
+    [screen_time_minutes] => 
+    [study_minutes] => 420
+    [work_minutes] => 
+    [custom_habits] => Array
+        (
+        )
+
+    [alcohol_ml] => 
+    [cigarettes_count] => 
+)
+
+[2025-11-19 06:55:07] RAW RESPONSE: {
+  "id": "chatcmpl-CdVRjul79xpeI9OgJRtyrdjzFBhSM",
+  "object": "chat.completion",
+  "created": 1763531707,
+  "model": "gpt-4-turbo-2024-04-09",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n    {\n        \"id\": 2,\n        \"points\": 5\n    },\n    {\n        \"id\": 9,\n        \"points\": 4\n    }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 38,
+    "total_tokens": 1055,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_de235176ee"
+}
+
+[2025-11-19 06:55:07] RAW CONTENT | [
+    {
+        "id": 2,
+        "points": 5
+    },
+    {
+        "id": 9,
+        "points": 4
+    }
+]

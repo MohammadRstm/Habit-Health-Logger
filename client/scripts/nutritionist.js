@@ -1,6 +1,7 @@
 import { handleError } from "../utils/handleError.js";
 import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
 import { checkIfAdmin } from "../utils/checkIfAdmin.js";
+import { typeText } from "../utils/typeText.js";
 
 
 // Dom elements
@@ -71,18 +72,3 @@ submitBtnElem.addEventListener('click' , async() =>{
         handleError(err);
     }
 });
-
-export const typeText = (element, text, speed) => {
-    let i = 0;
-    element.innerHTML = '';
-    
-    const timer = setInterval(() => {
-        if (i <= text.length) {
-            element.innerHTML = text.slice(0, i); // write the whole substring (write <br> immediatly)
-            i++;
-        } else {
-            clearInterval(timer);
-        }
-    }, speed);
-}
-

@@ -98,9 +98,9 @@ class EntryController{
         }
     }
 
-    public static function updateUserEntry($entryId){
-        if(!$entryId) {
-            echo ResponseService::errorResponse(["message" => "Entry id must be provided"] , 402);
+    public static function updateUserEntry($userId , $entryId){
+        if(!$entryId || !$entryId) {
+            echo ResponseService::errorResponse(["message" => "Missing arguments"] , 402);
             return;
         }
 
@@ -116,8 +116,8 @@ class EntryController{
             return;
         }
         try{
-            EntryServices::updateUserLog($entryId , $rawText);
-            echo ResponseService::okResponse("entry successfuly deleted");
+            EntryServices::updateUserLog($userId , $entryId , $rawText);
+            echo ResponseService::okResponse("entry successfuly updated");
         }catch(Exception $ex){
             echo ResponseService::errorResponse(["message" => "Failed to get user logs". $ex->getMessage()]);
         }

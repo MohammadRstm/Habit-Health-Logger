@@ -98,7 +98,7 @@ class User extends Model {
         }
     }
 
-       public function save(mysqli $connection){
+    public function save(mysqli $connection){
         $objectData = [
             "first_name" => $this->getFirstName(),
             "last_name"  => $this->getLastName(),
@@ -119,6 +119,19 @@ class User extends Model {
                 $this->setId(static::create($connection , $updatedAttr));
                 return $this->getId();
             }
+    }
+
+    public static function findAllNonAdminUsers($conn){
+        $sql = "SELECT * FROM users WHERE role_id = 2";// only get normal users
+        $query = $conn->prepare($sql);
+        $query->execute();
+
+        $users = [];
+        $result = $query->get_result();
+        while($row = $result->fetch_assoc()){
+            $users[] = $row;
+        }
+        return $users;
     }
 
 

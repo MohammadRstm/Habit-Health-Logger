@@ -99,4 +99,45 @@ public static function editLog($logId){
         echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
     }
 }
+
+public static function toggleUserAccount($userId , $toggle){
+    if(!isset($userId) || !isset($toggle)){
+        echo ResponseService::errorResponse(["message" => "Missing arguments"] , 402);
+        return;
+    }
+    try{
+        UserServices::toggleAccount($userId , $toggle);
+        echo ResponseService::okResponse(["message" => "activated Account"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function deleteUserAccount($userId){
+    if(!$userId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
+        return;
+    }
+    try{
+        UserServices::deleteAccount($userId);
+        echo ResponseService::okResponse(["message" => "deleted Account"]);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+public static function getAllUsers($userId){
+    if(!$userId){
+        echo ResponseService::errorResponse(["message" => "Missing arguments : user id not provided"] , 402);
+        return;
+    }
+    try{
+        $users = UserServices::getAllUsers($userId);
+        echo ResponseService::okResponse($users);
+    }catch(Exception $ex){
+        echo ResponseService::errorResponse(["message" => "Server error". $ex->getMessage()]);
+    }
+}
+
+
 }

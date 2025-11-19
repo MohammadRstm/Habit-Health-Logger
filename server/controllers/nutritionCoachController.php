@@ -1,7 +1,6 @@
 <?php
 require_once __DIR__ ."/../services/responseService.php";
 require_once __DIR__ ."/../services/nutritionService.php";
-require_once __DIR__ ."/../services/nutritionService.php";
 
 class NutritionCoachController{
 

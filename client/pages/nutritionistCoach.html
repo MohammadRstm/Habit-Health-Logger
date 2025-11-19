@@ -20,7 +20,7 @@
             </div>
         </div>
 
-        <nav class="nav-links">
+        <nav class="nav-links" id="navbarLinks">
             <a href="./nutritionistCoach.html">Nutrition Coach</a>
             <a href="./profile.html">Profile</a>
             <a href="./habits.html">Habits</a>
@@ -30,24 +30,28 @@
 
     <div class="container">        
         <main>
-            <section class="goal-section">
-                <h3>What is your goal...</h3>
-                <input name="goal-checkbox" type="radio" checked value="loseWeight" /> Lose Weight
-                <input name="goal-checkbox" type="radio"  value="gainWeight" /> Gain Weight
-                <input name="goal-checkbox" type="radio"  value="beacomeLean" /> Become lean
-                <input name="goal-checkbox" type="radio"  value="gainMuscles" /> Gain Muscles
-                <input name="goal-checkbox" type="radio"  value="healthy" /> Be healthy in general
-            </section>
+          <section class="goal-section">
+            <h3>What is your goal?</h3>
 
-            <section class="advice-mode">
-                <input name="goal-mode" type="radio" checked value="easy" /> Leanient
-                <input name="goal-mode" type="radio"  value="medium" /> Normal
-                <input name="goal-mode" type="radio"  value="hard" /> Strict 
-            </section>
+            <label><input type="radio" name="goal-checkbox" value="loseWeight" checked> Lose Weight</label>
+            <label><input type="radio" name="goal-checkbox" value="gainWeight"> Gain Weight</label>
+            <label><input type="radio" name="goal-checkbox" value="beacomeLean"> Become Lean</label>
+            <label><input type="radio" name="goal-checkbox" value="gainMuscles"> Gain Muscles</label>
+            <label><input type="radio" name="goal-checkbox" value="healthy"> Be healthy in general</label>
+        </section>
+
+        <section class="advice-mode">
+            <h3>Choose plan strictness:</h3>
+
+            <label><input type="radio" name="goal-mode" value="easy" checked> Lenient</label>
+            <label><input type="radio" name="goal-mode" value="medium"> Normal</label>
+            <label><input type="radio" name="goal-mode" value="hard"> Strict</label>
+        </section>
+
 
             <button id="submitBtn">Submit</button>
             
-            <section class="summary-section hidden">
+            <section class="summary-section">
                 <h3>Weekly nutrition based summary</h3>
                 <p id="ai-advice"></p>
                 <h3>Plan</h3>

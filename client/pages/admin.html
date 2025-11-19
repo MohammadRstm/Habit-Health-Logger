@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="./../styles/styles.css" />
+    <link rel="stylesheet" href="./../styles/habits.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-area">
+            <img src="../assets/logo.png" class="logo"></img>
+            <div class="logo-text">
+                <a class="logo-home-link" href="../index.html">
+                    <h2>Habits & Health</h2>
+                    <p>Logger</p>
+                </a>
+            </div>
+        </div>
+
+        <nav class="nav-links" id="navbarLinks">
+            <a href="./nutritionistCoach.html">Nutrition Coach</a>
+            <a href="./profile.html">Profile</a>
+            <a href="./habits.html">Habits</a>
+            <a id="loginLink" href="./login.html">Login</a>
+        </nav>
+    </header>
+
+    <section id="usersTable">
+    </section>
+    
+    <script src="./../scripts/packages/axios.min.js"></script>
+    <script src="./../config.js"></script>
+    <script src="./../scripts/admin.js" type="module"></script>
+</body>
+</html>

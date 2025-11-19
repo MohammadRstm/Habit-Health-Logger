@@ -22,13 +22,13 @@ submitLoginBtnElem.addEventListener('click' , async (e) =>{
             }
         });
         const data = results.data.data;
-        console.log(data);
         if(data){
             const token = {
                 id : data.id,
-                email : data.email
+                email : data.email,
+                role : data.role_id,
+                activated : data.activated
             }
-            console.log(token);
             localStorage.setItem("token" , JSON.stringify(token));
             setTimeout(()=>{} , 2000);// dramatic effect
             window.location.href="./../index.html";

@@ -1,12 +1,15 @@
 import { handleError } from "../utils/handleError.js";
 import { checkIfLoggedIn } from "../utils/checkIfLoggedIn.js";
 import { typeText } from "../utils/typeText.js";
+import { checkIfAdmin } from "../utils/checkIfAdmin.js";
+
 
 // dom elements
 const submitLogBtnElem = document.getElementById("submitBtn");
 const logInputElem = document.getElementById("logInput");
 const logResponseCardElem = document.getElementById("logResponseCard");
 const aLoginElem = document.getElementById("loginLink");
+const navLinks = document.getElementById("navbarLinks");
 
 // get the current day  
 const today = new Date();
@@ -17,6 +20,16 @@ document.getElementById("dayCircle").innerHTML = dayAbbr;
 // check if user is logged in  
 const user = JSON.parse(localStorage.getItem('token'));
 checkIfLoggedIn(user , aLoginElem);
+
+// check if account activated?
+if(user.activated === 0){// => true 
+    alert("Your account has been deactivated");
+    localStorage.clear();
+    window.location.href = LOGIN_PAGE;
+}
+
+checkIfAdmin(navLinks , user);
+
 
 // submit button click for ai response
 submitLogBtnElem.addEventListener('click', async () => {

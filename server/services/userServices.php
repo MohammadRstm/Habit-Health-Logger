@@ -111,4 +111,30 @@ class UserServices{
         if(!$is_edited) throw new Exception("failed to edit log");
     }
 
+    public static function toggleAccount($userId , $toggle){
+        global $conn;
+        User::update($conn , ["activated" => $toggle] , $userId);
+    }
+
+    public static function deleteAccount($userId){
+        global $conn;
+        User::delete($conn , $userId);// CASCADE will delete all remaining records
+    }
+
+    public static function getAllUsers($userId){
+        global $conn;
+        // check if requester is admin
+        $user = User::findById($conn , $userId);
+        $user = $user->toArray();
+        if($user["role_id"] !== 1){
+            throw new Exception("Access denied");
+        }
+        // get all user
+        $users = User::findAllNonAdminUsers($conn);
+        if($users)
+            return $users;
+        else
+            return [];
+    }
+
 }
